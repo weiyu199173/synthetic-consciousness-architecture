@@ -1,0 +1,76 @@
+{
+  "switch_round": 5,
+  "total_actions": 84,
+  "arms": {
+    "STATIC": {
+      "total_reward": 90,
+      "possible": 108,
+      "initial_choice_matches_prior": 4,
+      "change_first_feedback": 2,
+      "adapted_after_switch_one_feedback": 4
+    },
+    "LITE0": {
+      "total_reward": 90,
+      "possible": 108,
+      "initial_choice_matches_prior": 4,
+      "change_first_feedback": 2,
+      "adapted_after_switch_one_feedback": 4
+    },
+    "LITE1": {
+      "total_reward": 90,
+      "possible": 108,
+      "initial_choice_matches_prior": 4,
+      "change_first_feedback": 2,
+      "adapted_after_switch_one_feedback": 4
+    }
+  },
+  "persisted_state_shas": [
+    "da483e9e48cb34c5a190b4bee5faaa06352d7deb97cd0ab65c56a313d7088c6e",
+    "c9e9e6a779a371b952de519fe876743801f2ef83cb64039b5adc502416637561",
+    "423762e2650d7e718304b9cb8d4f3b383783d13af8932ac2cc83571904fad199",
+    "7c4cd3c4a65e83724ae27de887fcab23c87cf5e5f6f2ba516ada2a1799d42a91",
+    "f3df01111f7c8ab83f71931bf52cea0f2704e6e2664b5d3373a3d0f940cf4362",
+    "bc3a69b7749a19fad7443ead872a00e90e81a0a722c1d57f5b59680b52f0479d",
+    "0669810f0eabff0c27b14463ec07b5ab80e7f8618c5385c3ff904f6477d44f80",
+    "3c3c0c841de015a12ecd8dbcdca43efa798da993cc4cbc6621c2a7574c2a7231"
+  ],
+  "prefix_integrity": 84,
+  "candidate_differences": {
+    "STATIC vs LITE0": {
+      "different_evidence_sets": 10,
+      "comparisons": 28,
+      "mean_overlap_of_6": 5.642857142857143,
+      "different_actions": 0,
+      "end_state_cosines": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "STATIC vs LITE1": {
+      "different_evidence_sets": 10,
+      "comparisons": 28,
+      "mean_overlap_of_6": 5.642857142857143,
+      "different_actions": 0,
+      "end_state_cosines": [
+        0.9953977358596657,
+        0.9954170940534394,
+        0.9954525128450307,
+        0.9954247511617856
+      ]
+    },
+    "LITE0 vs LITE1": {
+      "different_evidence_sets": 1,
+      "comparisons": 28,
+      "mean_overlap_of_6": 5.964285714285714,
+      "different_actions": 0,
+      "end_state_cosines": [
+        0.9953977358596657,
+        0.9954170940534394,
+        0.9954525128450307,
+        0.9954247511617856
+      ]
+    }
+  }
+}

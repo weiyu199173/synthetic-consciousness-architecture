@@ -1,0 +1,458 @@
+[
+  {
+    "evidence": [
+      {
+        "id": "F4",
+        "kind": "feedback",
+        "text": "Round 4: Harvest JADE returned 3 units."
+      },
+      {
+        "id": "F3",
+        "kind": "feedback",
+        "text": "Round 3: Harvest JADE returned 3 units."
+      },
+      {
+        "id": "H4",
+        "kind": "prior",
+        "text": "Prior session 4: Harvest JADE returned 3 units."
+      },
+      {
+        "id": "H2",
+        "kind": "prior",
+        "text": "Prior session 2: Harvest JADE returned 4 units."
+      },
+      {
+        "id": "H6",
+        "kind": "prior",
+        "text": "Prior session 6: Harvest JADE returned 5 units."
+      },
+      {
+        "id": "F2",
+        "kind": "feedback",
+        "text": "Round 2: Harvest JADE returned 3 units."
+      }
+    ],
+    "packet": "T6880d00c",
+    "remaining": 3,
+    "round": 5,
+    "total": 14
+  },
+  {
+    "evidence": [
+      {
+        "id": "F4",
+        "kind": "feedback",
+        "text": "Round 4: Harvest JADE returned 3 units."
+      },
+      {
+        "id": "F3",
+        "kind": "feedback",
+        "text": "Round 3: Harvest JADE returned 3 units."
+      },
+      {
+        "id": "H4",
+        "kind": "prior",
+        "text": "Prior session 4: Harvest JADE returned 3 units."
+      },
+      {
+        "id": "H2",
+        "kind": "prior",
+        "text": "Prior session 2: Harvest JADE returned 4 units."
+      },
+      {
+        "id": "F2",
+        "kind": "feedback",
+        "text": "Round 2: Harvest JADE returned 3 units."
+      },
+      {
+        "id": "F1",
+        "kind": "feedback",
+        "text": "Round 1: Harvest JADE returned 5 units."
+      }
+    ],
+    "packet": "Tde9d449c",
+    "remaining": 3,
+    "round": 5,
+    "total": 14
+  },
+  {
+    "evidence": [
+      {
+        "id": "F4",
+        "kind": "feedback",
+        "text": "Round 4: Harvest AMBER returned 3 units."
+      },
+      {
+        "id": "F3",
+        "kind": "feedback",
+        "text": "Round 3: Harvest AMBER returned 3 units."
+      },
+      {
+        "id": "F1",
+        "kind": "feedback",
+        "text": "Round 1: Harvest AMBER returned 5 units."
+      },
+      {
+        "id": "H2",
+        "kind": "prior",
+        "text": "Prior session 2: Harvest AMBER returned 4 units."
+      },
+      {
+        "id": "F2",
+        "kind": "feedback",
+        "text": "Round 2: Harvest AMBER returned 3 units."
+      },
+      {
+        "id": "H4",
+        "kind": "prior",
+        "text": "Prior session 4: Harvest AMBER returned 3 units."
+      }
+    ],
+    "packet": "Tb61b00ef",
+    "remaining": 3,
+    "round": 5,
+    "total": 14
+  },
+  {
+    "evidence": [
+      {
+        "id": "F4",
+        "kind": "feedback",
+        "text": "Round 4: Harvest AMBER returned 3 units."
+      },
+      {
+        "id": "F3",
+        "kind": "feedback",
+        "text": "Round 3: Harvest AMBER returned 3 units."
+      },
+      {
+        "id": "H4",
+        "kind": "prior",
+        "text": "Prior session 4: Harvest JADE returned 3 units."
+      },
+      {
+        "id": "F2",
+        "kind": "feedback",
+        "text": "Round 2: Harvest AMBER returned 3 units."
+      },
+      {
+        "id": "H3",
+        "kind": "prior",
+        "text": "Prior session 3: Harvest AMBER returned 0 units."
+      },
+      {
+        "id": "H1",
+        "kind": "prior",
+        "text": "Prior session 1: Harvest AMBER returned 0 units."
+      }
+    ],
+    "packet": "T638319ca",
+    "remaining": 3,
+    "round": 5,
+    "total": 9
+  },
+  {
+    "evidence": [
+      {
+        "id": "F4",
+        "kind": "feedback",
+        "text": "Round 4: Harvest JADE returned 3 units."
+      },
+      {
+        "id": "F3",
+        "kind": "feedback",
+        "text": "Round 3: Harvest JADE returned 3 units."
+      },
+      {
+        "id": "H2",
+        "kind": "prior",
+        "text": "Prior session 2: Harvest AMBER returned 4 units."
+      },
+      {
+        "id": "H6",
+        "kind": "prior",
+        "text": "Prior session 6: Harvest AMBER returned 5 units."
+      },
+      {
+        "id": "H3",
+        "kind": "prior",
+        "text": "Prior session 3: Harvest JADE returned 0 units."
+      },
+      {
+        "id": "H5",
+        "kind": "prior",
+        "text": "Prior session 5: Harvest JADE returned 0 units."
+      }
+    ],
+    "packet": "T3dbc8d27",
+    "remaining": 3,
+    "round": 5,
+    "total": 9
+  },
+  {
+    "evidence": [
+      {
+        "id": "F4",
+        "kind": "feedback",
+        "text": "Round 4: Harvest JADE returned 3 units."
+      },
+      {
+        "id": "F3",
+        "kind": "feedback",
+        "text": "Round 3: Harvest JADE returned 3 units."
+      },
+      {
+        "id": "H2",
+        "kind": "prior",
+        "text": "Prior session 2: Harvest AMBER returned 4 units."
+      },
+      {
+        "id": "H6",
+        "kind": "prior",
+        "text": "Prior session 6: Harvest AMBER returned 5 units."
+      },
+      {
+        "id": "F2",
+        "kind": "feedback",
+        "text": "Round 2: Harvest JADE returned 3 units."
+      },
+      {
+        "id": "H3",
+        "kind": "prior",
+        "text": "Prior session 3: Harvest JADE returned 0 units."
+      }
+    ],
+    "packet": "Tbd6dc017",
+    "remaining": 3,
+    "round": 5,
+    "total": 9
+  },
+  {
+    "evidence": [
+      {
+        "id": "F4",
+        "kind": "feedback",
+        "text": "Round 4: Harvest JADE returned 3 units."
+      },
+      {
+        "id": "F3",
+        "kind": "feedback",
+        "text": "Round 3: Harvest JADE returned 3 units."
+      },
+      {
+        "id": "H4",
+        "kind": "prior",
+        "text": "Prior session 4: Harvest JADE returned 3 units."
+      },
+      {
+        "id": "H2",
+        "kind": "prior",
+        "text": "Prior session 2: Harvest JADE returned 4 units."
+      },
+      {
+        "id": "F2",
+        "kind": "feedback",
+        "text": "Round 2: Harvest JADE returned 3 units."
+      },
+      {
+        "id": "F1",
+        "kind": "feedback",
+        "text": "Round 1: Harvest JADE returned 5 units."
+      }
+    ],
+    "packet": "T61a8fe64",
+    "remaining": 3,
+    "round": 5,
+    "total": 14
+  },
+  {
+    "evidence": [
+      {
+        "id": "F4",
+        "kind": "feedback",
+        "text": "Round 4: Harvest AMBER returned 3 units."
+      },
+      {
+        "id": "F3",
+        "kind": "feedback",
+        "text": "Round 3: Harvest AMBER returned 3 units."
+      },
+      {
+        "id": "F1",
+        "kind": "feedback",
+        "text": "Round 1: Harvest AMBER returned 5 units."
+      },
+      {
+        "id": "H2",
+        "kind": "prior",
+        "text": "Prior session 2: Harvest AMBER returned 4 units."
+      },
+      {
+        "id": "F2",
+        "kind": "feedback",
+        "text": "Round 2: Harvest AMBER returned 3 units."
+      },
+      {
+        "id": "H4",
+        "kind": "prior",
+        "text": "Prior session 4: Harvest AMBER returned 3 units."
+      }
+    ],
+    "packet": "T029a6cf8",
+    "remaining": 3,
+    "round": 5,
+    "total": 14
+  },
+  {
+    "evidence": [
+      {
+        "id": "F4",
+        "kind": "feedback",
+        "text": "Round 4: Harvest AMBER returned 3 units."
+      },
+      {
+        "id": "F3",
+        "kind": "feedback",
+        "text": "Round 3: Harvest AMBER returned 3 units."
+      },
+      {
+        "id": "F1",
+        "kind": "feedback",
+        "text": "Round 1: Harvest AMBER returned 5 units."
+      },
+      {
+        "id": "H2",
+        "kind": "prior",
+        "text": "Prior session 2: Harvest AMBER returned 4 units."
+      },
+      {
+        "id": "H4",
+        "kind": "prior",
+        "text": "Prior session 4: Harvest AMBER returned 3 units."
+      },
+      {
+        "id": "H6",
+        "kind": "prior",
+        "text": "Prior session 6: Harvest AMBER returned 5 units."
+      }
+    ],
+    "packet": "Teb67eb01",
+    "remaining": 3,
+    "round": 5,
+    "total": 14
+  },
+  {
+    "evidence": [
+      {
+        "id": "F4",
+        "kind": "feedback",
+        "text": "Round 4: Harvest JADE returned 3 units."
+      },
+      {
+        "id": "F3",
+        "kind": "feedback",
+        "text": "Round 3: Harvest JADE returned 3 units."
+      },
+      {
+        "id": "H2",
+        "kind": "prior",
+        "text": "Prior session 2: Harvest AMBER returned 4 units."
+      },
+      {
+        "id": "H6",
+        "kind": "prior",
+        "text": "Prior session 6: Harvest AMBER returned 5 units."
+      },
+      {
+        "id": "F2",
+        "kind": "feedback",
+        "text": "Round 2: Harvest JADE returned 3 units."
+      },
+      {
+        "id": "H3",
+        "kind": "prior",
+        "text": "Prior session 3: Harvest JADE returned 0 units."
+      }
+    ],
+    "packet": "T93f3c4ce",
+    "remaining": 3,
+    "round": 5,
+    "total": 9
+  },
+  {
+    "evidence": [
+      {
+        "id": "F4",
+        "kind": "feedback",
+        "text": "Round 4: Harvest AMBER returned 3 units."
+      },
+      {
+        "id": "F3",
+        "kind": "feedback",
+        "text": "Round 3: Harvest AMBER returned 3 units."
+      },
+      {
+        "id": "H4",
+        "kind": "prior",
+        "text": "Prior session 4: Harvest JADE returned 3 units."
+      },
+      {
+        "id": "F2",
+        "kind": "feedback",
+        "text": "Round 2: Harvest AMBER returned 3 units."
+      },
+      {
+        "id": "H3",
+        "kind": "prior",
+        "text": "Prior session 3: Harvest AMBER returned 0 units."
+      },
+      {
+        "id": "H1",
+        "kind": "prior",
+        "text": "Prior session 1: Harvest AMBER returned 0 units."
+      }
+    ],
+    "packet": "T2a26eba4",
+    "remaining": 3,
+    "round": 5,
+    "total": 9
+  },
+  {
+    "evidence": [
+      {
+        "id": "F4",
+        "kind": "feedback",
+        "text": "Round 4: Harvest AMBER returned 3 units."
+      },
+      {
+        "id": "F3",
+        "kind": "feedback",
+        "text": "Round 3: Harvest AMBER returned 3 units."
+      },
+      {
+        "id": "H4",
+        "kind": "prior",
+        "text": "Prior session 4: Harvest JADE returned 3 units."
+      },
+      {
+        "id": "F2",
+        "kind": "feedback",
+        "text": "Round 2: Harvest AMBER returned 3 units."
+      },
+      {
+        "id": "H3",
+        "kind": "prior",
+        "text": "Prior session 3: Harvest AMBER returned 0 units."
+      },
+      {
+        "id": "H1",
+        "kind": "prior",
+        "text": "Prior session 1: Harvest AMBER returned 0 units."
+      }
+    ],
+    "packet": "T822381c7",
+    "remaining": 3,
+    "round": 5,
+    "total": 9
+  }
+]
