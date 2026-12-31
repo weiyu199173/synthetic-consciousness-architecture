@@ -1,0 +1,5 @@
+import numpy as np,json,onnxruntime as ort
+from tokenizers import Tokenizer
+from pathlib import Path
+R=Path(__file__).parent;t=json.loads((R/'feedback_observations_v7.json').read_text());tok=Tokenizer.from_file(str(R/'model/tokenizer.json'));tok.enable_truncation(max_length=128);tok.enable_padding(pad_id=0,pad_token='[PAD]');e=tok.encode_batch(t);feed={'input_ids':np.array([x.ids for x in e],np.int64),'attention_mask':np.array([x.attention_mask for x in e],np.int64),'token_type_ids':np.array([x.type_ids for x in e],np.int64)}
+op=ort.SessionOptions();op.intra_op_num_threads=2;s=ort.InferenceSession(str(R/'model/model_quint8_avx2.onnx'),sess_options=op,providers=['CPUExecutionProvider']);out=s.run(None,{i.name:feed[i.name] for i in s.get_inputs()})[0];mask=feed['attention_mask'];out=(out*mask[...,None]).sum(1)/np.maximum(mask.sum(1,keepdims=True),1);out/=np.maximum(np.linalg.norm(out,axis=1,keepdims=True),1e-9);assert out.shape==(12,384);np.save(R/'feedback_embeddings_v7.npy',out.astype(np.float32));print('actual external observation embeddings',out.shape)

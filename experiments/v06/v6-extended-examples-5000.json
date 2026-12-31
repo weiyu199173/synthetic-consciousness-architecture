@@ -1,0 +1,128 @@
+[
+  {
+    "seed": 6012,
+    "qualifier": "selected exploratory development seeds, no new external input or disturbance",
+    "episodes": [
+      {
+        "first": 12,
+        "last": 34,
+        "duration": 23,
+        "peak": 4,
+        "unique": 5,
+        "censored": false
+      },
+      {
+        "first": 292,
+        "last": 5000,
+        "duration": 4709,
+        "peak": 2,
+        "unique": 2,
+        "censored": true
+      }
+    ],
+    "dominant_transitions": [
+      {
+        "t": 12,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 1
+      },
+      {
+        "t": 15,
+        "node": 141,
+        "text": "A new context can change how a familiar object is understood.",
+        "active": 4
+      },
+      {
+        "t": 292,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 1
+      }
+    ]
+  },
+  {
+    "seed": 6016,
+    "qualifier": "selected exploratory development seeds, no new external input or disturbance",
+    "episodes": [
+      {
+        "first": 8,
+        "last": 31,
+        "duration": 24,
+        "peak": 8,
+        "unique": 8,
+        "censored": false
+      },
+      {
+        "first": 290,
+        "last": 5000,
+        "duration": 4711,
+        "peak": 2,
+        "unique": 2,
+        "censored": true
+      }
+    ],
+    "dominant_transitions": [
+      {
+        "t": 8,
+        "node": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "active": 1
+      },
+      {
+        "t": 290,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 2
+      }
+    ]
+  },
+  {
+    "seed": 6035,
+    "qualifier": "selected exploratory development seeds, no new external input or disturbance",
+    "episodes": [
+      {
+        "first": 9,
+        "last": 38,
+        "duration": 30,
+        "peak": 9,
+        "unique": 12,
+        "censored": false
+      },
+      {
+        "first": 273,
+        "last": 5000,
+        "duration": 4728,
+        "peak": 2,
+        "unique": 2,
+        "censored": true
+      }
+    ],
+    "dominant_transitions": [
+      {
+        "t": 9,
+        "node": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "active": 3
+      },
+      {
+        "t": 32,
+        "node": 141,
+        "text": "A new context can change how a familiar object is understood.",
+        "active": 3
+      },
+      {
+        "t": 273,
+        "node": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "active": 1
+      },
+      {
+        "t": 290,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 2
+      }
+    ]
+  }
+]

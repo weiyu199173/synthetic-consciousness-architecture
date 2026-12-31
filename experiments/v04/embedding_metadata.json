@@ -1,0 +1,16 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "model_sha256": "b941bf19f1f1283680f449fa6a7336bb5600bdcd5f84d10ddc5cd72218a0fd21",
+  "actual_shape": [
+    60,
+    384
+  ],
+  "provider": [
+    "CPUExecutionProvider"
+  ],
+  "memory_records": 48,
+  "held_out_queries": 12,
+  "output_normalized": true,
+  "inference_local": true
+}

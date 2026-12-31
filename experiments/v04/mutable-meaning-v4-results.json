@@ -1,0 +1,1188 @@
+{
+  "model": "immutable-memory-vectors with mutable continuous z",
+  "memory_vector_sha": "b025b57bcad0e9314e5133f8b7b075cab734e97456559b37b00802663fa83652",
+  "memory_unchanged": true,
+  "memory_count": 48,
+  "meaning_dimension": 384,
+  "parameters": {
+    "memory_graph_gain": 0.55,
+    "meaning_to_memory_gain": 0.42,
+    "meaning_retention": 0.88,
+    "memory_to_meaning_gain": 0.2,
+    "memory_activation_threshold_for_measurement": 0.18
+  },
+  "cases": [
+    {
+      "case": 0,
+      "anchor": "Transparent glass transmits visible light but some light is reflected.",
+      "prior_context_a": "A convex lens refracts light to form a real image near its focal plane.",
+      "prior_context_b": "A glass pavilion lets visitors see the surrounding forest.",
+      "fixed_baseline_delta": 0.0,
+      "meaning_state_initial_l2_difference": 0.28044667605618884,
+      "meaning_state_final_l2_difference": 0.02221565090507442,
+      "mean_activation_trajectory_delta": 0.023602926165919396,
+      "top5_a": [
+        {
+          "id": 40,
+          "text": "A polished metal surface reflects light strongly and creates specular highlights.",
+          "peak": 0.624778557495539
+        },
+        {
+          "id": 0,
+          "text": "A convex lens refracts light to form a real image near its focal plane.",
+          "peak": 0.6218863790338618
+        },
+        {
+          "id": 13,
+          "text": "A level-of-detail mesh replaces dense geometry when viewed from far away.",
+          "peak": 0.6120142316142648
+        },
+        {
+          "id": 11,
+          "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse.",
+          "peak": 0.6102506219029146
+        },
+        {
+          "id": 45,
+          "text": "A textured coating scatters reflected light and reduces gloss.",
+          "peak": 0.6098365712004618
+        }
+      ],
+      "top5_b": [
+        {
+          "id": 40,
+          "text": "A polished metal surface reflects light strongly and creates specular highlights.",
+          "peak": 0.601281130320855
+        },
+        {
+          "id": 45,
+          "text": "A textured coating scatters reflected light and reduces gloss.",
+          "peak": 0.5928214107916016
+        },
+        {
+          "id": 18,
+          "text": "A reflective pond beside a walkway creates a calm view of the sky.",
+          "peak": 0.5899697946449
+        },
+        {
+          "id": 35,
+          "text": "A telescope collects light from distant astronomical sources.",
+          "peak": 0.5882522109605064
+        },
+        {
+          "id": 5,
+          "text": "A polarized filter removes glare from reflective surfaces such as water.",
+          "peak": 0.5840947403705027
+        }
+      ],
+      "top5_fixed": [
+        {
+          "id": 47,
+          "text": "Transparent glass transmits visible light but some light is reflected.",
+          "peak": 0.26393497552255085
+        },
+        {
+          "id": 20,
+          "text": "A glass pavilion lets visitors see the surrounding forest.",
+          "peak": 0.11730399057892943
+        },
+        {
+          "id": 1,
+          "text": "A mirror redirects incident rays according to the law of reflection.",
+          "peak": 0.11543584177053956
+        },
+        {
+          "id": 2,
+          "text": "Diffraction causes light waves to spread around small openings.",
+          "peak": 0.10823943676299332
+        },
+        {
+          "id": 7,
+          "text": "Glowing lines are visible because luminous surfaces emit photons.",
+          "peak": 0.10030869691927317
+        }
+      ],
+      "context_specific_a": 0.09288653735102026,
+      "context_specific_b": -0.02852617679236713,
+      "top5_intersection": 2
+    },
+    {
+      "case": 1,
+      "anchor": "A material's roughness controls whether reflected highlights appear sharp or diffuse.",
+      "prior_context_a": "A polished metal surface reflects light strongly and creates specular highlights.",
+      "prior_context_b": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh.",
+      "fixed_baseline_delta": 0.0,
+      "meaning_state_initial_l2_difference": 0.2379396238475978,
+      "meaning_state_final_l2_difference": 0.020514900316786468,
+      "mean_activation_trajectory_delta": 0.01646253681858743,
+      "top5_a": [
+        {
+          "id": 40,
+          "text": "A polished metal surface reflects light strongly and creates specular highlights.",
+          "peak": 0.6288160292689647
+        },
+        {
+          "id": 45,
+          "text": "A textured coating scatters reflected light and reduces gloss.",
+          "peak": 0.6174215029700362
+        },
+        {
+          "id": 11,
+          "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse.",
+          "peak": 0.6107246388183649
+        },
+        {
+          "id": 0,
+          "text": "A convex lens refracts light to form a real image near its focal plane.",
+          "peak": 0.604838929100135
+        },
+        {
+          "id": 5,
+          "text": "A polarized filter removes glare from reflective surfaces such as water.",
+          "peak": 0.5972646571871366
+        }
+      ],
+      "top5_b": [
+        {
+          "id": 13,
+          "text": "A level-of-detail mesh replaces dense geometry when viewed from far away.",
+          "peak": 0.6231345702981702
+        },
+        {
+          "id": 0,
+          "text": "A convex lens refracts light to form a real image near its focal plane.",
+          "peak": 0.6223082842641092
+        },
+        {
+          "id": 40,
+          "text": "A polished metal surface reflects light strongly and creates specular highlights.",
+          "peak": 0.6158423978425942
+        },
+        {
+          "id": 11,
+          "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse.",
+          "peak": 0.6031691013637166
+        },
+        {
+          "id": 3,
+          "text": "A narrow aperture increases depth of field and keeps more of a scene sharp.",
+          "peak": 0.5992765580077397
+        }
+      ],
+      "top5_fixed": [
+        {
+          "id": 11,
+          "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse.",
+          "peak": 0.26393497552255085
+        },
+        {
+          "id": 40,
+          "text": "A polished metal surface reflects light strongly and creates specular highlights.",
+          "peak": 0.14097135545882622
+        },
+        {
+          "id": 45,
+          "text": "A textured coating scatters reflected light and reduces gloss.",
+          "peak": 0.13112370682700267
+        },
+        {
+          "id": 41,
+          "text": "Ceramic materials can withstand high temperatures but are often brittle.",
+          "peak": 0.11743028074256397
+        },
+        {
+          "id": 42,
+          "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers.",
+          "peak": 0.11154418839185094
+        }
+      ],
+      "context_specific_a": 0.07501666615502844,
+      "context_specific_b": -0.025560070975475524,
+      "top5_intersection": 3
+    },
+    {
+      "case": 2,
+      "anchor": "A gravitational lens bends the path of light near a massive object.",
+      "prior_context_a": "A convex lens refracts light to form a real image near its focal plane.",
+      "prior_context_b": "A black hole event horizon is a boundary from which light cannot escape.",
+      "fixed_baseline_delta": 0.0,
+      "meaning_state_initial_l2_difference": 0.13377724645303887,
+      "meaning_state_final_l2_difference": 0.008070567100116848,
+      "mean_activation_trajectory_delta": 0.008992093929767566,
+      "top5_a": [
+        {
+          "id": 0,
+          "text": "A convex lens refracts light to form a real image near its focal plane.",
+          "peak": 0.6254810543611714
+        },
+        {
+          "id": 40,
+          "text": "A polished metal surface reflects light strongly and creates specular highlights.",
+          "peak": 0.6238231045676004
+        },
+        {
+          "id": 13,
+          "text": "A level-of-detail mesh replaces dense geometry when viewed from far away.",
+          "peak": 0.6178694128184852
+        },
+        {
+          "id": 45,
+          "text": "A textured coating scatters reflected light and reduces gloss.",
+          "peak": 0.609059025450783
+        },
+        {
+          "id": 11,
+          "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse.",
+          "peak": 0.609018228849993
+        }
+      ],
+      "top5_b": [
+        {
+          "id": 0,
+          "text": "A convex lens refracts light to form a real image near its focal plane.",
+          "peak": 0.6237647762615484
+        },
+        {
+          "id": 13,
+          "text": "A level-of-detail mesh replaces dense geometry when viewed from far away.",
+          "peak": 0.613312113315896
+        },
+        {
+          "id": 40,
+          "text": "A polished metal surface reflects light strongly and creates specular highlights.",
+          "peak": 0.6132397126311794
+        },
+        {
+          "id": 32,
+          "text": "A gravitational lens bends the path of light near a massive object.",
+          "peak": 0.6105871367471124
+        },
+        {
+          "id": 35,
+          "text": "A telescope collects light from distant astronomical sources.",
+          "peak": 0.6053711345762712
+        }
+      ],
+      "top5_fixed": [
+        {
+          "id": 32,
+          "text": "A gravitational lens bends the path of light near a massive object.",
+          "peak": 0.26393497552255085
+        },
+        {
+          "id": 37,
+          "text": "A planet's orbit is determined by its motion and the gravitational field.",
+          "peak": 0.14656881408109762
+        },
+        {
+          "id": 33,
+          "text": "A black hole event horizon is a boundary from which light cannot escape.",
+          "peak": 0.13847407930622396
+        },
+        {
+          "id": 0,
+          "text": "A convex lens refracts light to form a real image near its focal plane.",
+          "peak": 0.13722574258765888
+        },
+        {
+          "id": 38,
+          "text": "The redshift of a galaxy is related to the expansion of the universe.",
+          "peak": 0.11614568418157985
+        }
+      ],
+      "context_specific_a": 0.05117294561421892,
+      "context_specific_b": -0.04134331877121322,
+      "top5_intersection": 3
+    },
+    {
+      "case": 3,
+      "anchor": "Light scattering in mist makes distant mountains appear hazy.",
+      "prior_context_a": "Tree canopies cast moving shade across a courtyard in the afternoon.",
+      "prior_context_b": "A planet's orbit is determined by its motion and the gravitational field.",
+      "fixed_baseline_delta": 0.0,
+      "meaning_state_initial_l2_difference": 0.48806401377428316,
+      "meaning_state_final_l2_difference": 0.03773057506915261,
+      "mean_activation_trajectory_delta": 0.07996549251213542,
+      "top5_a": [
+        {
+          "id": 40,
+          "text": "A polished metal surface reflects light strongly and creates specular highlights.",
+          "peak": 0.5905898415784543
+        },
+        {
+          "id": 45,
+          "text": "A textured coating scatters reflected light and reduces gloss.",
+          "peak": 0.5818220336745531
+        },
+        {
+          "id": 18,
+          "text": "A reflective pond beside a walkway creates a calm view of the sky.",
+          "peak": 0.5806262874580861
+        },
+        {
+          "id": 35,
+          "text": "A telescope collects light from distant astronomical sources.",
+          "peak": 0.5773558147923613
+        },
+        {
+          "id": 5,
+          "text": "A polarized filter removes glare from reflective surfaces such as water.",
+          "peak": 0.5749744243315706
+        }
+      ],
+      "top5_b": [
+        {
+          "id": 40,
+          "text": "A polished metal surface reflects light strongly and creates specular highlights.",
+          "peak": 0.5674370235855073
+        },
+        {
+          "id": 35,
+          "text": "A telescope collects light from distant astronomical sources.",
+          "peak": 0.5612587001360555
+        },
+        {
+          "id": 0,
+          "text": "A convex lens refracts light to form a real image near its focal plane.",
+          "peak": 0.5603317589594133
+        },
+        {
+          "id": 45,
+          "text": "A textured coating scatters reflected light and reduces gloss.",
+          "peak": 0.5535429012187808
+        },
+        {
+          "id": 11,
+          "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse.",
+          "peak": 0.5504111576351621
+        }
+      ],
+      "top5_fixed": [
+        {
+          "id": 4,
+          "text": "Light scattering in mist makes distant mountains appear hazy.",
+          "peak": 0.26393497552255085
+        },
+        {
+          "id": 39,
+          "text": "A nebula contains clouds of gas and dust illuminated by nearby stars.",
+          "peak": 0.10835034806309352
+        },
+        {
+          "id": 18,
+          "text": "A reflective pond beside a walkway creates a calm view of the sky.",
+          "peak": 0.10017483949792756
+        },
+        {
+          "id": 20,
+          "text": "A glass pavilion lets visitors see the surrounding forest.",
+          "peak": 0.08857111142232561
+        },
+        {
+          "id": 36,
+          "text": "Stellar spectra reveal chemical composition through absorption lines.",
+          "peak": 0.08426512960962186
+        }
+      ],
+      "context_specific_a": 0.14340167190808983,
+      "context_specific_b": -0.06365816704261429,
+      "top5_intersection": 3
+    },
+    {
+      "case": 4,
+      "anchor": "Spaced practice distributes study sessions over time.",
+      "prior_context_a": "Repeated retrieval of a fact strengthens the ability to recall it later.",
+      "prior_context_b": "A diary preserves the date and description of an actual event.",
+      "fixed_baseline_delta": 0.0,
+      "meaning_state_initial_l2_difference": 0.05429462352286439,
+      "meaning_state_final_l2_difference": 0.01781884275997157,
+      "mean_activation_trajectory_delta": 0.01041010794885107,
+      "top5_a": [
+        {
+          "id": 24,
+          "text": "Repeated retrieval of a fact strengthens the ability to recall it later.",
+          "peak": 0.6667846218490086
+        },
+        {
+          "id": 29,
+          "text": "A summary reorganizes information while the original source remains available.",
+          "peak": 0.6638599269315923
+        },
+        {
+          "id": 26,
+          "text": "A learner compares a worked example with a new problem to transfer knowledge.",
+          "peak": 0.6413152948688694
+        },
+        {
+          "id": 27,
+          "text": "A mistake can reveal the difference between a prediction and an observation.",
+          "peak": 0.6228604339731212
+        },
+        {
+          "id": 25,
+          "text": "A diary preserves the date and description of an actual event.",
+          "peak": 0.6149858390635529
+        }
+      ],
+      "top5_b": [
+        {
+          "id": 29,
+          "text": "A summary reorganizes information while the original source remains available.",
+          "peak": 0.663671728720987
+        },
+        {
+          "id": 24,
+          "text": "Repeated retrieval of a fact strengthens the ability to recall it later.",
+          "peak": 0.6632214443013048
+        },
+        {
+          "id": 26,
+          "text": "A learner compares a worked example with a new problem to transfer knowledge.",
+          "peak": 0.635723457851574
+        },
+        {
+          "id": 27,
+          "text": "A mistake can reveal the difference between a prediction and an observation.",
+          "peak": 0.6186838856133199
+        },
+        {
+          "id": 25,
+          "text": "A diary preserves the date and description of an actual event.",
+          "peak": 0.6173268767258423
+        }
+      ],
+      "top5_fixed": [
+        {
+          "id": 28,
+          "text": "Spaced practice distributes study sessions over time.",
+          "peak": 0.26393497552255085
+        },
+        {
+          "id": 31,
+          "text": "A notebook records questions that are not yet answered.",
+          "peak": 0.12600163333681869
+        },
+        {
+          "id": 29,
+          "text": "A summary reorganizes information while the original source remains available.",
+          "peak": 0.11759154534479101
+        },
+        {
+          "id": 25,
+          "text": "A diary preserves the date and description of an actual event.",
+          "peak": 0.10833353021488626
+        },
+        {
+          "id": 24,
+          "text": "Repeated retrieval of a fact strengthens the ability to recall it later.",
+          "peak": 0.10019224611512062
+        }
+      ],
+      "context_specific_a": 0.05179878278545569,
+      "context_specific_b": -0.04589456757546251,
+      "top5_intersection": 5
+    },
+    {
+      "case": 5,
+      "anchor": "Shape keys store alternate vertex positions to animate facial expressions.",
+      "prior_context_a": "A bone rig lets an animator pose a character by transforming joints.",
+      "prior_context_b": "A diary preserves the date and description of an actual event.",
+      "fixed_baseline_delta": 0.0,
+      "meaning_state_initial_l2_difference": 0.7274310369804128,
+      "meaning_state_final_l2_difference": 0.24931631824350148,
+      "mean_activation_trajectory_delta": 0.13500308972055,
+      "top5_a": [
+        {
+          "id": 40,
+          "text": "A polished metal surface reflects light strongly and creates specular highlights.",
+          "peak": 0.5433012442121948
+        },
+        {
+          "id": 0,
+          "text": "A convex lens refracts light to form a real image near its focal plane.",
+          "peak": 0.5357838139003082
+        },
+        {
+          "id": 11,
+          "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse.",
+          "peak": 0.5303160671140329
+        },
+        {
+          "id": 13,
+          "text": "A level-of-detail mesh replaces dense geometry when viewed from far away.",
+          "peak": 0.5292216012676423
+        },
+        {
+          "id": 45,
+          "text": "A textured coating scatters reflected light and reduces gloss.",
+          "peak": 0.5257831200600972
+        }
+      ],
+      "top5_b": [
+        {
+          "id": 24,
+          "text": "Repeated retrieval of a fact strengthens the ability to recall it later.",
+          "peak": 0.6481497663977794
+        },
+        {
+          "id": 29,
+          "text": "A summary reorganizes information while the original source remains available.",
+          "peak": 0.6478929742678787
+        },
+        {
+          "id": 26,
+          "text": "A learner compares a worked example with a new problem to transfer knowledge.",
+          "peak": 0.6215130015947564
+        },
+        {
+          "id": 27,
+          "text": "A mistake can reveal the difference between a prediction and an observation.",
+          "peak": 0.6052507834177819
+        },
+        {
+          "id": 25,
+          "text": "A diary preserves the date and description of an actual event.",
+          "peak": 0.6028489875184101
+        }
+      ],
+      "top5_fixed": [
+        {
+          "id": 14,
+          "text": "Shape keys store alternate vertex positions to animate facial expressions.",
+          "peak": 0.26393497552255085
+        },
+        {
+          "id": 10,
+          "text": "A bone rig lets an animator pose a character by transforming joints.",
+          "peak": 0.1351576219093081
+        },
+        {
+          "id": 22,
+          "text": "A cantilever transfers structural loads into a fixed support.",
+          "peak": 0.02236961079967469
+        },
+        {
+          "id": 43,
+          "text": "An elastic polymer returns toward its original shape after deformation.",
+          "peak": 0.018723260912297892
+        },
+        {
+          "id": 42,
+          "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers.",
+          "peak": 0.008222187054296703
+        }
+      ],
+      "context_specific_a": 0.3451243307219547,
+      "context_specific_b": 0.33590972222251847,
+      "top5_intersection": 0
+    },
+    {
+      "case": 6,
+      "anchor": "An atrium admits daylight to several floors of a building.",
+      "prior_context_a": "A glass pavilion lets visitors see the surrounding forest.",
+      "prior_context_b": "A narrow aperture increases depth of field and keeps more of a scene sharp.",
+      "fixed_baseline_delta": 0.0,
+      "meaning_state_initial_l2_difference": 0.308966704542855,
+      "meaning_state_final_l2_difference": 0.02376678269719812,
+      "mean_activation_trajectory_delta": 0.027118610999957132,
+      "top5_a": [
+        {
+          "id": 40,
+          "text": "A polished metal surface reflects light strongly and creates specular highlights.",
+          "peak": 0.5957896914332093
+        },
+        {
+          "id": 45,
+          "text": "A textured coating scatters reflected light and reduces gloss.",
+          "peak": 0.5882205104497705
+        },
+        {
+          "id": 18,
+          "text": "A reflective pond beside a walkway creates a calm view of the sky.",
+          "peak": 0.584840305120813
+        },
+        {
+          "id": 35,
+          "text": "A telescope collects light from distant astronomical sources.",
+          "peak": 0.5833112074269378
+        },
+        {
+          "id": 5,
+          "text": "A polarized filter removes glare from reflective surfaces such as water.",
+          "peak": 0.5799034707589397
+        }
+      ],
+      "top5_b": [
+        {
+          "id": 40,
+          "text": "A polished metal surface reflects light strongly and creates specular highlights.",
+          "peak": 0.6242151460795706
+        },
+        {
+          "id": 0,
+          "text": "A convex lens refracts light to form a real image near its focal plane.",
+          "peak": 0.6234987036287328
+        },
+        {
+          "id": 13,
+          "text": "A level-of-detail mesh replaces dense geometry when viewed from far away.",
+          "peak": 0.6155926544859817
+        },
+        {
+          "id": 11,
+          "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse.",
+          "peak": 0.6108050591775848
+        },
+        {
+          "id": 45,
+          "text": "A textured coating scatters reflected light and reduces gloss.",
+          "peak": 0.6093371592733204
+        }
+      ],
+      "top5_fixed": [
+        {
+          "id": 21,
+          "text": "An atrium admits daylight to several floors of a building.",
+          "peak": 0.26393497552255085
+        },
+        {
+          "id": 17,
+          "text": "Natural ventilation moves cool outside air through openings in a building.",
+          "peak": 0.16012972826812472
+        },
+        {
+          "id": 20,
+          "text": "A glass pavilion lets visitors see the surrounding forest.",
+          "peak": 0.09503561611004635
+        },
+        {
+          "id": 19,
+          "text": "Photovoltaic roof panels convert sunlight into electrical energy.",
+          "peak": 0.0944472467530204
+        },
+        {
+          "id": 16,
+          "text": "Tree canopies cast moving shade across a courtyard in the afternoon.",
+          "peak": 0.09364009994679469
+        }
+      ],
+      "context_specific_a": -0.0033294414557120122,
+      "context_specific_b": 0.07440196965900125,
+      "top5_intersection": 2
+    },
+    {
+      "case": 7,
+      "anchor": "Aluminum alloys are useful where strength and low weight are important.",
+      "prior_context_a": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers.",
+      "prior_context_b": "Transparent glass transmits visible light but some light is reflected.",
+      "fixed_baseline_delta": 0.0,
+      "meaning_state_initial_l2_difference": 0.6160890587269061,
+      "meaning_state_final_l2_difference": 0.10267480000581328,
+      "mean_activation_trajectory_delta": 0.13636157162158752,
+      "top5_a": [
+        {
+          "id": 40,
+          "text": "A polished metal surface reflects light strongly and creates specular highlights.",
+          "peak": 0.5458698748712861
+        },
+        {
+          "id": 0,
+          "text": "A convex lens refracts light to form a real image near its focal plane.",
+          "peak": 0.5333993537964721
+        },
+        {
+          "id": 11,
+          "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse.",
+          "peak": 0.5330952829757566
+        },
+        {
+          "id": 45,
+          "text": "A textured coating scatters reflected light and reduces gloss.",
+          "peak": 0.5290919184200241
+        },
+        {
+          "id": 13,
+          "text": "A level-of-detail mesh replaces dense geometry when viewed from far away.",
+          "peak": 0.5234539048055032
+        }
+      ],
+      "top5_b": [
+        {
+          "id": 40,
+          "text": "A polished metal surface reflects light strongly and creates specular highlights.",
+          "peak": 0.6226324115743127
+        },
+        {
+          "id": 45,
+          "text": "A textured coating scatters reflected light and reduces gloss.",
+          "peak": 0.6118461375732143
+        },
+        {
+          "id": 11,
+          "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse.",
+          "peak": 0.6057719294198962
+        },
+        {
+          "id": 0,
+          "text": "A convex lens refracts light to form a real image near its focal plane.",
+          "peak": 0.600212296448168
+        },
+        {
+          "id": 5,
+          "text": "A polarized filter removes glare from reflective surfaces such as water.",
+          "peak": 0.5951776144082583
+        }
+      ],
+      "top5_fixed": [
+        {
+          "id": 44,
+          "text": "Aluminum alloys are useful where strength and low weight are important.",
+          "peak": 0.26393497552255085
+        },
+        {
+          "id": 41,
+          "text": "Ceramic materials can withstand high temperatures but are often brittle.",
+          "peak": 0.15458936064537876
+        },
+        {
+          "id": 46,
+          "text": "Copper conducts heat and electricity efficiently.",
+          "peak": 0.11155239060516105
+        },
+        {
+          "id": 22,
+          "text": "A cantilever transfers structural loads into a fixed support.",
+          "peak": 0.09548132549529419
+        },
+        {
+          "id": 42,
+          "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers.",
+          "peak": 0.08807415198323407
+        }
+      ],
+      "context_specific_a": -0.046272570301130744,
+      "context_specific_b": 0.15942984943142957,
+      "top5_intersection": 4
+    }
+  ],
+  "checkpoint_exact_30_step_roundtrip_max_error": 0.0,
+  "random_latent_trials": [
+    {
+      "seed": 1011,
+      "ticks_above_threshold": 104,
+      "peak_nodes": 41,
+      "memory_nodes_reached": 41,
+      "latent_norm_final": 0.7299658893336652,
+      "dominant_sequence": [
+        {
+          "t": 17,
+          "id": 0,
+          "text": "A convex lens refracts light to form a real image near its focal plane."
+        },
+        {
+          "t": 26,
+          "id": 40,
+          "text": "A polished metal surface reflects light strongly and creates specular highlights."
+        }
+      ],
+      "max_latent_norm": 0.8
+    },
+    {
+      "seed": 1012,
+      "ticks_above_threshold": 0,
+      "peak_nodes": 0,
+      "memory_nodes_reached": 0,
+      "latent_norm_final": 1.7418495674238708e-07,
+      "dominant_sequence": [],
+      "max_latent_norm": 0.8
+    },
+    {
+      "seed": 1013,
+      "ticks_above_threshold": 0,
+      "peak_nodes": 0,
+      "memory_nodes_reached": 0,
+      "latent_norm_final": 1.7418495674238705e-07,
+      "dominant_sequence": [],
+      "max_latent_norm": 0.8
+    },
+    {
+      "seed": 1014,
+      "ticks_above_threshold": 0,
+      "peak_nodes": 0,
+      "memory_nodes_reached": 0,
+      "latent_norm_final": 1.7418495674238708e-07,
+      "dominant_sequence": [],
+      "max_latent_norm": 0.8
+    },
+    {
+      "seed": 1015,
+      "ticks_above_threshold": 106,
+      "peak_nodes": 48,
+      "memory_nodes_reached": 48,
+      "latent_norm_final": 0.7247081349716025,
+      "dominant_sequence": [
+        {
+          "t": 15,
+          "id": 29,
+          "text": "A summary reorganizes information while the original source remains available."
+        },
+        {
+          "t": 27,
+          "id": 24,
+          "text": "Repeated retrieval of a fact strengthens the ability to recall it later."
+        },
+        {
+          "t": 37,
+          "id": 13,
+          "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+        },
+        {
+          "t": 42,
+          "id": 0,
+          "text": "A convex lens refracts light to form a real image near its focal plane."
+        },
+        {
+          "t": 43,
+          "id": 40,
+          "text": "A polished metal surface reflects light strongly and creates specular highlights."
+        }
+      ],
+      "max_latent_norm": 0.8
+    },
+    {
+      "seed": 1016,
+      "ticks_above_threshold": 0,
+      "peak_nodes": 0,
+      "memory_nodes_reached": 0,
+      "latent_norm_final": 1.7418495674238708e-07,
+      "dominant_sequence": [],
+      "max_latent_norm": 0.8
+    },
+    {
+      "seed": 1017,
+      "ticks_above_threshold": 0,
+      "peak_nodes": 0,
+      "memory_nodes_reached": 0,
+      "latent_norm_final": 1.742352529391405e-07,
+      "dominant_sequence": [],
+      "max_latent_norm": 0.8
+    },
+    {
+      "seed": 1018,
+      "ticks_above_threshold": 115,
+      "peak_nodes": 40,
+      "memory_nodes_reached": 40,
+      "latent_norm_final": 0.7267219580923535,
+      "dominant_sequence": [
+        {
+          "t": 6,
+          "id": 45,
+          "text": "A textured coating scatters reflected light and reduces gloss."
+        },
+        {
+          "t": 9,
+          "id": 40,
+          "text": "A polished metal surface reflects light strongly and creates specular highlights."
+        }
+      ],
+      "max_latent_norm": 0.8
+    },
+    {
+      "seed": 1019,
+      "ticks_above_threshold": 0,
+      "peak_nodes": 0,
+      "memory_nodes_reached": 0,
+      "latent_norm_final": 1.7418495674238708e-07,
+      "dominant_sequence": [],
+      "max_latent_norm": 0.8
+    },
+    {
+      "seed": 1020,
+      "ticks_above_threshold": 0,
+      "peak_nodes": 0,
+      "memory_nodes_reached": 0,
+      "latent_norm_final": 1.7418495674238708e-07,
+      "dominant_sequence": [],
+      "max_latent_norm": 0.8
+    },
+    {
+      "seed": 1021,
+      "ticks_above_threshold": 106,
+      "peak_nodes": 48,
+      "memory_nodes_reached": 48,
+      "latent_norm_final": 0.7246793674995151,
+      "dominant_sequence": [
+        {
+          "t": 15,
+          "id": 25,
+          "text": "A diary preserves the date and description of an actual event."
+        },
+        {
+          "t": 16,
+          "id": 29,
+          "text": "A summary reorganizes information while the original source remains available."
+        },
+        {
+          "t": 26,
+          "id": 24,
+          "text": "Repeated retrieval of a fact strengthens the ability to recall it later."
+        },
+        {
+          "t": 37,
+          "id": 13,
+          "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+        },
+        {
+          "t": 41,
+          "id": 0,
+          "text": "A convex lens refracts light to form a real image near its focal plane."
+        },
+        {
+          "t": 42,
+          "id": 40,
+          "text": "A polished metal surface reflects light strongly and creates specular highlights."
+        }
+      ],
+      "max_latent_norm": 0.8
+    },
+    {
+      "seed": 1022,
+      "ticks_above_threshold": 0,
+      "peak_nodes": 0,
+      "memory_nodes_reached": 0,
+      "latent_norm_final": 1.7418495674238708e-07,
+      "dominant_sequence": [],
+      "max_latent_norm": 0.8
+    },
+    {
+      "seed": 1023,
+      "ticks_above_threshold": 0,
+      "peak_nodes": 0,
+      "memory_nodes_reached": 0,
+      "latent_norm_final": 1.7418495674238708e-07,
+      "dominant_sequence": [],
+      "max_latent_norm": 0.8
+    },
+    {
+      "seed": 1024,
+      "ticks_above_threshold": 0,
+      "peak_nodes": 0,
+      "memory_nodes_reached": 0,
+      "latent_norm_final": 1.7418495674238708e-07,
+      "dominant_sequence": [],
+      "max_latent_norm": 0.8
+    },
+    {
+      "seed": 1025,
+      "ticks_above_threshold": 0,
+      "peak_nodes": 0,
+      "memory_nodes_reached": 0,
+      "latent_norm_final": 1.7418495674238705e-07,
+      "dominant_sequence": [],
+      "max_latent_norm": 0.8
+    },
+    {
+      "seed": 1026,
+      "ticks_above_threshold": 0,
+      "peak_nodes": 0,
+      "memory_nodes_reached": 0,
+      "latent_norm_final": 1.7570285615637451e-07,
+      "dominant_sequence": [],
+      "max_latent_norm": 0.8
+    },
+    {
+      "seed": 1027,
+      "ticks_above_threshold": 106,
+      "peak_nodes": 40,
+      "memory_nodes_reached": 40,
+      "latent_norm_final": 0.7249928065204482,
+      "dominant_sequence": [
+        {
+          "t": 15,
+          "id": 40,
+          "text": "A polished metal surface reflects light strongly and creates specular highlights."
+        }
+      ],
+      "max_latent_norm": 0.8
+    },
+    {
+      "seed": 1028,
+      "ticks_above_threshold": 0,
+      "peak_nodes": 0,
+      "memory_nodes_reached": 0,
+      "latent_norm_final": 1.7418495674238708e-07,
+      "dominant_sequence": [],
+      "max_latent_norm": 0.7999999999999999
+    },
+    {
+      "seed": 1029,
+      "ticks_above_threshold": 0,
+      "peak_nodes": 0,
+      "memory_nodes_reached": 0,
+      "latent_norm_final": 1.741849567423871e-07,
+      "dominant_sequence": [],
+      "max_latent_norm": 0.8
+    },
+    {
+      "seed": 1030,
+      "ticks_above_threshold": 0,
+      "peak_nodes": 0,
+      "memory_nodes_reached": 0,
+      "latent_norm_final": 1.7533278284457928e-07,
+      "dominant_sequence": [],
+      "max_latent_norm": 0.8
+    },
+    {
+      "seed": 1031,
+      "ticks_above_threshold": 0,
+      "peak_nodes": 0,
+      "memory_nodes_reached": 0,
+      "latent_norm_final": 1.7418495674238705e-07,
+      "dominant_sequence": [],
+      "max_latent_norm": 0.7999999999999999
+    },
+    {
+      "seed": 1032,
+      "ticks_above_threshold": 0,
+      "peak_nodes": 0,
+      "memory_nodes_reached": 0,
+      "latent_norm_final": 1.8535992454441238e-07,
+      "dominant_sequence": [],
+      "max_latent_norm": 0.7999999999999999
+    },
+    {
+      "seed": 1033,
+      "ticks_above_threshold": 0,
+      "peak_nodes": 0,
+      "memory_nodes_reached": 0,
+      "latent_norm_final": 1.7418495674238708e-07,
+      "dominant_sequence": [],
+      "max_latent_norm": 0.8000000000000002
+    },
+    {
+      "seed": 1034,
+      "ticks_above_threshold": 109,
+      "peak_nodes": 48,
+      "memory_nodes_reached": 48,
+      "latent_norm_final": 0.7246723987268282,
+      "dominant_sequence": [
+        {
+          "t": 12,
+          "id": 24,
+          "text": "Repeated retrieval of a fact strengthens the ability to recall it later."
+        },
+        {
+          "t": 34,
+          "id": 13,
+          "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+        },
+        {
+          "t": 38,
+          "id": 0,
+          "text": "A convex lens refracts light to form a real image near its focal plane."
+        },
+        {
+          "t": 39,
+          "id": 40,
+          "text": "A polished metal surface reflects light strongly and creates specular highlights."
+        }
+      ],
+      "max_latent_norm": 0.8
+    },
+    {
+      "seed": 1035,
+      "ticks_above_threshold": 108,
+      "peak_nodes": 48,
+      "memory_nodes_reached": 48,
+      "latent_norm_final": 0.7246084958480938,
+      "dominant_sequence": [
+        {
+          "t": 13,
+          "id": 27,
+          "text": "A mistake can reveal the difference between a prediction and an observation."
+        },
+        {
+          "t": 15,
+          "id": 29,
+          "text": "A summary reorganizes information while the original source remains available."
+        },
+        {
+          "t": 23,
+          "id": 24,
+          "text": "Repeated retrieval of a fact strengthens the ability to recall it later."
+        },
+        {
+          "t": 36,
+          "id": 13,
+          "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+        },
+        {
+          "t": 40,
+          "id": 0,
+          "text": "A convex lens refracts light to form a real image near its focal plane."
+        },
+        {
+          "t": 41,
+          "id": 40,
+          "text": "A polished metal surface reflects light strongly and creates specular highlights."
+        }
+      ],
+      "max_latent_norm": 0.7999999999999999
+    },
+    {
+      "seed": 1036,
+      "ticks_above_threshold": 0,
+      "peak_nodes": 0,
+      "memory_nodes_reached": 0,
+      "latent_norm_final": 1.761300851858861e-07,
+      "dominant_sequence": [],
+      "max_latent_norm": 0.8
+    },
+    {
+      "seed": 1037,
+      "ticks_above_threshold": 0,
+      "peak_nodes": 0,
+      "memory_nodes_reached": 0,
+      "latent_norm_final": 1.7418495674238705e-07,
+      "dominant_sequence": [],
+      "max_latent_norm": 0.7999999999999999
+    },
+    {
+      "seed": 1038,
+      "ticks_above_threshold": 0,
+      "peak_nodes": 0,
+      "memory_nodes_reached": 0,
+      "latent_norm_final": 1.7504417734296393e-07,
+      "dominant_sequence": [],
+      "max_latent_norm": 0.8000000000000002
+    },
+    {
+      "seed": 1039,
+      "ticks_above_threshold": 0,
+      "peak_nodes": 0,
+      "memory_nodes_reached": 0,
+      "latent_norm_final": 1.7436300220440106e-07,
+      "dominant_sequence": [],
+      "max_latent_norm": 0.8
+    },
+    {
+      "seed": 1040,
+      "ticks_above_threshold": 0,
+      "peak_nodes": 0,
+      "memory_nodes_reached": 0,
+      "latent_norm_final": 1.7418495674238708e-07,
+      "dominant_sequence": [],
+      "max_latent_norm": 0.8
+    }
+  ],
+  "summary": {
+    "cases": 8,
+    "average_trajectory_delta": 0.05473955371466944,
+    "average_final_z_delta": 0.060263554637201844,
+    "top5_mean_overlap": 2.75,
+    "context_a_preference_positive": 6,
+    "context_b_preference_positive": 3,
+    "random_latent_trials_with_any_memory_activity": 7,
+    "random_seed_count": 30
+  }
+}

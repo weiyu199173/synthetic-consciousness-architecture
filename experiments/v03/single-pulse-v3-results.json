@@ -1,0 +1,5412 @@
+{
+  "initial_fixed": {
+    "summary": {
+      "active_ticks": 29.145833333333332,
+      "last_active_tick": 49.166666666666664,
+      "nodes_reached": 38.333333333333336,
+      "peak_nodes": 38.291666666666664,
+      "transitions": 4.458333333333333,
+      "still_active_at_120": 0.020833333333333332
+    },
+    "rows": [
+      {
+        "initial_node": 0,
+        "active_ticks": 33,
+        "last_active_tick": 32,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 7,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 0,
+            "text": "A convex lens refracts light to form a real image near its focal plane."
+          },
+          {
+            "tick": 3,
+            "node": 15,
+            "text": "A perspective camera in a 3D scene recreates optical projection and focal length."
+          },
+          {
+            "tick": 4,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 11,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 12,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 15,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 21,
+            "node": 28,
+            "text": "Spaced practice distributes study sessions over time."
+          },
+          {
+            "tick": 22,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 1,
+        "active_ticks": 28,
+        "last_active_tick": 30,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 4,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 1,
+            "text": "A mirror redirects incident rays according to the law of reflection."
+          },
+          {
+            "tick": 6,
+            "node": 24,
+            "text": "Repeated retrieval of a fact strengthens the ability to recall it later."
+          },
+          {
+            "tick": 7,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          },
+          {
+            "tick": 21,
+            "node": 31,
+            "text": "A notebook records questions that are not yet answered."
+          },
+          {
+            "tick": 22,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 2,
+        "active_ticks": 34,
+        "last_active_tick": 40,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 4,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 2,
+            "text": "Diffraction causes light waves to spread around small openings."
+          },
+          {
+            "tick": 9,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 14,
+            "node": 42,
+            "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers."
+          },
+          {
+            "tick": 17,
+            "node": 22,
+            "text": "A cantilever transfers structural loads into a fixed support."
+          },
+          {
+            "tick": 27,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 3,
+        "active_ticks": 37,
+        "last_active_tick": 36,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 9,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 3,
+            "text": "A narrow aperture increases depth of field and keeps more of a scene sharp."
+          },
+          {
+            "tick": 4,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 7,
+            "node": 15,
+            "text": "A perspective camera in a 3D scene recreates optical projection and focal length."
+          },
+          {
+            "tick": 8,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 12,
+            "node": 9,
+            "text": "UV mapping unwraps a three-dimensional surface into two-dimensional texture coordinates."
+          },
+          {
+            "tick": 14,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 15,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 18,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 24,
+            "node": 28,
+            "text": "Spaced practice distributes study sessions over time."
+          },
+          {
+            "tick": 25,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 4,
+        "active_ticks": 36,
+        "last_active_tick": 48,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 4,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 4,
+            "text": "Light scattering in mist makes distant mountains appear hazy."
+          },
+          {
+            "tick": 15,
+            "node": 22,
+            "text": "A cantilever transfers structural loads into a fixed support."
+          },
+          {
+            "tick": 17,
+            "node": 43,
+            "text": "An elastic polymer returns toward its original shape after deformation."
+          },
+          {
+            "tick": 18,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 34,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 5,
+        "active_ticks": 40,
+        "last_active_tick": 44,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 5,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 5,
+            "text": "A polarized filter removes glare from reflective surfaces such as water."
+          },
+          {
+            "tick": 7,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 11,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 12,
+            "node": 21,
+            "text": "An atrium admits daylight to several floors of a building."
+          },
+          {
+            "tick": 16,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 30,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 6,
+        "active_ticks": 35,
+        "last_active_tick": 38,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 7,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 6,
+            "text": "Photographs with a shallow depth of field isolate a subject from its background."
+          },
+          {
+            "tick": 6,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 11,
+            "node": 15,
+            "text": "A perspective camera in a 3D scene recreates optical projection and focal length."
+          },
+          {
+            "tick": 13,
+            "node": 1,
+            "text": "A mirror redirects incident rays according to the law of reflection."
+          },
+          {
+            "tick": 14,
+            "node": 7,
+            "text": "Glowing lines are visible because luminous surfaces emit photons."
+          },
+          {
+            "tick": 17,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 21,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 27,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 7,
+        "active_ticks": 37,
+        "last_active_tick": 42,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 6,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 7,
+            "text": "Glowing lines are visible because luminous surfaces emit photons."
+          },
+          {
+            "tick": 9,
+            "node": 39,
+            "text": "A nebula contains clouds of gas and dust illuminated by nearby stars."
+          },
+          {
+            "tick": 10,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 14,
+            "node": 22,
+            "text": "A cantilever transfers structural loads into a fixed support."
+          },
+          {
+            "tick": 17,
+            "node": 43,
+            "text": "An elastic polymer returns toward its original shape after deformation."
+          },
+          {
+            "tick": 22,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 28,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 8,
+        "active_ticks": 33,
+        "last_active_tick": 38,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 9,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 9,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 11,
+            "node": 15,
+            "text": "A perspective camera in a 3D scene recreates optical projection and focal length."
+          },
+          {
+            "tick": 12,
+            "node": 0,
+            "text": "A convex lens refracts light to form a real image near its focal plane."
+          },
+          {
+            "tick": 13,
+            "node": 32,
+            "text": "A gravitational lens bends the path of light near a massive object."
+          },
+          {
+            "tick": 14,
+            "node": 40,
+            "text": "A polished metal surface reflects light strongly and creates specular highlights."
+          },
+          {
+            "tick": 15,
+            "node": 7,
+            "text": "Glowing lines are visible because luminous surfaces emit photons."
+          },
+          {
+            "tick": 18,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 21,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 28,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 9,
+        "active_ticks": 32,
+        "last_active_tick": 52,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 3,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 9,
+            "text": "UV mapping unwraps a three-dimensional surface into two-dimensional texture coordinates."
+          },
+          {
+            "tick": 23,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 35,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 41,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 10,
+        "active_ticks": 19,
+        "last_active_tick": 113,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 7,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 10,
+            "text": "A bone rig lets an animator pose a character by transforming joints."
+          },
+          {
+            "tick": 97,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 99,
+            "node": 11,
+            "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse."
+          },
+          {
+            "tick": 101,
+            "node": 40,
+            "text": "A polished metal surface reflects light strongly and creates specular highlights."
+          },
+          {
+            "tick": 102,
+            "node": 47,
+            "text": "Transparent glass transmits visible light but some light is reflected."
+          },
+          {
+            "tick": 105,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 109,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 110,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 11,
+        "active_ticks": 41,
+        "last_active_tick": 40,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 5,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 11,
+            "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse."
+          },
+          {
+            "tick": 3,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 10,
+            "node": 22,
+            "text": "A cantilever transfers structural loads into a fixed support."
+          },
+          {
+            "tick": 11,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 18,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 26,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 12,
+        "active_ticks": 35,
+        "last_active_tick": 53,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 4,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 12,
+            "text": "Baking light into a texture saves rendering time in an interactive scene."
+          },
+          {
+            "tick": 21,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 32,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 33,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 39,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 13,
+        "active_ticks": 36,
+        "last_active_tick": 35,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 6,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 10,
+            "node": 15,
+            "text": "A perspective camera in a 3D scene recreates optical projection and focal length."
+          },
+          {
+            "tick": 12,
+            "node": 1,
+            "text": "A mirror redirects incident rays according to the law of reflection."
+          },
+          {
+            "tick": 13,
+            "node": 7,
+            "text": "Glowing lines are visible because luminous surfaces emit photons."
+          },
+          {
+            "tick": 15,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 19,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 24,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 14,
+        "active_ticks": 10,
+        "last_active_tick": 120,
+        "nodes_reached": 40,
+        "peak_nodes": 40,
+        "transitions": 2,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 14,
+            "text": "Shape keys store alternate vertex positions to animate facial expressions."
+          },
+          {
+            "tick": 113,
+            "node": 47,
+            "text": "Transparent glass transmits visible light but some light is reflected."
+          },
+          {
+            "tick": 119,
+            "node": 11,
+            "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse."
+          }
+        ],
+        "still_active_at_120": true
+      },
+      {
+        "initial_node": 15,
+        "active_ticks": 36,
+        "last_active_tick": 35,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 9,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 15,
+            "text": "A perspective camera in a 3D scene recreates optical projection and focal length."
+          },
+          {
+            "tick": 3,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 5,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 12,
+            "node": 3,
+            "text": "A narrow aperture increases depth of field and keeps more of a scene sharp."
+          },
+          {
+            "tick": 13,
+            "node": 2,
+            "text": "Diffraction causes light waves to spread around small openings."
+          },
+          {
+            "tick": 14,
+            "node": 7,
+            "text": "Glowing lines are visible because luminous surfaces emit photons."
+          },
+          {
+            "tick": 16,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 20,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 25,
+            "node": 28,
+            "text": "Spaced practice distributes study sessions over time."
+          },
+          {
+            "tick": 26,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 16,
+        "active_ticks": 32,
+        "last_active_tick": 56,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 3,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 28,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 37,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 46,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 17,
+        "active_ticks": 31,
+        "last_active_tick": 72,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 4,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 17,
+            "text": "Natural ventilation moves cool outside air through openings in a building."
+          },
+          {
+            "tick": 44,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 60,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 61,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 62,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 18,
+        "active_ticks": 48,
+        "last_active_tick": 47,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 8,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 18,
+            "text": "A reflective pond beside a walkway creates a calm view of the sky."
+          },
+          {
+            "tick": 3,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 6,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 10,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 13,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 15,
+            "node": 42,
+            "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers."
+          },
+          {
+            "tick": 17,
+            "node": 43,
+            "text": "An elastic polymer returns toward its original shape after deformation."
+          },
+          {
+            "tick": 19,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 33,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 19,
+        "active_ticks": 29,
+        "last_active_tick": 65,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 4,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 40,
+            "node": 42,
+            "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers."
+          },
+          {
+            "tick": 41,
+            "node": 22,
+            "text": "A cantilever transfers structural loads into a fixed support."
+          },
+          {
+            "tick": 42,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 55,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 20,
+        "active_ticks": 35,
+        "last_active_tick": 53,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 3,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 20,
+            "text": "A glass pavilion lets visitors see the surrounding forest."
+          },
+          {
+            "tick": 21,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 34,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 40,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 21,
+        "active_ticks": 13,
+        "last_active_tick": 40,
+        "nodes_reached": 5,
+        "peak_nodes": 3,
+        "transitions": 1,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 21,
+            "text": "An atrium admits daylight to several floors of a building."
+          },
+          {
+            "tick": 31,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 22,
+        "active_ticks": 18,
+        "last_active_tick": 113,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 6,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 22,
+            "text": "A cantilever transfers structural loads into a fixed support."
+          },
+          {
+            "tick": 99,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 103,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 108,
+            "node": 11,
+            "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse."
+          },
+          {
+            "tick": 109,
+            "node": 47,
+            "text": "Transparent glass transmits visible light but some light is reflected."
+          },
+          {
+            "tick": 110,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 111,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 23,
+        "active_ticks": 29,
+        "last_active_tick": 66,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 6,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 40,
+            "node": 6,
+            "text": "Photographs with a shallow depth of field isolate a subject from its background."
+          },
+          {
+            "tick": 41,
+            "node": 21,
+            "text": "An atrium admits daylight to several floors of a building."
+          },
+          {
+            "tick": 42,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 43,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 55,
+            "node": 28,
+            "text": "Spaced practice distributes study sessions over time."
+          },
+          {
+            "tick": 56,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 24,
+        "active_ticks": 24,
+        "last_active_tick": 23,
+        "nodes_reached": 8,
+        "peak_nodes": 8,
+        "transitions": 1,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 24,
+            "text": "Repeated retrieval of a fact strengthens the ability to recall it later."
+          },
+          {
+            "tick": 4,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 25,
+        "active_ticks": 26,
+        "last_active_tick": 25,
+        "nodes_reached": 8,
+        "peak_nodes": 8,
+        "transitions": 1,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 25,
+            "text": "A diary preserves the date and description of an actual event."
+          },
+          {
+            "tick": 3,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 26,
+        "active_ticks": 24,
+        "last_active_tick": 23,
+        "nodes_reached": 8,
+        "peak_nodes": 8,
+        "transitions": 2,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 26,
+            "text": "A learner compares a worked example with a new problem to transfer knowledge."
+          },
+          {
+            "tick": 3,
+            "node": 24,
+            "text": "Repeated retrieval of a fact strengthens the ability to recall it later."
+          },
+          {
+            "tick": 5,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 27,
+        "active_ticks": 26,
+        "last_active_tick": 25,
+        "nodes_reached": 8,
+        "peak_nodes": 8,
+        "transitions": 2,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 27,
+            "text": "A mistake can reveal the difference between a prediction and an observation."
+          },
+          {
+            "tick": 3,
+            "node": 24,
+            "text": "Repeated retrieval of a fact strengthens the ability to recall it later."
+          },
+          {
+            "tick": 5,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 28,
+        "active_ticks": 26,
+        "last_active_tick": 25,
+        "nodes_reached": 8,
+        "peak_nodes": 8,
+        "transitions": 1,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 28,
+            "text": "Spaced practice distributes study sessions over time."
+          },
+          {
+            "tick": 3,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 29,
+        "active_ticks": 24,
+        "last_active_tick": 23,
+        "nodes_reached": 8,
+        "peak_nodes": 8,
+        "transitions": 0,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 30,
+        "active_ticks": 24,
+        "last_active_tick": 26,
+        "nodes_reached": 8,
+        "peak_nodes": 8,
+        "transitions": 1,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 30,
+            "text": "An analogy links an unfamiliar concept with a familiar concept."
+          },
+          {
+            "tick": 5,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 31,
+        "active_ticks": 24,
+        "last_active_tick": 28,
+        "nodes_reached": 8,
+        "peak_nodes": 8,
+        "transitions": 1,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 31,
+            "text": "A notebook records questions that are not yet answered."
+          },
+          {
+            "tick": 7,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 32,
+        "active_ticks": 35,
+        "last_active_tick": 34,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 7,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 32,
+            "text": "A gravitational lens bends the path of light near a massive object."
+          },
+          {
+            "tick": 4,
+            "node": 0,
+            "text": "A convex lens refracts light to form a real image near its focal plane."
+          },
+          {
+            "tick": 5,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 9,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 13,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 17,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 23,
+            "node": 28,
+            "text": "Spaced practice distributes study sessions over time."
+          },
+          {
+            "tick": 24,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 33,
+        "active_ticks": 32,
+        "last_active_tick": 45,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 5,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 33,
+            "text": "A black hole event horizon is a boundary from which light cannot escape."
+          },
+          {
+            "tick": 16,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 21,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 26,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 33,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 34,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 34,
+        "active_ticks": 30,
+        "last_active_tick": 62,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 4,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 34,
+            "text": "An accretion disk radiates energy as gas moves around a compact object."
+          },
+          {
+            "tick": 35,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 37,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 40,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 51,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 35,
+        "active_ticks": 41,
+        "last_active_tick": 40,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 6,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 35,
+            "text": "A telescope collects light from distant astronomical sources."
+          },
+          {
+            "tick": 3,
+            "node": 34,
+            "text": "An accretion disk radiates energy as gas moves around a compact object."
+          },
+          {
+            "tick": 8,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 10,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 13,
+            "node": 11,
+            "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse."
+          },
+          {
+            "tick": 14,
+            "node": 42,
+            "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers."
+          },
+          {
+            "tick": 26,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 36,
+        "active_ticks": 34,
+        "last_active_tick": 50,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 6,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 36,
+            "text": "Stellar spectra reveal chemical composition through absorption lines."
+          },
+          {
+            "tick": 19,
+            "node": 43,
+            "text": "An elastic polymer returns toward its original shape after deformation."
+          },
+          {
+            "tick": 25,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 32,
+            "node": 38,
+            "text": "The redshift of a galaxy is related to the expansion of the universe."
+          },
+          {
+            "tick": 34,
+            "node": 39,
+            "text": "A nebula contains clouds of gas and dust illuminated by nearby stars."
+          },
+          {
+            "tick": 36,
+            "node": 17,
+            "text": "Natural ventilation moves cool outside air through openings in a building."
+          },
+          {
+            "tick": 37,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 37,
+        "active_ticks": 28,
+        "last_active_tick": 76,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 6,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 37,
+            "text": "A planet's orbit is determined by its motion and the gravitational field."
+          },
+          {
+            "tick": 51,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 58,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 59,
+            "node": 45,
+            "text": "A textured coating scatters reflected light and reduces gloss."
+          },
+          {
+            "tick": 60,
+            "node": 11,
+            "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse."
+          },
+          {
+            "tick": 61,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 66,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 38,
+        "active_ticks": 32,
+        "last_active_tick": 60,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 6,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 38,
+            "text": "The redshift of a galaxy is related to the expansion of the universe."
+          },
+          {
+            "tick": 31,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 35,
+            "node": 6,
+            "text": "Photographs with a shallow depth of field isolate a subject from its background."
+          },
+          {
+            "tick": 36,
+            "node": 35,
+            "text": "A telescope collects light from distant astronomical sources."
+          },
+          {
+            "tick": 37,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 44,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 48,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 39,
+        "active_ticks": 36,
+        "last_active_tick": 47,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 5,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 39,
+            "text": "A nebula contains clouds of gas and dust illuminated by nearby stars."
+          },
+          {
+            "tick": 15,
+            "node": 42,
+            "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers."
+          },
+          {
+            "tick": 21,
+            "node": 43,
+            "text": "An elastic polymer returns toward its original shape after deformation."
+          },
+          {
+            "tick": 27,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 33,
+            "node": 34,
+            "text": "An accretion disk radiates energy as gas moves around a compact object."
+          },
+          {
+            "tick": 34,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 40,
+        "active_ticks": 39,
+        "last_active_tick": 38,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 6,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 40,
+            "text": "A polished metal surface reflects light strongly and creates specular highlights."
+          },
+          {
+            "tick": 3,
+            "node": 45,
+            "text": "A textured coating scatters reflected light and reduces gloss."
+          },
+          {
+            "tick": 5,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 10,
+            "node": 42,
+            "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers."
+          },
+          {
+            "tick": 11,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 16,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 25,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 41,
+        "active_ticks": 2,
+        "last_active_tick": 1,
+        "nodes_reached": 1,
+        "peak_nodes": 1,
+        "transitions": 0,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 42,
+        "active_ticks": 16,
+        "last_active_tick": 115,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 5,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 42,
+            "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers."
+          },
+          {
+            "tick": 102,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 110,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 112,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 113,
+            "node": 42,
+            "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers."
+          },
+          {
+            "tick": 114,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 43,
+        "active_ticks": 20,
+        "last_active_tick": 111,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 10,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 43,
+            "text": "An elastic polymer returns toward its original shape after deformation."
+          },
+          {
+            "tick": 94,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 96,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 99,
+            "node": 11,
+            "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse."
+          },
+          {
+            "tick": 101,
+            "node": 40,
+            "text": "A polished metal surface reflects light strongly and creates specular highlights."
+          },
+          {
+            "tick": 102,
+            "node": 45,
+            "text": "A textured coating scatters reflected light and reduces gloss."
+          },
+          {
+            "tick": 103,
+            "node": 47,
+            "text": "Transparent glass transmits visible light but some light is reflected."
+          },
+          {
+            "tick": 104,
+            "node": 20,
+            "text": "A glass pavilion lets visitors see the surrounding forest."
+          },
+          {
+            "tick": 105,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 106,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 107,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 44,
+        "active_ticks": 2,
+        "last_active_tick": 1,
+        "nodes_reached": 2,
+        "peak_nodes": 2,
+        "transitions": 0,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 44,
+            "text": "Aluminum alloys are useful where strength and low weight are important."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 45,
+        "active_ticks": 43,
+        "last_active_tick": 42,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 6,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 45,
+            "text": "A textured coating scatters reflected light and reduces gloss."
+          },
+          {
+            "tick": 5,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 10,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 11,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 15,
+            "node": 21,
+            "text": "An atrium admits daylight to several floors of a building."
+          },
+          {
+            "tick": 16,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 28,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 46,
+        "active_ticks": 18,
+        "last_active_tick": 92,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 2,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 46,
+            "text": "Copper conducts heat and electricity efficiently."
+          },
+          {
+            "tick": 77,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 81,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 47,
+        "active_ticks": 36,
+        "last_active_tick": 40,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 5,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 47,
+            "text": "Transparent glass transmits visible light but some light is reflected."
+          },
+          {
+            "tick": 8,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 14,
+            "node": 22,
+            "text": "A cantilever transfers structural loads into a fixed support."
+          },
+          {
+            "tick": 16,
+            "node": 10,
+            "text": "A bone rig lets an animator pose a character by transforming joints."
+          },
+          {
+            "tick": 17,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 28,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      }
+    ]
+  },
+  "learned_frozen": {
+    "summary": {
+      "active_ticks": 34.104166666666664,
+      "last_active_tick": 42.5625,
+      "nodes_reached": 39.416666666666664,
+      "peak_nodes": 39.416666666666664,
+      "transitions": 4.354166666666667,
+      "still_active_at_120": 0.0
+    },
+    "rows": [
+      {
+        "initial_node": 0,
+        "active_ticks": 34,
+        "last_active_tick": 33,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 6,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 0,
+            "text": "A convex lens refracts light to form a real image near its focal plane."
+          },
+          {
+            "tick": 3,
+            "node": 15,
+            "text": "A perspective camera in a 3D scene recreates optical projection and focal length."
+          },
+          {
+            "tick": 4,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 11,
+            "node": 7,
+            "text": "Glowing lines are visible because luminous surfaces emit photons."
+          },
+          {
+            "tick": 12,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 14,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 18,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 1,
+        "active_ticks": 34,
+        "last_active_tick": 34,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 7,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 1,
+            "text": "A mirror redirects incident rays according to the law of reflection."
+          },
+          {
+            "tick": 4,
+            "node": 30,
+            "text": "An analogy links an unfamiliar concept with a familiar concept."
+          },
+          {
+            "tick": 5,
+            "node": 26,
+            "text": "A learner compares a worked example with a new problem to transfer knowledge."
+          },
+          {
+            "tick": 6,
+            "node": 24,
+            "text": "Repeated retrieval of a fact strengthens the ability to recall it later."
+          },
+          {
+            "tick": 7,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          },
+          {
+            "tick": 10,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 12,
+            "node": 39,
+            "text": "A nebula contains clouds of gas and dust illuminated by nearby stars."
+          },
+          {
+            "tick": 17,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 2,
+        "active_ticks": 36,
+        "last_active_tick": 38,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 7,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 2,
+            "text": "Diffraction causes light waves to spread around small openings."
+          },
+          {
+            "tick": 6,
+            "node": 32,
+            "text": "A gravitational lens bends the path of light near a massive object."
+          },
+          {
+            "tick": 7,
+            "node": 0,
+            "text": "A convex lens refracts light to form a real image near its focal plane."
+          },
+          {
+            "tick": 8,
+            "node": 15,
+            "text": "A perspective camera in a 3D scene recreates optical projection and focal length."
+          },
+          {
+            "tick": 9,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 14,
+            "node": 42,
+            "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers."
+          },
+          {
+            "tick": 17,
+            "node": 22,
+            "text": "A cantilever transfers structural loads into a fixed support."
+          },
+          {
+            "tick": 21,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 3,
+        "active_ticks": 37,
+        "last_active_tick": 36,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 7,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 3,
+            "text": "A narrow aperture increases depth of field and keeps more of a scene sharp."
+          },
+          {
+            "tick": 4,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 9,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 12,
+            "node": 9,
+            "text": "UV mapping unwraps a three-dimensional surface into two-dimensional texture coordinates."
+          },
+          {
+            "tick": 13,
+            "node": 36,
+            "text": "Stellar spectra reveal chemical composition through absorption lines."
+          },
+          {
+            "tick": 14,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 16,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 20,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 4,
+        "active_ticks": 39,
+        "last_active_tick": 43,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 5,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 4,
+            "text": "Light scattering in mist makes distant mountains appear hazy."
+          },
+          {
+            "tick": 7,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 9,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 16,
+            "node": 22,
+            "text": "A cantilever transfers structural loads into a fixed support."
+          },
+          {
+            "tick": 17,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 26,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 5,
+        "active_ticks": 41,
+        "last_active_tick": 40,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 6,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 5,
+            "text": "A polarized filter removes glare from reflective surfaces such as water."
+          },
+          {
+            "tick": 3,
+            "node": 45,
+            "text": "A textured coating scatters reflected light and reduces gloss."
+          },
+          {
+            "tick": 6,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 12,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 14,
+            "node": 21,
+            "text": "An atrium admits daylight to several floors of a building."
+          },
+          {
+            "tick": 15,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 23,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 6,
+        "active_ticks": 38,
+        "last_active_tick": 37,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 7,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 6,
+            "text": "Photographs with a shallow depth of field isolate a subject from its background."
+          },
+          {
+            "tick": 3,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 13,
+            "node": 40,
+            "text": "A polished metal surface reflects light strongly and creates specular highlights."
+          },
+          {
+            "tick": 14,
+            "node": 7,
+            "text": "Glowing lines are visible because luminous surfaces emit photons."
+          },
+          {
+            "tick": 15,
+            "node": 36,
+            "text": "Stellar spectra reveal chemical composition through absorption lines."
+          },
+          {
+            "tick": 16,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 19,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 22,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 7,
+        "active_ticks": 40,
+        "last_active_tick": 39,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 5,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 7,
+            "text": "Glowing lines are visible because luminous surfaces emit photons."
+          },
+          {
+            "tick": 7,
+            "node": 36,
+            "text": "Stellar spectra reveal chemical composition through absorption lines."
+          },
+          {
+            "tick": 8,
+            "node": 39,
+            "text": "A nebula contains clouds of gas and dust illuminated by nearby stars."
+          },
+          {
+            "tick": 10,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 14,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 22,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 8,
+        "active_ticks": 37,
+        "last_active_tick": 36,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 7,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 5,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 13,
+            "node": 0,
+            "text": "A convex lens refracts light to form a real image near its focal plane."
+          },
+          {
+            "tick": 14,
+            "node": 40,
+            "text": "A polished metal surface reflects light strongly and creates specular highlights."
+          },
+          {
+            "tick": 15,
+            "node": 7,
+            "text": "Glowing lines are visible because luminous surfaces emit photons."
+          },
+          {
+            "tick": 16,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 19,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 23,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 9,
+        "active_ticks": 33,
+        "last_active_tick": 44,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 7,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 9,
+            "text": "UV mapping unwraps a three-dimensional surface into two-dimensional texture coordinates."
+          },
+          {
+            "tick": 14,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 17,
+            "node": 3,
+            "text": "A narrow aperture increases depth of field and keeps more of a scene sharp."
+          },
+          {
+            "tick": 19,
+            "node": 40,
+            "text": "A polished metal surface reflects light strongly and creates specular highlights."
+          },
+          {
+            "tick": 20,
+            "node": 7,
+            "text": "Glowing lines are visible because luminous surfaces emit photons."
+          },
+          {
+            "tick": 22,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 23,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 29,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 10,
+        "active_ticks": 33,
+        "last_active_tick": 79,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 2,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 10,
+            "text": "A bone rig lets an animator pose a character by transforming joints."
+          },
+          {
+            "tick": 50,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 65,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 11,
+        "active_ticks": 38,
+        "last_active_tick": 37,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 4,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 11,
+            "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse."
+          },
+          {
+            "tick": 3,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 11,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 14,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 21,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 12,
+        "active_ticks": 36,
+        "last_active_tick": 45,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 4,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 12,
+            "text": "Baking light into a texture saves rendering time in an interactive scene."
+          },
+          {
+            "tick": 12,
+            "node": 22,
+            "text": "A cantilever transfers structural loads into a fixed support."
+          },
+          {
+            "tick": 13,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 19,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 28,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 13,
+        "active_ticks": 36,
+        "last_active_tick": 35,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 5,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 10,
+            "node": 15,
+            "text": "A perspective camera in a 3D scene recreates optical projection and focal length."
+          },
+          {
+            "tick": 12,
+            "node": 7,
+            "text": "Glowing lines are visible because luminous surfaces emit photons."
+          },
+          {
+            "tick": 13,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 19,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 20,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 14,
+        "active_ticks": 33,
+        "last_active_tick": 84,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 2,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 14,
+            "text": "Shape keys store alternate vertex positions to animate facial expressions."
+          },
+          {
+            "tick": 54,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 69,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 15,
+        "active_ticks": 36,
+        "last_active_tick": 35,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 8,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 15,
+            "text": "A perspective camera in a 3D scene recreates optical projection and focal length."
+          },
+          {
+            "tick": 3,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 5,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 12,
+            "node": 3,
+            "text": "A narrow aperture increases depth of field and keeps more of a scene sharp."
+          },
+          {
+            "tick": 13,
+            "node": 7,
+            "text": "Glowing lines are visible because luminous surfaces emit photons."
+          },
+          {
+            "tick": 14,
+            "node": 36,
+            "text": "Stellar spectra reveal chemical composition through absorption lines."
+          },
+          {
+            "tick": 15,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 19,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 21,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 16,
+        "active_ticks": 49,
+        "last_active_tick": 48,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 7,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 4,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 14,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 16,
+            "node": 46,
+            "text": "Copper conducts heat and electricity efficiently."
+          },
+          {
+            "tick": 17,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 20,
+            "node": 40,
+            "text": "A polished metal surface reflects light strongly and creates specular highlights."
+          },
+          {
+            "tick": 21,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 32,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 17,
+        "active_ticks": 32,
+        "last_active_tick": 52,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 4,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 17,
+            "text": "Natural ventilation moves cool outside air through openings in a building."
+          },
+          {
+            "tick": 24,
+            "node": 3,
+            "text": "A narrow aperture increases depth of field and keeps more of a scene sharp."
+          },
+          {
+            "tick": 25,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 36,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 52,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 18,
+        "active_ticks": 43,
+        "last_active_tick": 42,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 7,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 18,
+            "text": "A reflective pond beside a walkway creates a calm view of the sky."
+          },
+          {
+            "tick": 3,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 6,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 11,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 14,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 16,
+            "node": 42,
+            "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers."
+          },
+          {
+            "tick": 17,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 25,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 19,
+        "active_ticks": 36,
+        "last_active_tick": 54,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 4,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 22,
+            "node": 40,
+            "text": "A polished metal surface reflects light strongly and creates specular highlights."
+          },
+          {
+            "tick": 23,
+            "node": 2,
+            "text": "Diffraction causes light waves to spread around small openings."
+          },
+          {
+            "tick": 24,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 37,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 20,
+        "active_ticks": 46,
+        "last_active_tick": 45,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 7,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 20,
+            "text": "A glass pavilion lets visitors see the surrounding forest."
+          },
+          {
+            "tick": 3,
+            "node": 21,
+            "text": "An atrium admits daylight to several floors of a building."
+          },
+          {
+            "tick": 4,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 12,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 16,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 18,
+            "node": 42,
+            "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers."
+          },
+          {
+            "tick": 19,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 28,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 21,
+        "active_ticks": 47,
+        "last_active_tick": 57,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 4,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 21,
+            "text": "An atrium admits daylight to several floors of a building."
+          },
+          {
+            "tick": 14,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          },
+          {
+            "tick": 33,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 37,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 38,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 22,
+        "active_ticks": 34,
+        "last_active_tick": 80,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 3,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 22,
+            "text": "A cantilever transfers structural loads into a fixed support."
+          },
+          {
+            "tick": 3,
+            "node": 10,
+            "text": "A bone rig lets an animator pose a character by transforming joints."
+          },
+          {
+            "tick": 51,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 66,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 23,
+        "active_ticks": 36,
+        "last_active_tick": 54,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 4,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 22,
+            "node": 40,
+            "text": "A polished metal surface reflects light strongly and creates specular highlights."
+          },
+          {
+            "tick": 23,
+            "node": 2,
+            "text": "Diffraction causes light waves to spread around small openings."
+          },
+          {
+            "tick": 24,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 37,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 24,
+        "active_ticks": 28,
+        "last_active_tick": 27,
+        "nodes_reached": 8,
+        "peak_nodes": 8,
+        "transitions": 1,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 24,
+            "text": "Repeated retrieval of a fact strengthens the ability to recall it later."
+          },
+          {
+            "tick": 4,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 25,
+        "active_ticks": 29,
+        "last_active_tick": 28,
+        "nodes_reached": 8,
+        "peak_nodes": 8,
+        "transitions": 1,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 25,
+            "text": "A diary preserves the date and description of an actual event."
+          },
+          {
+            "tick": 3,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 26,
+        "active_ticks": 28,
+        "last_active_tick": 27,
+        "nodes_reached": 8,
+        "peak_nodes": 8,
+        "transitions": 2,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 26,
+            "text": "A learner compares a worked example with a new problem to transfer knowledge."
+          },
+          {
+            "tick": 3,
+            "node": 24,
+            "text": "Repeated retrieval of a fact strengthens the ability to recall it later."
+          },
+          {
+            "tick": 5,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 27,
+        "active_ticks": 29,
+        "last_active_tick": 28,
+        "nodes_reached": 8,
+        "peak_nodes": 8,
+        "transitions": 2,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 27,
+            "text": "A mistake can reveal the difference between a prediction and an observation."
+          },
+          {
+            "tick": 3,
+            "node": 24,
+            "text": "Repeated retrieval of a fact strengthens the ability to recall it later."
+          },
+          {
+            "tick": 5,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 28,
+        "active_ticks": 29,
+        "last_active_tick": 28,
+        "nodes_reached": 8,
+        "peak_nodes": 8,
+        "transitions": 1,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 28,
+            "text": "Spaced practice distributes study sessions over time."
+          },
+          {
+            "tick": 3,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 29,
+        "active_ticks": 28,
+        "last_active_tick": 27,
+        "nodes_reached": 8,
+        "peak_nodes": 8,
+        "transitions": 0,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 30,
+        "active_ticks": 30,
+        "last_active_tick": 29,
+        "nodes_reached": 8,
+        "peak_nodes": 8,
+        "transitions": 3,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 30,
+            "text": "An analogy links an unfamiliar concept with a familiar concept."
+          },
+          {
+            "tick": 3,
+            "node": 26,
+            "text": "A learner compares a worked example with a new problem to transfer knowledge."
+          },
+          {
+            "tick": 4,
+            "node": 24,
+            "text": "Repeated retrieval of a fact strengthens the ability to recall it later."
+          },
+          {
+            "tick": 5,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 31,
+        "active_ticks": 28,
+        "last_active_tick": 30,
+        "nodes_reached": 8,
+        "peak_nodes": 8,
+        "transitions": 1,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 31,
+            "text": "A notebook records questions that are not yet answered."
+          },
+          {
+            "tick": 5,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 32,
+        "active_ticks": 35,
+        "last_active_tick": 34,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 7,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 32,
+            "text": "A gravitational lens bends the path of light near a massive object."
+          },
+          {
+            "tick": 4,
+            "node": 15,
+            "text": "A perspective camera in a 3D scene recreates optical projection and focal length."
+          },
+          {
+            "tick": 5,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 9,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 12,
+            "node": 45,
+            "text": "A textured coating scatters reflected light and reduces gloss."
+          },
+          {
+            "tick": 13,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 15,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 19,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 33,
+        "active_ticks": 35,
+        "last_active_tick": 41,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 5,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 33,
+            "text": "A black hole event horizon is a boundary from which light cannot escape."
+          },
+          {
+            "tick": 9,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 11,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 17,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 20,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 25,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 34,
+        "active_ticks": 34,
+        "last_active_tick": 50,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 5,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 34,
+            "text": "An accretion disk radiates energy as gas moves around a compact object."
+          },
+          {
+            "tick": 19,
+            "node": 45,
+            "text": "A textured coating scatters reflected light and reduces gloss."
+          },
+          {
+            "tick": 20,
+            "node": 11,
+            "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse."
+          },
+          {
+            "tick": 23,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 24,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 34,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 35,
+        "active_ticks": 38,
+        "last_active_tick": 37,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 7,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 35,
+            "text": "A telescope collects light from distant astronomical sources."
+          },
+          {
+            "tick": 2,
+            "node": 39,
+            "text": "A nebula contains clouds of gas and dust illuminated by nearby stars."
+          },
+          {
+            "tick": 3,
+            "node": 34,
+            "text": "An accretion disk radiates energy as gas moves around a compact object."
+          },
+          {
+            "tick": 8,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 11,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 13,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 14,
+            "node": 42,
+            "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers."
+          },
+          {
+            "tick": 21,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 36,
+        "active_ticks": 36,
+        "last_active_tick": 44,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 4,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 36,
+            "text": "Stellar spectra reveal chemical composition through absorption lines."
+          },
+          {
+            "tick": 11,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 17,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 19,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 27,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 37,
+        "active_ticks": 33,
+        "last_active_tick": 56,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 2,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 37,
+            "text": "A planet's orbit is determined by its motion and the gravitational field."
+          },
+          {
+            "tick": 26,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 41,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 38,
+        "active_ticks": 34,
+        "last_active_tick": 48,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 5,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 38,
+            "text": "The redshift of a galaxy is related to the expansion of the universe."
+          },
+          {
+            "tick": 17,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 18,
+            "node": 42,
+            "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers."
+          },
+          {
+            "tick": 21,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 22,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 32,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 39,
+        "active_ticks": 40,
+        "last_active_tick": 42,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 8,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 39,
+            "text": "A nebula contains clouds of gas and dust illuminated by nearby stars."
+          },
+          {
+            "tick": 8,
+            "node": 34,
+            "text": "An accretion disk radiates energy as gas moves around a compact object."
+          },
+          {
+            "tick": 9,
+            "node": 17,
+            "text": "Natural ventilation moves cool outside air through openings in a building."
+          },
+          {
+            "tick": 10,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 15,
+            "node": 11,
+            "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse."
+          },
+          {
+            "tick": 16,
+            "node": 42,
+            "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers."
+          },
+          {
+            "tick": 18,
+            "node": 43,
+            "text": "An elastic polymer returns toward its original shape after deformation."
+          },
+          {
+            "tick": 22,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 25,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 40,
+        "active_ticks": 37,
+        "last_active_tick": 36,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 6,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 40,
+            "text": "A polished metal surface reflects light strongly and creates specular highlights."
+          },
+          {
+            "tick": 3,
+            "node": 45,
+            "text": "A textured coating scatters reflected light and reduces gloss."
+          },
+          {
+            "tick": 5,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 10,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 11,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 13,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 20,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 41,
+        "active_ticks": 3,
+        "last_active_tick": 2,
+        "nodes_reached": 2,
+        "peak_nodes": 2,
+        "transitions": 0,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 42,
+        "active_ticks": 32,
+        "last_active_tick": 81,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 2,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 42,
+            "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers."
+          },
+          {
+            "tick": 53,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 68,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 43,
+        "active_ticks": 34,
+        "last_active_tick": 78,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 3,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 43,
+            "text": "An elastic polymer returns toward its original shape after deformation."
+          },
+          {
+            "tick": 3,
+            "node": 10,
+            "text": "A bone rig lets an animator pose a character by transforming joints."
+          },
+          {
+            "tick": 49,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 64,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 44,
+        "active_ticks": 3,
+        "last_active_tick": 2,
+        "nodes_reached": 2,
+        "peak_nodes": 2,
+        "transitions": 1,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 44,
+            "text": "Aluminum alloys are useful where strength and low weight are important."
+          },
+          {
+            "tick": 2,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 45,
+        "active_ticks": 39,
+        "last_active_tick": 38,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 5,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 45,
+            "text": "A textured coating scatters reflected light and reduces gloss."
+          },
+          {
+            "tick": 4,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 10,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 11,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 14,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 22,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 46,
+        "active_ticks": 33,
+        "last_active_tick": 66,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 4,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 46,
+            "text": "Copper conducts heat and electricity efficiently."
+          },
+          {
+            "tick": 36,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 45,
+            "node": 42,
+            "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers."
+          },
+          {
+            "tick": 46,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 51,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 47,
+        "active_ticks": 38,
+        "last_active_tick": 37,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 5,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 47,
+            "text": "Transparent glass transmits visible light but some light is reflected."
+          },
+          {
+            "tick": 6,
+            "node": 7,
+            "text": "Glowing lines are visible because luminous surfaces emit photons."
+          },
+          {
+            "tick": 8,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 13,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 14,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 22,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      }
+    ]
+  },
+  "learned_budget": {
+    "summary": {
+      "active_ticks": 34.0,
+      "last_active_tick": 55.375,
+      "nodes_reached": 37.541666666666664,
+      "peak_nodes": 37.5,
+      "transitions": 3.9791666666666665,
+      "still_active_at_120": 0.08333333333333333
+    },
+    "rows": [
+      {
+        "initial_node": 0,
+        "active_ticks": 40,
+        "last_active_tick": 39,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 7,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 0,
+            "text": "A convex lens refracts light to form a real image near its focal plane."
+          },
+          {
+            "tick": 3,
+            "node": 15,
+            "text": "A perspective camera in a 3D scene recreates optical projection and focal length."
+          },
+          {
+            "tick": 5,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 13,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 14,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 17,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 25,
+            "node": 28,
+            "text": "Spaced practice distributes study sessions over time."
+          },
+          {
+            "tick": 26,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 1,
+        "active_ticks": 31,
+        "last_active_tick": 36,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 3,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 1,
+            "text": "A mirror redirects incident rays according to the law of reflection."
+          },
+          {
+            "tick": 8,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          },
+          {
+            "tick": 25,
+            "node": 31,
+            "text": "A notebook records questions that are not yet answered."
+          },
+          {
+            "tick": 26,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 2,
+        "active_ticks": 42,
+        "last_active_tick": 49,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 4,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 2,
+            "text": "Diffraction causes light waves to spread around small openings."
+          },
+          {
+            "tick": 10,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 16,
+            "node": 42,
+            "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers."
+          },
+          {
+            "tick": 20,
+            "node": 22,
+            "text": "A cantilever transfers structural loads into a fixed support."
+          },
+          {
+            "tick": 33,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 3,
+        "active_ticks": 43,
+        "last_active_tick": 44,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 7,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 3,
+            "text": "A narrow aperture increases depth of field and keeps more of a scene sharp."
+          },
+          {
+            "tick": 5,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 9,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 15,
+            "node": 9,
+            "text": "UV mapping unwraps a three-dimensional surface into two-dimensional texture coordinates."
+          },
+          {
+            "tick": 16,
+            "node": 36,
+            "text": "Stellar spectra reveal chemical composition through absorption lines."
+          },
+          {
+            "tick": 17,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 21,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 29,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 4,
+        "active_ticks": 44,
+        "last_active_tick": 59,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 5,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 4,
+            "text": "Light scattering in mist makes distant mountains appear hazy."
+          },
+          {
+            "tick": 18,
+            "node": 22,
+            "text": "A cantilever transfers structural loads into a fixed support."
+          },
+          {
+            "tick": 19,
+            "node": 43,
+            "text": "An elastic polymer returns toward its original shape after deformation."
+          },
+          {
+            "tick": 21,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 40,
+            "node": 7,
+            "text": "Glowing lines are visible because luminous surfaces emit photons."
+          },
+          {
+            "tick": 41,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 5,
+        "active_ticks": 48,
+        "last_active_tick": 54,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 5,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 5,
+            "text": "A polarized filter removes glare from reflective surfaces such as water."
+          },
+          {
+            "tick": 9,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 13,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 15,
+            "node": 21,
+            "text": "An atrium admits daylight to several floors of a building."
+          },
+          {
+            "tick": 18,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 36,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 6,
+        "active_ticks": 41,
+        "last_active_tick": 46,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 8,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 6,
+            "text": "Photographs with a shallow depth of field isolate a subject from its background."
+          },
+          {
+            "tick": 8,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 14,
+            "node": 15,
+            "text": "A perspective camera in a 3D scene recreates optical projection and focal length."
+          },
+          {
+            "tick": 15,
+            "node": 0,
+            "text": "A convex lens refracts light to form a real image near its focal plane."
+          },
+          {
+            "tick": 16,
+            "node": 40,
+            "text": "A polished metal surface reflects light strongly and creates specular highlights."
+          },
+          {
+            "tick": 17,
+            "node": 7,
+            "text": "Glowing lines are visible because luminous surfaces emit photons."
+          },
+          {
+            "tick": 19,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 24,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 32,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 7,
+        "active_ticks": 45,
+        "last_active_tick": 52,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 5,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 7,
+            "text": "Glowing lines are visible because luminous surfaces emit photons."
+          },
+          {
+            "tick": 11,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 17,
+            "node": 22,
+            "text": "A cantilever transfers structural loads into a fixed support."
+          },
+          {
+            "tick": 19,
+            "node": 43,
+            "text": "An elastic polymer returns toward its original shape after deformation."
+          },
+          {
+            "tick": 25,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 34,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 8,
+        "active_ticks": 37,
+        "last_active_tick": 45,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 7,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 11,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 14,
+            "node": 0,
+            "text": "A convex lens refracts light to form a real image near its focal plane."
+          },
+          {
+            "tick": 16,
+            "node": 2,
+            "text": "Diffraction causes light waves to spread around small openings."
+          },
+          {
+            "tick": 17,
+            "node": 7,
+            "text": "Glowing lines are visible because luminous surfaces emit photons."
+          },
+          {
+            "tick": 20,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 25,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 33,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 9,
+        "active_ticks": 38,
+        "last_active_tick": 62,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 4,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 9,
+            "text": "UV mapping unwraps a three-dimensional surface into two-dimensional texture coordinates."
+          },
+          {
+            "tick": 27,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 40,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 42,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 48,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 10,
+        "active_ticks": 13,
+        "last_active_tick": 120,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 2,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 10,
+            "text": "A bone rig lets an animator pose a character by transforming joints."
+          },
+          {
+            "tick": 110,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 119,
+            "node": 11,
+            "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse."
+          }
+        ],
+        "still_active_at_120": true
+      },
+      {
+        "initial_node": 11,
+        "active_ticks": 49,
+        "last_active_tick": 49,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 5,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 11,
+            "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse."
+          },
+          {
+            "tick": 4,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 12,
+            "node": 22,
+            "text": "A cantilever transfers structural loads into a fixed support."
+          },
+          {
+            "tick": 13,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 20,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 32,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 12,
+        "active_ticks": 42,
+        "last_active_tick": 64,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 5,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 12,
+            "text": "Baking light into a texture saves rendering time in an interactive scene."
+          },
+          {
+            "tick": 25,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 38,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 39,
+            "node": 11,
+            "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse."
+          },
+          {
+            "tick": 40,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 47,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 13,
+        "active_ticks": 44,
+        "last_active_tick": 43,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 7,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 12,
+            "node": 15,
+            "text": "A perspective camera in a 3D scene recreates optical projection and focal length."
+          },
+          {
+            "tick": 14,
+            "node": 1,
+            "text": "A mirror redirects incident rays according to the law of reflection."
+          },
+          {
+            "tick": 15,
+            "node": 7,
+            "text": "Glowing lines are visible because luminous surfaces emit photons."
+          },
+          {
+            "tick": 17,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 22,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 28,
+            "node": 28,
+            "text": "Spaced practice distributes study sessions over time."
+          },
+          {
+            "tick": 29,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 14,
+        "active_ticks": 2,
+        "last_active_tick": 1,
+        "nodes_reached": 1,
+        "peak_nodes": 1,
+        "transitions": 0,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 14,
+            "text": "Shape keys store alternate vertex positions to animate facial expressions."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 15,
+        "active_ticks": 40,
+        "last_active_tick": 43,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 7,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 15,
+            "text": "A perspective camera in a 3D scene recreates optical projection and focal length."
+          },
+          {
+            "tick": 6,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 14,
+            "node": 3,
+            "text": "A narrow aperture increases depth of field and keeps more of a scene sharp."
+          },
+          {
+            "tick": 15,
+            "node": 2,
+            "text": "Diffraction causes light waves to spread around small openings."
+          },
+          {
+            "tick": 16,
+            "node": 7,
+            "text": "Glowing lines are visible because luminous surfaces emit photons."
+          },
+          {
+            "tick": 19,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 23,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 30,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 16,
+        "active_ticks": 38,
+        "last_active_tick": 68,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 4,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 34,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 43,
+            "node": 21,
+            "text": "An atrium admits daylight to several floors of a building."
+          },
+          {
+            "tick": 44,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 55,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 17,
+        "active_ticks": 37,
+        "last_active_tick": 86,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 3,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 17,
+            "text": "Natural ventilation moves cool outside air through openings in a building."
+          },
+          {
+            "tick": 52,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 72,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 73,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 18,
+        "active_ticks": 52,
+        "last_active_tick": 58,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 7,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 18,
+            "text": "A reflective pond beside a walkway creates a calm view of the sky."
+          },
+          {
+            "tick": 3,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 7,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 16,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 17,
+            "node": 42,
+            "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers."
+          },
+          {
+            "tick": 20,
+            "node": 43,
+            "text": "An elastic polymer returns toward its original shape after deformation."
+          },
+          {
+            "tick": 22,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 40,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 19,
+        "active_ticks": 34,
+        "last_active_tick": 79,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 4,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 48,
+            "node": 42,
+            "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers."
+          },
+          {
+            "tick": 49,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 50,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 67,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 20,
+        "active_ticks": 42,
+        "last_active_tick": 64,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 3,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 20,
+            "text": "A glass pavilion lets visitors see the surrounding forest."
+          },
+          {
+            "tick": 25,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 40,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 48,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 21,
+        "active_ticks": 24,
+        "last_active_tick": 53,
+        "nodes_reached": 10,
+        "peak_nodes": 8,
+        "transitions": 1,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 21,
+            "text": "An atrium admits daylight to several floors of a building."
+          },
+          {
+            "tick": 32,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 22,
+        "active_ticks": 11,
+        "last_active_tick": 120,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 2,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 22,
+            "text": "A cantilever transfers structural loads into a fixed support."
+          },
+          {
+            "tick": 112,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 113,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          }
+        ],
+        "still_active_at_120": true
+      },
+      {
+        "initial_node": 23,
+        "active_ticks": 36,
+        "last_active_tick": 80,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 5,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 47,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 48,
+            "node": 21,
+            "text": "An atrium admits daylight to several floors of a building."
+          },
+          {
+            "tick": 49,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 50,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 67,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 24,
+        "active_ticks": 29,
+        "last_active_tick": 28,
+        "nodes_reached": 8,
+        "peak_nodes": 8,
+        "transitions": 1,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 24,
+            "text": "Repeated retrieval of a fact strengthens the ability to recall it later."
+          },
+          {
+            "tick": 4,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 25,
+        "active_ticks": 30,
+        "last_active_tick": 30,
+        "nodes_reached": 8,
+        "peak_nodes": 8,
+        "transitions": 1,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 25,
+            "text": "A diary preserves the date and description of an actual event."
+          },
+          {
+            "tick": 4,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 26,
+        "active_ticks": 30,
+        "last_active_tick": 29,
+        "nodes_reached": 8,
+        "peak_nodes": 8,
+        "transitions": 2,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 26,
+            "text": "A learner compares a worked example with a new problem to transfer knowledge."
+          },
+          {
+            "tick": 3,
+            "node": 24,
+            "text": "Repeated retrieval of a fact strengthens the ability to recall it later."
+          },
+          {
+            "tick": 5,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 27,
+        "active_ticks": 30,
+        "last_active_tick": 30,
+        "nodes_reached": 8,
+        "peak_nodes": 8,
+        "transitions": 2,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 27,
+            "text": "A mistake can reveal the difference between a prediction and an observation."
+          },
+          {
+            "tick": 4,
+            "node": 24,
+            "text": "Repeated retrieval of a fact strengthens the ability to recall it later."
+          },
+          {
+            "tick": 5,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 28,
+        "active_ticks": 30,
+        "last_active_tick": 30,
+        "nodes_reached": 8,
+        "peak_nodes": 8,
+        "transitions": 1,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 28,
+            "text": "Spaced practice distributes study sessions over time."
+          },
+          {
+            "tick": 4,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 29,
+        "active_ticks": 29,
+        "last_active_tick": 28,
+        "nodes_reached": 8,
+        "peak_nodes": 8,
+        "transitions": 0,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 30,
+        "active_ticks": 29,
+        "last_active_tick": 32,
+        "nodes_reached": 8,
+        "peak_nodes": 8,
+        "transitions": 1,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 30,
+            "text": "An analogy links an unfamiliar concept with a familiar concept."
+          },
+          {
+            "tick": 6,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 31,
+        "active_ticks": 29,
+        "last_active_tick": 34,
+        "nodes_reached": 8,
+        "peak_nodes": 8,
+        "transitions": 1,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 31,
+            "text": "A notebook records questions that are not yet answered."
+          },
+          {
+            "tick": 8,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 32,
+        "active_ticks": 42,
+        "last_active_tick": 41,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 8,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 32,
+            "text": "A gravitational lens bends the path of light near a massive object."
+          },
+          {
+            "tick": 4,
+            "node": 0,
+            "text": "A convex lens refracts light to form a real image near its focal plane."
+          },
+          {
+            "tick": 5,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 11,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 15,
+            "node": 45,
+            "text": "A textured coating scatters reflected light and reduces gloss."
+          },
+          {
+            "tick": 16,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 19,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 27,
+            "node": 28,
+            "text": "Spaced practice distributes study sessions over time."
+          },
+          {
+            "tick": 28,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 33,
+        "active_ticks": 39,
+        "last_active_tick": 55,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 4,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 33,
+            "text": "A black hole event horizon is a boundary from which light cannot escape."
+          },
+          {
+            "tick": 19,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 24,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 30,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 40,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 34,
+        "active_ticks": 36,
+        "last_active_tick": 75,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 4,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 34,
+            "text": "An accretion disk radiates energy as gas moves around a compact object."
+          },
+          {
+            "tick": 42,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 44,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 48,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 61,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 35,
+        "active_ticks": 46,
+        "last_active_tick": 48,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 6,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 35,
+            "text": "A telescope collects light from distant astronomical sources."
+          },
+          {
+            "tick": 6,
+            "node": 34,
+            "text": "An accretion disk radiates energy as gas moves around a compact object."
+          },
+          {
+            "tick": 9,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 12,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 15,
+            "node": 11,
+            "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse."
+          },
+          {
+            "tick": 16,
+            "node": 42,
+            "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers."
+          },
+          {
+            "tick": 31,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 36,
+        "active_ticks": 41,
+        "last_active_tick": 61,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 6,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 36,
+            "text": "Stellar spectra reveal chemical composition through absorption lines."
+          },
+          {
+            "tick": 23,
+            "node": 43,
+            "text": "An elastic polymer returns toward its original shape after deformation."
+          },
+          {
+            "tick": 28,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 38,
+            "node": 38,
+            "text": "The redshift of a galaxy is related to the expansion of the universe."
+          },
+          {
+            "tick": 41,
+            "node": 39,
+            "text": "A nebula contains clouds of gas and dust illuminated by nearby stars."
+          },
+          {
+            "tick": 44,
+            "node": 17,
+            "text": "Natural ventilation moves cool outside air through openings in a building."
+          },
+          {
+            "tick": 45,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 37,
+        "active_ticks": 35,
+        "last_active_tick": 91,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 7,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 37,
+            "text": "A planet's orbit is determined by its motion and the gravitational field."
+          },
+          {
+            "tick": 59,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 66,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 69,
+            "node": 47,
+            "text": "Transparent glass transmits visible light but some light is reflected."
+          },
+          {
+            "tick": 70,
+            "node": 40,
+            "text": "A polished metal surface reflects light strongly and creates specular highlights."
+          },
+          {
+            "tick": 71,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 72,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 78,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 38,
+        "active_ticks": 39,
+        "last_active_tick": 72,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 7,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 38,
+            "text": "The redshift of a galaxy is related to the expansion of the universe."
+          },
+          {
+            "tick": 36,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 41,
+            "node": 6,
+            "text": "Photographs with a shallow depth of field isolate a subject from its background."
+          },
+          {
+            "tick": 42,
+            "node": 32,
+            "text": "A gravitational lens bends the path of light near a massive object."
+          },
+          {
+            "tick": 43,
+            "node": 36,
+            "text": "Stellar spectra reveal chemical composition through absorption lines."
+          },
+          {
+            "tick": 44,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 55,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 57,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 39,
+        "active_ticks": 43,
+        "last_active_tick": 57,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 6,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 39,
+            "text": "A nebula contains clouds of gas and dust illuminated by nearby stars."
+          },
+          {
+            "tick": 18,
+            "node": 42,
+            "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers."
+          },
+          {
+            "tick": 25,
+            "node": 43,
+            "text": "An elastic polymer returns toward its original shape after deformation."
+          },
+          {
+            "tick": 31,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 39,
+            "node": 38,
+            "text": "The redshift of a galaxy is related to the expansion of the universe."
+          },
+          {
+            "tick": 40,
+            "node": 34,
+            "text": "An accretion disk radiates energy as gas moves around a compact object."
+          },
+          {
+            "tick": 41,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 40,
+        "active_ticks": 49,
+        "last_active_tick": 48,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 6,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 40,
+            "text": "A polished metal surface reflects light strongly and creates specular highlights."
+          },
+          {
+            "tick": 3,
+            "node": 45,
+            "text": "A textured coating scatters reflected light and reduces gloss."
+          },
+          {
+            "tick": 5,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 12,
+            "node": 23,
+            "text": "A planted green roof reduces summer heat and collects rainwater."
+          },
+          {
+            "tick": 13,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 18,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 30,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 41,
+        "active_ticks": 2,
+        "last_active_tick": 1,
+        "nodes_reached": 1,
+        "peak_nodes": 1,
+        "transitions": 0,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 42,
+        "active_ticks": 8,
+        "last_active_tick": 120,
+        "nodes_reached": 45,
+        "peak_nodes": 45,
+        "transitions": 1,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 42,
+            "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers."
+          },
+          {
+            "tick": 115,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          }
+        ],
+        "still_active_at_120": true
+      },
+      {
+        "initial_node": 43,
+        "active_ticks": 16,
+        "last_active_tick": 120,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 3,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 43,
+            "text": "An elastic polymer returns toward its original shape after deformation."
+          },
+          {
+            "tick": 107,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 110,
+            "node": 8,
+            "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+          },
+          {
+            "tick": 119,
+            "node": 11,
+            "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse."
+          }
+        ],
+        "still_active_at_120": true
+      },
+      {
+        "initial_node": 44,
+        "active_ticks": 2,
+        "last_active_tick": 1,
+        "nodes_reached": 1,
+        "peak_nodes": 1,
+        "transitions": 0,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 44,
+            "text": "Aluminum alloys are useful where strength and low weight are important."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 45,
+        "active_ticks": 53,
+        "last_active_tick": 52,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 6,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 45,
+            "text": "A textured coating scatters reflected light and reduces gloss."
+          },
+          {
+            "tick": 5,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 12,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 13,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 18,
+            "node": 21,
+            "text": "An atrium admits daylight to several floors of a building."
+          },
+          {
+            "tick": 19,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 33,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 46,
+        "active_ticks": 30,
+        "last_active_tick": 113,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 3,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 46,
+            "text": "Copper conducts heat and electricity efficiently."
+          },
+          {
+            "tick": 86,
+            "node": 41,
+            "text": "Ceramic materials can withstand high temperatures but are often brittle."
+          },
+          {
+            "tick": 87,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 104,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      },
+      {
+        "initial_node": 47,
+        "active_ticks": 42,
+        "last_active_tick": 48,
+        "nodes_reached": 48,
+        "peak_nodes": 48,
+        "transitions": 5,
+        "dominant_sequence": [
+          {
+            "tick": 0,
+            "node": 47,
+            "text": "Transparent glass transmits visible light but some light is reflected."
+          },
+          {
+            "tick": 10,
+            "node": 19,
+            "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+          },
+          {
+            "tick": 16,
+            "node": 16,
+            "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+          },
+          {
+            "tick": 17,
+            "node": 22,
+            "text": "A cantilever transfers structural loads into a fixed support."
+          },
+          {
+            "tick": 19,
+            "node": 13,
+            "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+          },
+          {
+            "tick": 34,
+            "node": 29,
+            "text": "A summary reorganizes information while the original source remains available."
+          }
+        ],
+        "still_active_at_120": false
+      }
+    ]
+  }
+}

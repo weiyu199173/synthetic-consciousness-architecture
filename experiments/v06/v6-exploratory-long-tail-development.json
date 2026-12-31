@@ -1,0 +1,1756 @@
+{
+  "summary": {
+    "count": 64,
+    "silent": 21,
+    "duration_1_9": 0,
+    "duration_10_49": 28,
+    "duration_50_99": 1,
+    "duration_100_299": 14,
+    "duration_300_plus": 0,
+    "localized_long_100_plus": 14,
+    "wide_77_plus": 0,
+    "active_at_end": 22,
+    "median_duration_given_activity": 32.0,
+    "p95_duration_given_activity": 161.7,
+    "max_duration": 166,
+    "mean_peak_given_activity": 15.13953488372093,
+    "mean_switches_given_activity": 2.2093023255813953
+  },
+  "rows": [
+    {
+      "seed": 6001,
+      "active_ticks": 28,
+      "first_tick": 9,
+      "last_tick": 36,
+      "longest_contiguous_ticks": 28,
+      "episode_count": 1,
+      "peak_nodes": 20,
+      "nodes_reached": 22,
+      "switches": 2,
+      "active_at_end": false,
+      "trace": [
+        [
+          9,
+          15,
+          2
+        ],
+        [
+          21,
+          0,
+          19
+        ],
+        [
+          23,
+          11,
+          18
+        ]
+      ]
+    },
+    {
+      "seed": 6002,
+      "active_ticks": 0,
+      "first_tick": -1,
+      "last_tick": -1,
+      "longest_contiguous_ticks": 0,
+      "episode_count": 0,
+      "peak_nodes": 0,
+      "nodes_reached": 0,
+      "switches": 0,
+      "active_at_end": false,
+      "trace": []
+    },
+    {
+      "seed": 6003,
+      "active_ticks": 47,
+      "first_tick": 16,
+      "last_tick": 400,
+      "longest_contiguous_ticks": 24,
+      "episode_count": 2,
+      "peak_nodes": 8,
+      "nodes_reached": 10,
+      "switches": 2,
+      "active_at_end": true,
+      "trace": [
+        [
+          16,
+          93,
+          1
+        ],
+        [
+          26,
+          161,
+          3
+        ],
+        [
+          28,
+          111,
+          2
+        ],
+        [
+          378,
+          134,
+          1
+        ]
+      ]
+    },
+    {
+      "seed": 6004,
+      "active_ticks": 33,
+      "first_tick": 10,
+      "last_tick": 42,
+      "longest_contiguous_ticks": 33,
+      "episode_count": 1,
+      "peak_nodes": 19,
+      "nodes_reached": 20,
+      "switches": 1,
+      "active_at_end": false,
+      "trace": [
+        [
+          10,
+          105,
+          1
+        ],
+        [
+          30,
+          101,
+          3
+        ]
+      ]
+    },
+    {
+      "seed": 6005,
+      "active_ticks": 28,
+      "first_tick": 13,
+      "last_tick": 40,
+      "longest_contiguous_ticks": 28,
+      "episode_count": 1,
+      "peak_nodes": 14,
+      "nodes_reached": 14,
+      "switches": 1,
+      "active_at_end": false,
+      "trace": [
+        [
+          13,
+          4,
+          2
+        ],
+        [
+          15,
+          101,
+          6
+        ]
+      ]
+    },
+    {
+      "seed": 6006,
+      "active_ticks": 35,
+      "first_tick": 8,
+      "last_tick": 42,
+      "longest_contiguous_ticks": 35,
+      "episode_count": 1,
+      "peak_nodes": 22,
+      "nodes_reached": 23,
+      "switches": 2,
+      "active_at_end": false,
+      "trace": [
+        [
+          8,
+          156,
+          1
+        ],
+        [
+          10,
+          158,
+          10
+        ],
+        [
+          32,
+          163,
+          9
+        ]
+      ]
+    },
+    {
+      "seed": 6007,
+      "active_ticks": 28,
+      "first_tick": 9,
+      "last_tick": 36,
+      "longest_contiguous_ticks": 28,
+      "episode_count": 1,
+      "peak_nodes": 26,
+      "nodes_reached": 27,
+      "switches": 1,
+      "active_at_end": false,
+      "trace": [
+        [
+          9,
+          0,
+          6
+        ],
+        [
+          16,
+          11,
+          26
+        ]
+      ]
+    },
+    {
+      "seed": 6008,
+      "active_ticks": 242,
+      "first_tick": 14,
+      "last_tick": 400,
+      "longest_contiguous_ticks": 159,
+      "episode_count": 3,
+      "peak_nodes": 22,
+      "nodes_reached": 24,
+      "switches": 3,
+      "active_at_end": true,
+      "trace": [
+        [
+          14,
+          26,
+          7
+        ],
+        [
+          15,
+          141,
+          11
+        ],
+        [
+          47,
+          148,
+          3
+        ],
+        [
+          135,
+          148,
+          1
+        ],
+        [
+          242,
+          148,
+          1
+        ],
+        [
+          267,
+          134,
+          2
+        ]
+      ]
+    },
+    {
+      "seed": 6009,
+      "active_ticks": 32,
+      "first_tick": 11,
+      "last_tick": 42,
+      "longest_contiguous_ticks": 32,
+      "episode_count": 1,
+      "peak_nodes": 22,
+      "nodes_reached": 22,
+      "switches": 2,
+      "active_at_end": false,
+      "trace": [
+        [
+          11,
+          97,
+          4
+        ],
+        [
+          12,
+          100,
+          11
+        ],
+        [
+          13,
+          101,
+          16
+        ]
+      ]
+    },
+    {
+      "seed": 6010,
+      "active_ticks": 0,
+      "first_tick": -1,
+      "last_tick": -1,
+      "longest_contiguous_ticks": 0,
+      "episode_count": 0,
+      "peak_nodes": 0,
+      "nodes_reached": 0,
+      "switches": 0,
+      "active_at_end": false,
+      "trace": []
+    },
+    {
+      "seed": 6011,
+      "active_ticks": 18,
+      "first_tick": 9,
+      "last_tick": 26,
+      "longest_contiguous_ticks": 18,
+      "episode_count": 1,
+      "peak_nodes": 11,
+      "nodes_reached": 12,
+      "switches": 0,
+      "active_at_end": false,
+      "trace": [
+        [
+          9,
+          105,
+          2
+        ]
+      ]
+    },
+    {
+      "seed": 6012,
+      "active_ticks": 132,
+      "first_tick": 12,
+      "last_tick": 400,
+      "longest_contiguous_ticks": 109,
+      "episode_count": 2,
+      "peak_nodes": 4,
+      "nodes_reached": 6,
+      "switches": 1,
+      "active_at_end": true,
+      "trace": [
+        [
+          12,
+          134,
+          1
+        ],
+        [
+          15,
+          141,
+          4
+        ],
+        [
+          292,
+          134,
+          1
+        ]
+      ]
+    },
+    {
+      "seed": 6013,
+      "active_ticks": 30,
+      "first_tick": 9,
+      "last_tick": 38,
+      "longest_contiguous_ticks": 30,
+      "episode_count": 1,
+      "peak_nodes": 12,
+      "nodes_reached": 15,
+      "switches": 2,
+      "active_at_end": false,
+      "trace": [
+        [
+          9,
+          98,
+          3
+        ],
+        [
+          10,
+          105,
+          4
+        ],
+        [
+          21,
+          101,
+          7
+        ]
+      ]
+    },
+    {
+      "seed": 6014,
+      "active_ticks": 29,
+      "first_tick": 19,
+      "last_tick": 47,
+      "longest_contiguous_ticks": 29,
+      "episode_count": 1,
+      "peak_nodes": 25,
+      "nodes_reached": 25,
+      "switches": 3,
+      "active_at_end": false,
+      "trace": [
+        [
+          19,
+          12,
+          3
+        ],
+        [
+          21,
+          162,
+          16
+        ],
+        [
+          26,
+          11,
+          24
+        ],
+        [
+          36,
+          101,
+          17
+        ]
+      ]
+    },
+    {
+      "seed": 6015,
+      "active_ticks": 12,
+      "first_tick": 10,
+      "last_tick": 21,
+      "longest_contiguous_ticks": 12,
+      "episode_count": 1,
+      "peak_nodes": 7,
+      "nodes_reached": 7,
+      "switches": 1,
+      "active_at_end": false,
+      "trace": [
+        [
+          10,
+          59,
+          4
+        ],
+        [
+          18,
+          53,
+          6
+        ]
+      ]
+    },
+    {
+      "seed": 6016,
+      "active_ticks": 135,
+      "first_tick": 8,
+      "last_tick": 400,
+      "longest_contiguous_ticks": 111,
+      "episode_count": 2,
+      "peak_nodes": 8,
+      "nodes_reached": 9,
+      "switches": 0,
+      "active_at_end": true,
+      "trace": [
+        [
+          8,
+          148,
+          1
+        ],
+        [
+          290,
+          134,
+          2
+        ]
+      ]
+    },
+    {
+      "seed": 6017,
+      "active_ticks": 24,
+      "first_tick": 7,
+      "last_tick": 30,
+      "longest_contiguous_ticks": 24,
+      "episode_count": 1,
+      "peak_nodes": 10,
+      "nodes_reached": 12,
+      "switches": 3,
+      "active_at_end": false,
+      "trace": [
+        [
+          7,
+          117,
+          4
+        ],
+        [
+          9,
+          158,
+          9
+        ],
+        [
+          14,
+          111,
+          10
+        ],
+        [
+          28,
+          163,
+          3
+        ]
+      ]
+    },
+    {
+      "seed": 6018,
+      "active_ticks": 0,
+      "first_tick": -1,
+      "last_tick": -1,
+      "longest_contiguous_ticks": 0,
+      "episode_count": 0,
+      "peak_nodes": 0,
+      "nodes_reached": 0,
+      "switches": 0,
+      "active_at_end": false,
+      "trace": []
+    },
+    {
+      "seed": 6019,
+      "active_ticks": 248,
+      "first_tick": 7,
+      "last_tick": 400,
+      "longest_contiguous_ticks": 165,
+      "episode_count": 3,
+      "peak_nodes": 19,
+      "nodes_reached": 20,
+      "switches": 3,
+      "active_at_end": true,
+      "trace": [
+        [
+          7,
+          24,
+          2
+        ],
+        [
+          21,
+          141,
+          14
+        ],
+        [
+          41,
+          148,
+          2
+        ],
+        [
+          129,
+          148,
+          1
+        ],
+        [
+          236,
+          148,
+          1
+        ],
+        [
+          263,
+          134,
+          2
+        ]
+      ]
+    },
+    {
+      "seed": 6020,
+      "active_ticks": 32,
+      "first_tick": 8,
+      "last_tick": 39,
+      "longest_contiguous_ticks": 32,
+      "episode_count": 1,
+      "peak_nodes": 17,
+      "nodes_reached": 17,
+      "switches": 4,
+      "active_at_end": false,
+      "trace": [
+        [
+          8,
+          114,
+          2
+        ],
+        [
+          11,
+          113,
+          13
+        ],
+        [
+          19,
+          163,
+          17
+        ],
+        [
+          21,
+          111,
+          16
+        ],
+        [
+          30,
+          163,
+          6
+        ]
+      ]
+    },
+    {
+      "seed": 6021,
+      "active_ticks": 32,
+      "first_tick": 9,
+      "last_tick": 40,
+      "longest_contiguous_ticks": 32,
+      "episode_count": 1,
+      "peak_nodes": 20,
+      "nodes_reached": 23,
+      "switches": 1,
+      "active_at_end": false,
+      "trace": [
+        [
+          9,
+          97,
+          6
+        ],
+        [
+          17,
+          101,
+          20
+        ]
+      ]
+    },
+    {
+      "seed": 6022,
+      "active_ticks": 43,
+      "first_tick": 11,
+      "last_tick": 400,
+      "longest_contiguous_ticks": 36,
+      "episode_count": 2,
+      "peak_nodes": 22,
+      "nodes_reached": 24,
+      "switches": 1,
+      "active_at_end": true,
+      "trace": [
+        [
+          11,
+          113,
+          3
+        ],
+        [
+          26,
+          163,
+          17
+        ],
+        [
+          394,
+          134,
+          1
+        ]
+      ]
+    },
+    {
+      "seed": 6023,
+      "active_ticks": 0,
+      "first_tick": -1,
+      "last_tick": -1,
+      "longest_contiguous_ticks": 0,
+      "episode_count": 0,
+      "peak_nodes": 0,
+      "nodes_reached": 0,
+      "switches": 0,
+      "active_at_end": false,
+      "trace": []
+    },
+    {
+      "seed": 6024,
+      "active_ticks": 27,
+      "first_tick": 9,
+      "last_tick": 35,
+      "longest_contiguous_ticks": 27,
+      "episode_count": 1,
+      "peak_nodes": 11,
+      "nodes_reached": 13,
+      "switches": 2,
+      "active_at_end": false,
+      "trace": [
+        [
+          9,
+          94,
+          2
+        ],
+        [
+          11,
+          161,
+          4
+        ],
+        [
+          17,
+          111,
+          11
+        ]
+      ]
+    },
+    {
+      "seed": 6025,
+      "active_ticks": 0,
+      "first_tick": -1,
+      "last_tick": -1,
+      "longest_contiguous_ticks": 0,
+      "episode_count": 0,
+      "peak_nodes": 0,
+      "nodes_reached": 0,
+      "switches": 0,
+      "active_at_end": false,
+      "trace": []
+    },
+    {
+      "seed": 6026,
+      "active_ticks": 28,
+      "first_tick": 10,
+      "last_tick": 37,
+      "longest_contiguous_ticks": 28,
+      "episode_count": 1,
+      "peak_nodes": 20,
+      "nodes_reached": 20,
+      "switches": 2,
+      "active_at_end": false,
+      "trace": [
+        [
+          10,
+          45,
+          3
+        ],
+        [
+          11,
+          11,
+          11
+        ],
+        [
+          25,
+          101,
+          18
+        ]
+      ]
+    },
+    {
+      "seed": 6027,
+      "active_ticks": 201,
+      "first_tick": 14,
+      "last_tick": 400,
+      "longest_contiguous_ticks": 144,
+      "episode_count": 3,
+      "peak_nodes": 14,
+      "nodes_reached": 18,
+      "switches": 4,
+      "active_at_end": true,
+      "trace": [
+        [
+          14,
+          150,
+          3
+        ],
+        [
+          15,
+          144,
+          7
+        ],
+        [
+          26,
+          148,
+          11
+        ],
+        [
+          39,
+          141,
+          5
+        ],
+        [
+          146,
+          148,
+          1
+        ],
+        [
+          257,
+          148,
+          1
+        ],
+        [
+          297,
+          134,
+          2
+        ]
+      ]
+    },
+    {
+      "seed": 6028,
+      "active_ticks": 0,
+      "first_tick": -1,
+      "last_tick": -1,
+      "longest_contiguous_ticks": 0,
+      "episode_count": 0,
+      "peak_nodes": 0,
+      "nodes_reached": 0,
+      "switches": 0,
+      "active_at_end": false,
+      "trace": []
+    },
+    {
+      "seed": 6029,
+      "active_ticks": 201,
+      "first_tick": 13,
+      "last_tick": 400,
+      "longest_contiguous_ticks": 142,
+      "episode_count": 3,
+      "peak_nodes": 13,
+      "nodes_reached": 14,
+      "switches": 4,
+      "active_at_end": true,
+      "trace": [
+        [
+          13,
+          123,
+          1
+        ],
+        [
+          18,
+          24,
+          10
+        ],
+        [
+          21,
+          141,
+          12
+        ],
+        [
+          46,
+          148,
+          2
+        ],
+        [
+          146,
+          148,
+          1
+        ],
+        [
+          259,
+          148,
+          1
+        ],
+        [
+          273,
+          134,
+          2
+        ]
+      ]
+    },
+    {
+      "seed": 6030,
+      "active_ticks": 33,
+      "first_tick": 15,
+      "last_tick": 47,
+      "longest_contiguous_ticks": 33,
+      "episode_count": 1,
+      "peak_nodes": 23,
+      "nodes_reached": 23,
+      "switches": 3,
+      "active_at_end": false,
+      "trace": [
+        [
+          15,
+          36,
+          1
+        ],
+        [
+          17,
+          39,
+          10
+        ],
+        [
+          18,
+          7,
+          18
+        ],
+        [
+          22,
+          101,
+          23
+        ]
+      ]
+    },
+    {
+      "seed": 6031,
+      "active_ticks": 70,
+      "first_tick": 11,
+      "last_tick": 400,
+      "longest_contiguous_ticks": 64,
+      "episode_count": 2,
+      "peak_nodes": 3,
+      "nodes_reached": 5,
+      "switches": 1,
+      "active_at_end": true,
+      "trace": [
+        [
+          11,
+          105,
+          1
+        ],
+        [
+          16,
+          151,
+          2
+        ],
+        [
+          337,
+          134,
+          1
+        ]
+      ]
+    },
+    {
+      "seed": 6032,
+      "active_ticks": 239,
+      "first_tick": 11,
+      "last_tick": 400,
+      "longest_contiguous_ticks": 159,
+      "episode_count": 3,
+      "peak_nodes": 20,
+      "nodes_reached": 22,
+      "switches": 3,
+      "active_at_end": true,
+      "trace": [
+        [
+          11,
+          134,
+          2
+        ],
+        [
+          12,
+          141,
+          7
+        ],
+        [
+          43,
+          148,
+          3
+        ],
+        [
+          134,
+          148,
+          1
+        ],
+        [
+          242,
+          148,
+          1
+        ],
+        [
+          264,
+          134,
+          2
+        ]
+      ]
+    },
+    {
+      "seed": 6033,
+      "active_ticks": 0,
+      "first_tick": -1,
+      "last_tick": -1,
+      "longest_contiguous_ticks": 0,
+      "episode_count": 0,
+      "peak_nodes": 0,
+      "nodes_reached": 0,
+      "switches": 0,
+      "active_at_end": false,
+      "trace": []
+    },
+    {
+      "seed": 6034,
+      "active_ticks": 0,
+      "first_tick": -1,
+      "last_tick": -1,
+      "longest_contiguous_ticks": 0,
+      "episode_count": 0,
+      "peak_nodes": 0,
+      "nodes_reached": 0,
+      "switches": 0,
+      "active_at_end": false,
+      "trace": []
+    },
+    {
+      "seed": 6035,
+      "active_ticks": 158,
+      "first_tick": 9,
+      "last_tick": 400,
+      "longest_contiguous_ticks": 128,
+      "episode_count": 2,
+      "peak_nodes": 9,
+      "nodes_reached": 12,
+      "switches": 2,
+      "active_at_end": true,
+      "trace": [
+        [
+          9,
+          148,
+          3
+        ],
+        [
+          32,
+          141,
+          3
+        ],
+        [
+          273,
+          148,
+          1
+        ],
+        [
+          290,
+          134,
+          2
+        ]
+      ]
+    },
+    {
+      "seed": 6036,
+      "active_ticks": 25,
+      "first_tick": 8,
+      "last_tick": 32,
+      "longest_contiguous_ticks": 25,
+      "episode_count": 1,
+      "peak_nodes": 11,
+      "nodes_reached": 13,
+      "switches": 2,
+      "active_at_end": false,
+      "trace": [
+        [
+          8,
+          89,
+          1
+        ],
+        [
+          9,
+          161,
+          4
+        ],
+        [
+          28,
+          111,
+          2
+        ]
+      ]
+    },
+    {
+      "seed": 6037,
+      "active_ticks": 248,
+      "first_tick": 8,
+      "last_tick": 400,
+      "longest_contiguous_ticks": 162,
+      "episode_count": 3,
+      "peak_nodes": 23,
+      "nodes_reached": 24,
+      "switches": 3,
+      "active_at_end": true,
+      "trace": [
+        [
+          8,
+          24,
+          1
+        ],
+        [
+          15,
+          141,
+          21
+        ],
+        [
+          42,
+          148,
+          3
+        ],
+        [
+          132,
+          148,
+          1
+        ],
+        [
+          239,
+          148,
+          1
+        ],
+        [
+          255,
+          134,
+          2
+        ]
+      ]
+    },
+    {
+      "seed": 6038,
+      "active_ticks": 22,
+      "first_tick": 10,
+      "last_tick": 33,
+      "longest_contiguous_ticks": 16,
+      "episode_count": 2,
+      "peak_nodes": 8,
+      "nodes_reached": 9,
+      "switches": 1,
+      "active_at_end": false,
+      "trace": [
+        [
+          10,
+          190,
+          1
+        ],
+        [
+          16,
+          182,
+          8
+        ],
+        [
+          28,
+          101,
+          1
+        ]
+      ]
+    },
+    {
+      "seed": 6039,
+      "active_ticks": 0,
+      "first_tick": -1,
+      "last_tick": -1,
+      "longest_contiguous_ticks": 0,
+      "episode_count": 0,
+      "peak_nodes": 0,
+      "nodes_reached": 0,
+      "switches": 0,
+      "active_at_end": false,
+      "trace": []
+    },
+    {
+      "seed": 6040,
+      "active_ticks": 63,
+      "first_tick": 11,
+      "last_tick": 400,
+      "longest_contiguous_ticks": 45,
+      "episode_count": 2,
+      "peak_nodes": 6,
+      "nodes_reached": 8,
+      "switches": 2,
+      "active_at_end": true,
+      "trace": [
+        [
+          11,
+          144,
+          1
+        ],
+        [
+          14,
+          13,
+          5
+        ],
+        [
+          18,
+          11,
+          5
+        ],
+        [
+          356,
+          134,
+          1
+        ]
+      ]
+    },
+    {
+      "seed": 6041,
+      "active_ticks": 0,
+      "first_tick": -1,
+      "last_tick": -1,
+      "longest_contiguous_ticks": 0,
+      "episode_count": 0,
+      "peak_nodes": 0,
+      "nodes_reached": 0,
+      "switches": 0,
+      "active_at_end": false,
+      "trace": []
+    },
+    {
+      "seed": 6042,
+      "active_ticks": 209,
+      "first_tick": 13,
+      "last_tick": 400,
+      "longest_contiguous_ticks": 143,
+      "episode_count": 3,
+      "peak_nodes": 15,
+      "nodes_reached": 20,
+      "switches": 4,
+      "active_at_end": true,
+      "trace": [
+        [
+          13,
+          128,
+          1
+        ],
+        [
+          27,
+          24,
+          13
+        ],
+        [
+          32,
+          141,
+          8
+        ],
+        [
+          49,
+          148,
+          2
+        ],
+        [
+          148,
+          148,
+          1
+        ],
+        [
+          258,
+          148,
+          1
+        ],
+        [
+          281,
+          134,
+          2
+        ]
+      ]
+    },
+    {
+      "seed": 6043,
+      "active_ticks": 236,
+      "first_tick": 18,
+      "last_tick": 400,
+      "longest_contiguous_ticks": 153,
+      "episode_count": 3,
+      "peak_nodes": 22,
+      "nodes_reached": 26,
+      "switches": 3,
+      "active_at_end": true,
+      "trace": [
+        [
+          18,
+          179,
+          2
+        ],
+        [
+          19,
+          141,
+          7
+        ],
+        [
+          51,
+          148,
+          3
+        ],
+        [
+          140,
+          148,
+          1
+        ],
+        [
+          248,
+          148,
+          1
+        ],
+        [
+          271,
+          134,
+          2
+        ]
+      ]
+    },
+    {
+      "seed": 6044,
+      "active_ticks": 0,
+      "first_tick": -1,
+      "last_tick": -1,
+      "longest_contiguous_ticks": 0,
+      "episode_count": 0,
+      "peak_nodes": 0,
+      "nodes_reached": 0,
+      "switches": 0,
+      "active_at_end": false,
+      "trace": []
+    },
+    {
+      "seed": 6045,
+      "active_ticks": 0,
+      "first_tick": -1,
+      "last_tick": -1,
+      "longest_contiguous_ticks": 0,
+      "episode_count": 0,
+      "peak_nodes": 0,
+      "nodes_reached": 0,
+      "switches": 0,
+      "active_at_end": false,
+      "trace": []
+    },
+    {
+      "seed": 6046,
+      "active_ticks": 190,
+      "first_tick": 10,
+      "last_tick": 400,
+      "longest_contiguous_ticks": 145,
+      "episode_count": 3,
+      "peak_nodes": 15,
+      "nodes_reached": 19,
+      "switches": 5,
+      "active_at_end": true,
+      "trace": [
+        [
+          10,
+          154,
+          4
+        ],
+        [
+          14,
+          144,
+          14
+        ],
+        [
+          21,
+          149,
+          10
+        ],
+        [
+          24,
+          148,
+          10
+        ],
+        [
+          35,
+          141,
+          3
+        ],
+        [
+          146,
+          148,
+          1
+        ],
+        [
+          256,
+          148,
+          1
+        ],
+        [
+          293,
+          134,
+          2
+        ]
+      ]
+    },
+    {
+      "seed": 6047,
+      "active_ticks": 23,
+      "first_tick": 11,
+      "last_tick": 400,
+      "longest_contiguous_ticks": 14,
+      "episode_count": 2,
+      "peak_nodes": 6,
+      "nodes_reached": 7,
+      "switches": 1,
+      "active_at_end": true,
+      "trace": [
+        [
+          11,
+          106,
+          1
+        ],
+        [
+          15,
+          105,
+          6
+        ],
+        [
+          392,
+          134,
+          1
+        ]
+      ]
+    },
+    {
+      "seed": 6048,
+      "active_ticks": 50,
+      "first_tick": 10,
+      "last_tick": 400,
+      "longest_contiguous_ticks": 31,
+      "episode_count": 2,
+      "peak_nodes": 10,
+      "nodes_reached": 14,
+      "switches": 2,
+      "active_at_end": true,
+      "trace": [
+        [
+          10,
+          66,
+          1
+        ],
+        [
+          11,
+          113,
+          6
+        ],
+        [
+          21,
+          163,
+          4
+        ],
+        [
+          370,
+          134,
+          1
+        ]
+      ]
+    },
+    {
+      "seed": 6049,
+      "active_ticks": 0,
+      "first_tick": -1,
+      "last_tick": -1,
+      "longest_contiguous_ticks": 0,
+      "episode_count": 0,
+      "peak_nodes": 0,
+      "nodes_reached": 0,
+      "switches": 0,
+      "active_at_end": false,
+      "trace": []
+    },
+    {
+      "seed": 6050,
+      "active_ticks": 257,
+      "first_tick": 7,
+      "last_tick": 400,
+      "longest_contiguous_ticks": 166,
+      "episode_count": 3,
+      "peak_nodes": 26,
+      "nodes_reached": 27,
+      "switches": 4,
+      "active_at_end": true,
+      "trace": [
+        [
+          7,
+          136,
+          1
+        ],
+        [
+          20,
+          149,
+          22
+        ],
+        [
+          23,
+          141,
+          17
+        ],
+        [
+          46,
+          148,
+          1
+        ],
+        [
+          130,
+          148,
+          1
+        ],
+        [
+          235,
+          148,
+          1
+        ],
+        [
+          277,
+          134,
+          2
+        ]
+      ]
+    },
+    {
+      "seed": 6051,
+      "active_ticks": 32,
+      "first_tick": 21,
+      "last_tick": 52,
+      "longest_contiguous_ticks": 32,
+      "episode_count": 1,
+      "peak_nodes": 13,
+      "nodes_reached": 18,
+      "switches": 3,
+      "active_at_end": false,
+      "trace": [
+        [
+          21,
+          94,
+          2
+        ],
+        [
+          31,
+          89,
+          11
+        ],
+        [
+          32,
+          161,
+          9
+        ],
+        [
+          36,
+          111,
+          6
+        ]
+      ]
+    },
+    {
+      "seed": 6052,
+      "active_ticks": 0,
+      "first_tick": -1,
+      "last_tick": -1,
+      "longest_contiguous_ticks": 0,
+      "episode_count": 0,
+      "peak_nodes": 0,
+      "nodes_reached": 0,
+      "switches": 0,
+      "active_at_end": false,
+      "trace": []
+    },
+    {
+      "seed": 6053,
+      "active_ticks": 0,
+      "first_tick": -1,
+      "last_tick": -1,
+      "longest_contiguous_ticks": 0,
+      "episode_count": 0,
+      "peak_nodes": 0,
+      "nodes_reached": 0,
+      "switches": 0,
+      "active_at_end": false,
+      "trace": []
+    },
+    {
+      "seed": 6054,
+      "active_ticks": 31,
+      "first_tick": 20,
+      "last_tick": 50,
+      "longest_contiguous_ticks": 31,
+      "episode_count": 1,
+      "peak_nodes": 16,
+      "nodes_reached": 16,
+      "switches": 2,
+      "active_at_end": false,
+      "trace": [
+        [
+          20,
+          161,
+          2
+        ],
+        [
+          27,
+          111,
+          16
+        ],
+        [
+          47,
+          163,
+          3
+        ]
+      ]
+    },
+    {
+      "seed": 6055,
+      "active_ticks": 29,
+      "first_tick": 14,
+      "last_tick": 400,
+      "longest_contiguous_ticks": 22,
+      "episode_count": 2,
+      "peak_nodes": 13,
+      "nodes_reached": 15,
+      "switches": 1,
+      "active_at_end": true,
+      "trace": [
+        [
+          14,
+          144,
+          1
+        ],
+        [
+          15,
+          11,
+          3
+        ],
+        [
+          394,
+          134,
+          1
+        ]
+      ]
+    },
+    {
+      "seed": 6056,
+      "active_ticks": 0,
+      "first_tick": -1,
+      "last_tick": -1,
+      "longest_contiguous_ticks": 0,
+      "episode_count": 0,
+      "peak_nodes": 0,
+      "nodes_reached": 0,
+      "switches": 0,
+      "active_at_end": false,
+      "trace": []
+    },
+    {
+      "seed": 6057,
+      "active_ticks": 32,
+      "first_tick": 10,
+      "last_tick": 41,
+      "longest_contiguous_ticks": 32,
+      "episode_count": 1,
+      "peak_nodes": 15,
+      "nodes_reached": 18,
+      "switches": 3,
+      "active_at_end": false,
+      "trace": [
+        [
+          10,
+          181,
+          5
+        ],
+        [
+          13,
+          182,
+          12
+        ],
+        [
+          24,
+          181,
+          10
+        ],
+        [
+          26,
+          101,
+          9
+        ]
+      ]
+    },
+    {
+      "seed": 6058,
+      "active_ticks": 0,
+      "first_tick": -1,
+      "last_tick": -1,
+      "longest_contiguous_ticks": 0,
+      "episode_count": 0,
+      "peak_nodes": 0,
+      "nodes_reached": 0,
+      "switches": 0,
+      "active_at_end": false,
+      "trace": []
+    },
+    {
+      "seed": 6059,
+      "active_ticks": 16,
+      "first_tick": 15,
+      "last_tick": 400,
+      "longest_contiguous_ticks": 13,
+      "episode_count": 2,
+      "peak_nodes": 9,
+      "nodes_reached": 10,
+      "switches": 0,
+      "active_at_end": true,
+      "trace": [
+        [
+          15,
+          188,
+          1
+        ],
+        [
+          398,
+          134,
+          1
+        ]
+      ]
+    },
+    {
+      "seed": 6060,
+      "active_ticks": 0,
+      "first_tick": -1,
+      "last_tick": -1,
+      "longest_contiguous_ticks": 0,
+      "episode_count": 0,
+      "peak_nodes": 0,
+      "nodes_reached": 0,
+      "switches": 0,
+      "active_at_end": false,
+      "trace": []
+    },
+    {
+      "seed": 6061,
+      "active_ticks": 0,
+      "first_tick": -1,
+      "last_tick": -1,
+      "longest_contiguous_ticks": 0,
+      "episode_count": 0,
+      "peak_nodes": 0,
+      "nodes_reached": 0,
+      "switches": 0,
+      "active_at_end": false,
+      "trace": []
+    },
+    {
+      "seed": 6062,
+      "active_ticks": 0,
+      "first_tick": -1,
+      "last_tick": -1,
+      "longest_contiguous_ticks": 0,
+      "episode_count": 0,
+      "peak_nodes": 0,
+      "nodes_reached": 0,
+      "switches": 0,
+      "active_at_end": false,
+      "trace": []
+    },
+    {
+      "seed": 6063,
+      "active_ticks": 0,
+      "first_tick": -1,
+      "last_tick": -1,
+      "longest_contiguous_ticks": 0,
+      "episode_count": 0,
+      "peak_nodes": 0,
+      "nodes_reached": 0,
+      "switches": 0,
+      "active_at_end": false,
+      "trace": []
+    },
+    {
+      "seed": 6064,
+      "active_ticks": 235,
+      "first_tick": 17,
+      "last_tick": 400,
+      "longest_contiguous_ticks": 151,
+      "episode_count": 3,
+      "peak_nodes": 22,
+      "nodes_reached": 23,
+      "switches": 5,
+      "active_at_end": true,
+      "trace": [
+        [
+          17,
+          28,
+          1
+        ],
+        [
+          27,
+          149,
+          20
+        ],
+        [
+          31,
+          24,
+          16
+        ],
+        [
+          38,
+          141,
+          10
+        ],
+        [
+          55,
+          148,
+          1
+        ],
+        [
+          142,
+          148,
+          1
+        ],
+        [
+          250,
+          148,
+          1
+        ],
+        [
+          285,
+          134,
+          2
+        ]
+      ]
+    }
+  ]
+}

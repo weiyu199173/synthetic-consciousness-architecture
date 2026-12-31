@@ -1,2 +1,73 @@
-# synthetic-consciousness-architecture
-Exploratory AI consciousness architecture research: dynamic meaning, persistent memory, spontaneous perturbations, and external information feedback. 合成意识架构研究。
+# Synthetic Consciousness Architecture · 合成意识架构
+
+> Exploring computational architectures that may support the emergence of consciousness, without claiming that the architecture is conscious.
+
+**研究状态：探索性计算实验 · Stage 01 / V1–V8 · 2026-12-31**
+
+本项目探索一个不同于单纯提升大模型能力的问题：能否在大模型之外构建一个持续演化的内部认知状态系统，让相对稳定的记忆、可变的象意、无目的的自发随机扰动与外部信息反馈相互作用，最终形成可观测、可复现、可检验的动态认知过程？
+
+## 一、研究假设
+
+- **记忆（Memory）**：相对稳定的语义向量及其关联结构，保留原始记录。
+- **象意（Noema）**：连续可变的内部状态，而非固定关键词或记忆节点；同一记忆可在不同象意下激活不同路径。
+- **念头（Spontaneous perturbation）**：没有预设语义和意义的随机扰动，大多数扰动可以消退，少数可能触发持续或延迟活动。
+- **多尺度动力学**：主动、被动和后台式计算不是简单串并联，而是相互作用的动态过程；长期活动不等于激活大量记忆。
+- **外部反馈（External feedback）**：外界信息与内部随机扰动可以同时作用，改变内部状态和记忆激活路径。
+
+```mermaid
+flowchart TD
+    E["外部信息反馈 / External input"] --> Z["动态象意 z(t)"]
+    N["无语义随机扰动"] --> Z
+    Z <--> X["记忆激活 x(t)"]
+    M["稳定语义记忆向量 M"] --> X
+    X <--> H["慢状态、内部反馈"]
+    X --> L["可选语言模型：推理与表达"]
+    H --> Z
+```
+
+这是研究性示意图；V1–V8 验证的是数值动力学与真实语义嵌入，尚未完成与语言模型整合的意识系统。
+
+## 二、2026-12-31 第一阶段实验
+
+| 版本 | 实验重点 | 结果与限度 |
+|---|---|---|
+| [V1–V2](experiments/v01-02/) | 独立记忆网络、动态路径和参照对照 | 发现全网饱和；经参数调整形成更稀疏的活动 |
+| [V3](experiments/v03/) | 48 条真实语义嵌入记忆和持久化 | 动态路径的相邻语义相关性提高；未提高已较高的检索准确率 |
+| [V4](experiments/v04/) | 固定记忆与可变象意解耦 | 同一锚点、不同初态可以产生不同激活路径；状态可以准确恢复 |
+| [V5](experiments/v05/) | 192 条记忆、零外部输入 | 连续增益衰减消除大范围饱和，但过强抑制也使长期活动难以出现 |
+| [V6](experiments/v06/) | 异质慢变量和时间长尾 | 可形成延迟再激活及局部长持续活动；发现部分吸引子不自然消退的反例 |
+| [V7](experiments/v07/) | 对已有局部吸引子加入外部反馈和随机方向 | 三组选定吸引子共36个配对案例/条件，最终均恢复原吸引子 |
+| [V8](experiments/v08/) | 随机扰动与外部信息同时加入 | 256组配对试验，119组共同激活了两个单独条件均未激活的节点；等能量对照也出现此现象 |
+
+V8 的结果支持非线性阈值交互这一具体命题，并不证明出现了新知识或主观意识。连续试验也未发现同步扰动必然带来更长的活动链。失败、阴性结果和被截尾的长链试验全部保留。
+
+## 三、这项研究可能帮助什么？
+
+1. **长期关联记忆**：将固定检索与动态记忆路径结合，研究回忆为什么会因当前状态而改变。
+2. **自主认知状态**：在没有外部任务时，研究内部活动自然产生、消退和延迟再激活的条件。
+3. **信息整合**：研究外部感知与内部状态相互作用，而非仅被动处理输入。
+4. **可检验的架构基础**：以真实数据、对照试验及可恢复状态研究机制，为以后与语言模型、持续学习和多模态感知连接提供实验接口。
+
+## 四、复现与归档
+
+- [完整实验报告（Markdown）](docs/research-report-20261231.md) · [PDF](docs/research-report-20261231.pdf)
+- `experiments/v01-02` 至 `experiments/v08`：各版本源代码、原始数据、状态快照和实验记录。
+- `archives/`：第一阶段逐轮原始交付 ZIP，保留历史版本，不覆盖结果。
+- `SHA256SUMS`：当前全部归档文件的完整性校验。
+
+运行 `sha256sum -c SHA256SUMS` 检查归档。V1–V2 使用 Node.js；V3–V8 使用 Python 和 NumPy。按各实验目录内说明执行。冻结的语义向量已包含在内，无需重新调用模型即可进行动力学试验。必要时使用固定版本 MiniLM、ONNX Runtime 和 tokenizers 重新生成嵌入；模型版本和 SHA 见原始元数据。
+
+## 五、后续研究方向 / Next steps
+
+- 复验同步随机扰动与外部反馈的交互，扩大刺激类型、强度和时间偏差的对照。
+- 检验动态联想能否带来真正有意义的组合语义，而不是仅仅更多节点越过阈值。
+- 研究局部吸引子的自然消退、多时间尺度、记忆巩固及更新与路径塑性。
+- 在独立机制充分验证后，研究与大模型及多模态感知相结合的方式，并引入明确的外部参照模型。
+
+## 六、科学边界 / Scientific boundaries
+
+这是由人类研究构想与 AI 辅助实验形成的公开探索性研究记录，未同行评审。尚未证明主观意识、真实新知识生成、全球原创性、或人类意识的生物机制；模拟时间步不等同于人类的秒或天。公开归档经研究发起人于 2027-01-01 授权；历史报告仍保留其原始日期和研究状态。
+
+---
+
+**English summary:** Stage 01 (31 December 2026) explores persistent pre-LLM cognitive dynamics using immutable semantic memory vectors, a mutable latent state, spontaneous nonsemantic perturbations, heterogeneous slow variables, and external information feedback. Eight reproducible experiments are retained, including negative results. The strongest paired result is localized nonlinear co-activation under joint perturbation and external input (119/256 cases), not evidence of subjective experience. Future work targets semantic composition, memory consolidation, pathway adaptation, and independent validation.

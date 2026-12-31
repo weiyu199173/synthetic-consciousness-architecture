@@ -1,0 +1,78 @@
+{
+ "groups":{
+ "optics":[
+ "A convex lens refracts light to form a real image near its focal plane.",
+ "A mirror redirects incident rays according to the law of reflection.",
+ "Diffraction causes light waves to spread around small openings.",
+ "A narrow aperture increases depth of field and keeps more of a scene sharp.",
+ "Light scattering in mist makes distant mountains appear hazy.",
+ "A polarized filter removes glare from reflective surfaces such as water.",
+ "Photographs with a shallow depth of field isolate a subject from its background.",
+ "Glowing lines are visible because luminous surfaces emit photons."
+ ],
+ "graphics":[
+ "A normal map captures fine surface detail without adding polygons to a low-resolution mesh.",
+ "UV mapping unwraps a three-dimensional surface into two-dimensional texture coordinates.",
+ "A bone rig lets an animator pose a character by transforming joints.",
+ "A material's roughness controls whether reflected highlights appear sharp or diffuse.",
+ "Baking light into a texture saves rendering time in an interactive scene.",
+ "A level-of-detail mesh replaces dense geometry when viewed from far away.",
+ "Shape keys store alternate vertex positions to animate facial expressions.",
+ "A perspective camera in a 3D scene recreates optical projection and focal length."
+ ],
+ "architecture":[
+ "Tree canopies cast moving shade across a courtyard in the afternoon.",
+ "Natural ventilation moves cool outside air through openings in a building.",
+ "A reflective pond beside a walkway creates a calm view of the sky.",
+ "Photovoltaic roof panels convert sunlight into electrical energy.",
+ "A glass pavilion lets visitors see the surrounding forest.",
+ "An atrium admits daylight to several floors of a building.",
+ "A cantilever transfers structural loads into a fixed support.",
+ "A planted green roof reduces summer heat and collects rainwater."
+ ],
+ "learning":[
+ "Repeated retrieval of a fact strengthens the ability to recall it later.",
+ "A diary preserves the date and description of an actual event.",
+ "A learner compares a worked example with a new problem to transfer knowledge.",
+ "A mistake can reveal the difference between a prediction and an observation.",
+ "Spaced practice distributes study sessions over time.",
+ "A summary reorganizes information while the original source remains available.",
+ "An analogy links an unfamiliar concept with a familiar concept.",
+ "A notebook records questions that are not yet answered."
+ ],
+ "astronomy":[
+ "A gravitational lens bends the path of light near a massive object.",
+ "A black hole event horizon is a boundary from which light cannot escape.",
+ "An accretion disk radiates energy as gas moves around a compact object.",
+ "A telescope collects light from distant astronomical sources.",
+ "Stellar spectra reveal chemical composition through absorption lines.",
+ "A planet's orbit is determined by its motion and the gravitational field.",
+ "The redshift of a galaxy is related to the expansion of the universe.",
+ "A nebula contains clouds of gas and dust illuminated by nearby stars."
+ ],
+ "materials":[
+ "A polished metal surface reflects light strongly and creates specular highlights.",
+ "Ceramic materials can withstand high temperatures but are often brittle.",
+ "A fiber-reinforced composite combines a matrix with strong reinforcing fibers.",
+ "An elastic polymer returns toward its original shape after deformation.",
+ "Aluminum alloys are useful where strength and low weight are important.",
+ "A textured coating scatters reflected light and reduces gloss.",
+ "Copper conducts heat and electricity efficiently.",
+ "Transparent glass transmits visible light but some light is reflected."
+ ]
+ },
+ "queries":[
+ {"text":"Which optical element focuses rays to make a sharp projection?","target":[0]},
+ {"text":"How can a camera keep both nearby and faraway objects in focus?","target":[3]},
+ {"text":"How can a game character show fine surface relief with fewer triangles?","target":[8]},
+ {"text":"What method changes a mesh expression without replacing its topology?","target":[14]},
+ {"text":"What architectural feature sends daylight through multiple interior storeys?","target":[21]},
+ {"text":"How can plants on top of a building moderate heat and capture precipitation?","target":[23]},
+ {"text":"What learning technique improves retention by trying to remember information repeatedly?","target":[24]},
+ {"text":"How can notes preserve evidence of events even after interpretation changes?","target":[25,29]},
+ {"text":"What phenomenon makes rays curve around a heavy astronomical mass?","target":[32]},
+ {"text":"What is the one-way boundary around a black hole?","target":[33]},
+ {"text":"Which surface finish gives mirrorlike reflections on metallic objects?","target":[40]},
+ {"text":"What kind of paint or surface can make a shiny material less glossy?","target":[45]}
+ ]
+}
