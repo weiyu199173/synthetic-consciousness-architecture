@@ -1,0 +1,10 @@
+completed v10-state-bernoulli_tick-episodic.npz
+completed v10-state-clustered_branching-episodic.npz
+completed v10-state-thermal_first_passage-episodic.npz
+raw_cosine {'available': 426, 'total': 432, 'top1': 321, 'top3': 357, 'top5': 357, 'top10': 426, 'MRR': 0.8195422535211268, 'mean_elapsed_per_profile_sec': 0.0036045220833279424}
+prototype_cosine {'available': 426, 'total': 432, 'top1': 293, 'top3': 357, 'top5': 363, 'top10': 423, 'MRR': 0.7839259462498899, 'mean_elapsed_per_profile_sec': 0.002895860333296696}
+prototype_weighted {'available': 426, 'total': 432, 'top1': 97, 'top3': 214, 'top5': 266, 'top10': 347, 'MRR': 0.39636047982671846, 'mean_elapsed_per_profile_sec': 3.981708338566629e-05}
+sca_fixed_raw {'available': 426, 'total': 432, 'top1': 285, 'top3': 357, 'top5': 357, 'top10': 426, 'MRR': 0.7805164319248826, 'mean_elapsed_per_profile_sec': 0.4502743975555682}
+sca_learned_reset {'available': 426, 'total': 432, 'top1': 137, 'top3': 281, 'top5': 315, 'top10': 392, 'MRR': 0.521186871254187, 'mean_elapsed_per_profile_sec': 0.46840545247226195}
+hybrid_raw_sca {'available': 426, 'total': 432, 'top1': 270, 'top3': 357, 'top5': 358, 'top10': 426, 'MRR': 0.7574493255831284, 'mean_elapsed_per_profile_sec': 0.4710176818055945}
+sca_learned_warm {'available': 426, 'total': 432, 'top1': 8, 'top3': 60, 'top5': 105, 'top10': 242, 'MRR': 0.16631498785474091, 'mean_elapsed_per_profile_sec': 0.46277951313886156}

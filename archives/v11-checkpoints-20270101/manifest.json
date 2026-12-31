@@ -1,0 +1,92 @@
+{
+  "filename": "v11-episodic-state-and-db.zip",
+  "size": 35487022,
+  "sha256": "d630f47102216e6aa644168194418d2cab0f5534420764f1aa94f12f1205cdea",
+  "parts": [
+    {
+      "name": "v11-states.zip.part-000",
+      "bytes": 2097152,
+      "sha256": "a52166391ec648374d201e4dc30fffa53b87230fff4a093976d76ec418f4d7a4"
+    },
+    {
+      "name": "v11-states.zip.part-001",
+      "bytes": 2097152,
+      "sha256": "8e9727fcafc91250ec51f5284cfdc1f34817b15a1c97a085b92a86eb510101f9"
+    },
+    {
+      "name": "v11-states.zip.part-002",
+      "bytes": 2097152,
+      "sha256": "7b49ed8501a29120927ffb2bc167c786f53933fe14c1aaa087aef497d7cecba9"
+    },
+    {
+      "name": "v11-states.zip.part-003",
+      "bytes": 2097152,
+      "sha256": "ef471495ca43031e0db4b6097b00ab7113df8375fc532b320f4cf1d6d8e90101"
+    },
+    {
+      "name": "v11-states.zip.part-004",
+      "bytes": 2097152,
+      "sha256": "b1bd6f0848ea31c81e54365bc0d0e9b3690cfb2ae0ce13020bb713bc019afd26"
+    },
+    {
+      "name": "v11-states.zip.part-005",
+      "bytes": 2097152,
+      "sha256": "30269e21d517662b116bb58d8a48dbfc6a42380c7519d5169b1a5760ad480cfc"
+    },
+    {
+      "name": "v11-states.zip.part-006",
+      "bytes": 2097152,
+      "sha256": "35a5f8ba349c830fbd9c74b321c2ee58f8d52d0582a645723bfd217e623f7f40"
+    },
+    {
+      "name": "v11-states.zip.part-007",
+      "bytes": 2097152,
+      "sha256": "0386457136daa23747fcb270d02692c3891b95b5a7001c557f3234e41fb72292"
+    },
+    {
+      "name": "v11-states.zip.part-008",
+      "bytes": 2097152,
+      "sha256": "ff3da6954085ee88a28dede9d6c44ef8df531e6d8b01ed469ee82bbb997132e1"
+    },
+    {
+      "name": "v11-states.zip.part-009",
+      "bytes": 2097152,
+      "sha256": "1de76eb46e8387819a7dcb11417518ff9e82a421c2baa5f6a5e582d249a54652"
+    },
+    {
+      "name": "v11-states.zip.part-010",
+      "bytes": 2097152,
+      "sha256": "9d5e300d09bf2d4122401a3aff4c459b665af9b622dead7f58389358c94fc398"
+    },
+    {
+      "name": "v11-states.zip.part-011",
+      "bytes": 2097152,
+      "sha256": "18541ef54950a673b9ec97bc3cb8941e609f35e1f31aff27d421fe171a1e13cf"
+    },
+    {
+      "name": "v11-states.zip.part-012",
+      "bytes": 2097152,
+      "sha256": "daa7190841721ebf9d70909b60bb676de18de7d40e03d0e2a0a7090a84fe0fcf"
+    },
+    {
+      "name": "v11-states.zip.part-013",
+      "bytes": 2097152,
+      "sha256": "84669e328a31e439778a3ccd13581b4ed5d7937cd1d5f1e50f7244e1fb23ce33"
+    },
+    {
+      "name": "v11-states.zip.part-014",
+      "bytes": 2097152,
+      "sha256": "da93e61baefd304f913ebbf8aa43ae86e9d3aff5090f83d28345957b105390ef"
+    },
+    {
+      "name": "v11-states.zip.part-015",
+      "bytes": 2097152,
+      "sha256": "11ebc504e7c79049550c7c3c07ef05b73b234bbd547d149f8f66608ebfd3766a"
+    },
+    {
+      "name": "v11-states.zip.part-016",
+      "bytes": 1932590,
+      "sha256": "bb42411ffec5e89c520a060e96b37ceb5490766d29fc365b541f025d5b697e46"
+    }
+  ]
+}

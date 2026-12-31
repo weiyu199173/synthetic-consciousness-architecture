@@ -1,0 +1,371 @@
+[
+  {
+    "source": "bernoulli_tick",
+    "seed": 42001,
+    "archived_record_count": 524,
+    "immutable_update_rejected": true,
+    "all_query_results_identical_after_reopen": true,
+    "dynamic_state_arrays_identical_after_restore": true,
+    "archive_fingerprint": "0960ced3ee0487bc6a541328b46d5e67e793fce2227b36cd225612eba6487132",
+    "snapshot_sha256": "3043910a02ae0c58a386bec58ca8a42815afdcb04f62dadf871ce6aece7e9788",
+    "available_questions": 12,
+    "raw_top1": 9,
+    "experimental_association_top1": 2,
+    "queries": [
+      {
+        "query": "After precipitation ended, what was visible on the foliage beyond the window?",
+        "true_id": 512,
+        "raw_recovered": true,
+        "associated_recovered": false,
+        "raw_evidence": "Outside the window, a rain shower has left shining droplets on the leaves.",
+        "raw_source_hash": "61f6fcc8663b61b0606ccd3cb8fffa70da41c7dc795451d827950aa345151495",
+        "association_candidate": "A faint reflection overlaps the view of a garden."
+      },
+      {
+        "query": "What nearby subject was being brought into focus by the person with a camera?",
+        "true_id": 513,
+        "raw_recovered": false,
+        "associated_recovered": false,
+        "raw_evidence": "A distant sign becomes clearer after focusing a camera.",
+        "raw_source_hash": "4febfb9e26b9abb5639fad63d7b00b78779f0f7f4f031b3db2c5130d65c4bcc5",
+        "association_candidate": "A distant sign becomes clearer after focusing a camera."
+      },
+      {
+        "query": "What direction did the heated air move in the outdoor space lit by the sun?",
+        "true_id": 514,
+        "raw_recovered": true,
+        "associated_recovered": false,
+        "raw_evidence": "A stream of warm air drifts upward through a sunlit courtyard.",
+        "raw_source_hash": "0b10b96461213ccc9510426c87e2681c97aa7d5b65c28cb9e8182da12bf1415e",
+        "association_candidate": "A moving shadow indicates a changing relation between light and objects."
+      },
+      {
+        "query": "What writing implement lay next to the yet unused page?",
+        "true_id": 515,
+        "raw_recovered": true,
+        "associated_recovered": false,
+        "raw_evidence": "A notebook is open to a blank page beside a pencil.",
+        "raw_source_hash": "b8308a2101fe4de1667b862a480b539cfec8dd1162a4bac5f9dc3360f8271b28",
+        "association_candidate": "A new paragraph connects with an idea from the previous page."
+      },
+      {
+        "query": "Which distant ringing object made a noise that gradually disappeared indoors?",
+        "true_id": 516,
+        "raw_recovered": true,
+        "associated_recovered": false,
+        "raw_evidence": "The sound of a distant bell fades into a quiet room.",
+        "raw_source_hash": "fd2bdb9a09332cc2f7ea9241e423059bbce6b1c22c7cf6ffec6eef327d863f98",
+        "association_candidate": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "query": "Why did the observed spinning object lose motion around its support?",
+        "true_id": 517,
+        "raw_recovered": false,
+        "associated_recovered": false,
+        "raw_evidence": "A wheel bearing reduces resistance to rotation.",
+        "raw_source_hash": "cb4c9548e152368b0ecdf5e0a58af294d0869fae4712988dfb472e58ccc293e7",
+        "association_candidate": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "query": "What were the two objects visible as reflections in the transparent entrance?",
+        "true_id": 518,
+        "raw_recovered": false,
+        "associated_recovered": false,
+        "raw_evidence": "Transparent glass transmits visible light but some light is reflected.",
+        "raw_source_hash": "7966a030ae13fc43cae52775ad70e44ee27390cf263784bb23b0e3bf3a30ad8b",
+        "association_candidate": "A faint reflection overlaps the view of a garden."
+      },
+      {
+        "query": "What did the stored-energy gauge indicate was happening?",
+        "true_id": 519,
+        "raw_recovered": true,
+        "associated_recovered": false,
+        "raw_evidence": "A battery indicator shows that the stored electrical energy is decreasing.",
+        "raw_source_hash": "c0a29c746550b4f8d0632d6bcddcdac2ce8f71e246c44183ee0b0ee53ea309ed",
+        "association_candidate": "A slowly drifting measurement stays close to its recent readings."
+      },
+      {
+        "query": "How did the flock behave in flight over the open land?",
+        "true_id": 520,
+        "raw_recovered": true,
+        "associated_recovered": true,
+        "raw_evidence": "A group of birds changes direction together above a field.",
+        "raw_source_hash": "9d6092d8326453b06380eae89c441658a30df8104602297b71b4c70357b03558",
+        "association_candidate": "A group of birds changes direction together above a field."
+      },
+      {
+        "query": "Where was the machine's current execution state written so it could be kept?",
+        "true_id": 521,
+        "raw_recovered": true,
+        "associated_recovered": false,
+        "raw_evidence": "A computer saves its running state to a local file.",
+        "raw_source_hash": "61063aee39208ddecbe80a54dd9c329566b070a293a7947bea35f6f9938b87e1",
+        "association_candidate": "A process can preserve state by writing a checkpoint to disk."
+      },
+      {
+        "query": "What changing illumination was recorded repeatedly on one vertical surface?",
+        "true_id": 522,
+        "raw_recovered": true,
+        "associated_recovered": false,
+        "raw_evidence": "A sequence of photographs shows daylight moving across the same wall.",
+        "raw_source_hash": "7b1dd98d353b496549e9bfc44f38d1bcd3a51696f6771354495c1fd2dc0003c4",
+        "association_candidate": "A moving shadow indicates a changing relation between light and objects."
+      },
+      {
+        "query": "On what surface did the hand set the unfamiliar shaped item?",
+        "true_id": 523,
+        "raw_recovered": true,
+        "associated_recovered": true,
+        "raw_evidence": "A hand places an unfamiliar geometric object on a wooden table.",
+        "raw_source_hash": "91b56a9c36341114c0ee8e79bb69cb735f3b27c209391f2998cfbff4a10abec7",
+        "association_candidate": "A hand places an unfamiliar geometric object on a wooden table."
+      }
+    ]
+  },
+  {
+    "source": "clustered_branching",
+    "seed": 42001,
+    "archived_record_count": 524,
+    "immutable_update_rejected": true,
+    "all_query_results_identical_after_reopen": true,
+    "dynamic_state_arrays_identical_after_restore": true,
+    "archive_fingerprint": "68ada166ed252484dba0be7d0c631e3a760646205f55807d46667acececf0fb0",
+    "snapshot_sha256": "a1c926c59ff5291cab0146aa86d1f96bc8393bb0e8d952646ca4b75a583ebab3",
+    "available_questions": 12,
+    "raw_top1": 9,
+    "experimental_association_top1": 2,
+    "queries": [
+      {
+        "query": "After precipitation ended, what was visible on the foliage beyond the window?",
+        "true_id": 512,
+        "raw_recovered": true,
+        "associated_recovered": false,
+        "raw_evidence": "Outside the window, a rain shower has left shining droplets on the leaves.",
+        "raw_source_hash": "c838ec2e95540e2b44cde4f9e589dfe4e46f2ff603d8b5c58f028fe7e6c87806",
+        "association_candidate": "A faint reflection overlaps the view of a garden."
+      },
+      {
+        "query": "What nearby subject was being brought into focus by the person with a camera?",
+        "true_id": 513,
+        "raw_recovered": false,
+        "associated_recovered": false,
+        "raw_evidence": "A distant sign becomes clearer after focusing a camera.",
+        "raw_source_hash": "4febfb9e26b9abb5639fad63d7b00b78779f0f7f4f031b3db2c5130d65c4bcc5",
+        "association_candidate": "A distant sign becomes clearer after focusing a camera."
+      },
+      {
+        "query": "What direction did the heated air move in the outdoor space lit by the sun?",
+        "true_id": 514,
+        "raw_recovered": true,
+        "associated_recovered": false,
+        "raw_evidence": "A stream of warm air drifts upward through a sunlit courtyard.",
+        "raw_source_hash": "7d830644ea72ffe1393391110cfafbb1a0e1cd7be90b050f68f49198bcdf21c3",
+        "association_candidate": "A moving shadow indicates a changing relation between light and objects."
+      },
+      {
+        "query": "What writing implement lay next to the yet unused page?",
+        "true_id": 515,
+        "raw_recovered": true,
+        "associated_recovered": false,
+        "raw_evidence": "A notebook is open to a blank page beside a pencil.",
+        "raw_source_hash": "a49f6a26b5dae85e2eab4ae9bfcd2518c4bfef97ee2047355a53312c3068761a",
+        "association_candidate": "A new paragraph connects with an idea from the previous page."
+      },
+      {
+        "query": "Which distant ringing object made a noise that gradually disappeared indoors?",
+        "true_id": 516,
+        "raw_recovered": true,
+        "associated_recovered": false,
+        "raw_evidence": "The sound of a distant bell fades into a quiet room.",
+        "raw_source_hash": "8c121da517d6a8e5b8c3f60d9b68c27d5f9e868567cb3469ce8f696ebd27b317",
+        "association_candidate": "A sudden noise can interrupt attention to another activity."
+      },
+      {
+        "query": "Why did the observed spinning object lose motion around its support?",
+        "true_id": 517,
+        "raw_recovered": false,
+        "associated_recovered": false,
+        "raw_evidence": "A wheel bearing reduces resistance to rotation.",
+        "raw_source_hash": "cb4c9548e152368b0ecdf5e0a58af294d0869fae4712988dfb472e58ccc293e7",
+        "association_candidate": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "query": "What were the two objects visible as reflections in the transparent entrance?",
+        "true_id": 518,
+        "raw_recovered": false,
+        "associated_recovered": false,
+        "raw_evidence": "Transparent glass transmits visible light but some light is reflected.",
+        "raw_source_hash": "7966a030ae13fc43cae52775ad70e44ee27390cf263784bb23b0e3bf3a30ad8b",
+        "association_candidate": "A faint reflection overlaps the view of a garden."
+      },
+      {
+        "query": "What did the stored-energy gauge indicate was happening?",
+        "true_id": 519,
+        "raw_recovered": true,
+        "associated_recovered": false,
+        "raw_evidence": "A battery indicator shows that the stored electrical energy is decreasing.",
+        "raw_source_hash": "d8dde076bc632831a1ec734f411b42d48f91e525c8ffaff96a3bf0ed036044b3",
+        "association_candidate": "A slowly drifting measurement stays close to its recent readings."
+      },
+      {
+        "query": "How did the flock behave in flight over the open land?",
+        "true_id": 520,
+        "raw_recovered": true,
+        "associated_recovered": true,
+        "raw_evidence": "A group of birds changes direction together above a field.",
+        "raw_source_hash": "762754733314877de08f4fee9dc77f2f9178b666c5cb81752f402901ea6403d7",
+        "association_candidate": "A group of birds changes direction together above a field."
+      },
+      {
+        "query": "Where was the machine's current execution state written so it could be kept?",
+        "true_id": 521,
+        "raw_recovered": true,
+        "associated_recovered": false,
+        "raw_evidence": "A computer saves its running state to a local file.",
+        "raw_source_hash": "196bbb7f0c807692943787452398a2ceb44aa922235a485b3e073816844502f7",
+        "association_candidate": "A process can preserve state by writing a checkpoint to disk."
+      },
+      {
+        "query": "What changing illumination was recorded repeatedly on one vertical surface?",
+        "true_id": 522,
+        "raw_recovered": true,
+        "associated_recovered": false,
+        "raw_evidence": "A sequence of photographs shows daylight moving across the same wall.",
+        "raw_source_hash": "bada2819794cc99a6e71022c5979d66d270f4972a9566ddbe733201750ed2ab0",
+        "association_candidate": "A moving shadow indicates a changing relation between light and objects."
+      },
+      {
+        "query": "On what surface did the hand set the unfamiliar shaped item?",
+        "true_id": 523,
+        "raw_recovered": true,
+        "associated_recovered": true,
+        "raw_evidence": "A hand places an unfamiliar geometric object on a wooden table.",
+        "raw_source_hash": "a487c0e44b70fda92ead78c719d9ac4e7ebf4f8b927ec983ad4ccd219f0b220a",
+        "association_candidate": "A hand places an unfamiliar geometric object on a wooden table."
+      }
+    ]
+  },
+  {
+    "source": "thermal_first_passage",
+    "seed": 42001,
+    "archived_record_count": 524,
+    "immutable_update_rejected": true,
+    "all_query_results_identical_after_reopen": true,
+    "dynamic_state_arrays_identical_after_restore": true,
+    "archive_fingerprint": "b1d1eb5c3203fc84039de3dfe8d19728dc87e84a6368ed768ef68622da31bafa",
+    "snapshot_sha256": "47f1f84e650e102d1642f209e45b9b04ba7cb265c846fe8750646e0a45a9ea15",
+    "available_questions": 12,
+    "raw_top1": 9,
+    "experimental_association_top1": 2,
+    "queries": [
+      {
+        "query": "After precipitation ended, what was visible on the foliage beyond the window?",
+        "true_id": 512,
+        "raw_recovered": true,
+        "associated_recovered": false,
+        "raw_evidence": "Outside the window, a rain shower has left shining droplets on the leaves.",
+        "raw_source_hash": "17f7c00c68a02a7319027f062bfb12573d25b95af843c9a1dbd3a0f47ef3d5dc",
+        "association_candidate": "Furniture becomes visible as the surroundings brighten."
+      },
+      {
+        "query": "What nearby subject was being brought into focus by the person with a camera?",
+        "true_id": 513,
+        "raw_recovered": false,
+        "associated_recovered": false,
+        "raw_evidence": "A distant sign becomes clearer after focusing a camera.",
+        "raw_source_hash": "4febfb9e26b9abb5639fad63d7b00b78779f0f7f4f031b3db2c5130d65c4bcc5",
+        "association_candidate": "A distant sign becomes clearer after focusing a camera."
+      },
+      {
+        "query": "What direction did the heated air move in the outdoor space lit by the sun?",
+        "true_id": 514,
+        "raw_recovered": true,
+        "associated_recovered": false,
+        "raw_evidence": "A stream of warm air drifts upward through a sunlit courtyard.",
+        "raw_source_hash": "ae80ff737bac2f05baa4f2dfeb5c37b5d55c566852a20208d54fc68a72ba34bc",
+        "association_candidate": "A moving shadow indicates a changing relation between light and objects."
+      },
+      {
+        "query": "What writing implement lay next to the yet unused page?",
+        "true_id": 515,
+        "raw_recovered": true,
+        "associated_recovered": false,
+        "raw_evidence": "A notebook is open to a blank page beside a pencil.",
+        "raw_source_hash": "50bf9c6ff4933b5043e8d018ea7ac35bf38b57305b4e96173785360d79ac33f7",
+        "association_candidate": "A new paragraph connects with an idea from the previous page."
+      },
+      {
+        "query": "Which distant ringing object made a noise that gradually disappeared indoors?",
+        "true_id": 516,
+        "raw_recovered": true,
+        "associated_recovered": false,
+        "raw_evidence": "The sound of a distant bell fades into a quiet room.",
+        "raw_source_hash": "32b164c1d3760ce755e02303fbd24d038f9f3990d4b1a60aec95687847d1f7c3",
+        "association_candidate": "A sudden noise can interrupt attention to another activity."
+      },
+      {
+        "query": "Why did the observed spinning object lose motion around its support?",
+        "true_id": 517,
+        "raw_recovered": false,
+        "associated_recovered": false,
+        "raw_evidence": "A wheel bearing reduces resistance to rotation.",
+        "raw_source_hash": "cb4c9548e152368b0ecdf5e0a58af294d0869fae4712988dfb472e58ccc293e7",
+        "association_candidate": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "query": "What were the two objects visible as reflections in the transparent entrance?",
+        "true_id": 518,
+        "raw_recovered": false,
+        "associated_recovered": false,
+        "raw_evidence": "Transparent glass transmits visible light but some light is reflected.",
+        "raw_source_hash": "7966a030ae13fc43cae52775ad70e44ee27390cf263784bb23b0e3bf3a30ad8b",
+        "association_candidate": "Furniture becomes visible as the surroundings brighten."
+      },
+      {
+        "query": "What did the stored-energy gauge indicate was happening?",
+        "true_id": 519,
+        "raw_recovered": true,
+        "associated_recovered": false,
+        "raw_evidence": "A battery indicator shows that the stored electrical energy is decreasing.",
+        "raw_source_hash": "04cedfe650036f83e1023ebfa29d03256d422beab6cb612c6e3b84a47da4171a",
+        "association_candidate": "A slowly drifting measurement stays close to its recent readings."
+      },
+      {
+        "query": "How did the flock behave in flight over the open land?",
+        "true_id": 520,
+        "raw_recovered": true,
+        "associated_recovered": true,
+        "raw_evidence": "A group of birds changes direction together above a field.",
+        "raw_source_hash": "bd7426960c973dc6b7de4584ea5896d858b2babeb036240f8eb572bb67ceaeab",
+        "association_candidate": "A group of birds changes direction together above a field."
+      },
+      {
+        "query": "Where was the machine's current execution state written so it could be kept?",
+        "true_id": 521,
+        "raw_recovered": true,
+        "associated_recovered": false,
+        "raw_evidence": "A computer saves its running state to a local file.",
+        "raw_source_hash": "f2f30590ce06c93ba532d2e4c663064cc6bd130442f309dbd2482764c91dd311",
+        "association_candidate": "A process can preserve state by writing a checkpoint to disk."
+      },
+      {
+        "query": "What changing illumination was recorded repeatedly on one vertical surface?",
+        "true_id": 522,
+        "raw_recovered": true,
+        "associated_recovered": false,
+        "raw_evidence": "A sequence of photographs shows daylight moving across the same wall.",
+        "raw_source_hash": "740e910709cf499a729fe8d7f8d8158877f9b26880dcd6f8f47cae3a62ef7e20",
+        "association_candidate": "A moving shadow indicates a changing relation between light and objects."
+      },
+      {
+        "query": "On what surface did the hand set the unfamiliar shaped item?",
+        "true_id": 523,
+        "raw_recovered": true,
+        "associated_recovered": true,
+        "raw_evidence": "A hand places an unfamiliar geometric object on a wooden table.",
+        "raw_source_hash": "f49a9b929c8537f3973650976e1c00210c09ab1e139dbdcc0fee73614f441cfd",
+        "association_candidate": "A hand places an unfamiliar geometric object on a wooden table."
+      }
+    ]
+  }
+]

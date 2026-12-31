@@ -1,0 +1,48 @@
+{
+  "raw_evidence": [
+    {
+      "id": 515,
+      "text": "A notebook is open to a blank page beside a pencil.",
+      "source_hash": "b8308a2101fe4de1667b862a480b539cfec8dd1162a4bac5f9dc3360f8271b28",
+      "score": 0.5244748592376709,
+      "lane": "raw_evidence"
+    },
+    {
+      "id": 505,
+      "text": "A new paragraph connects with an idea from the previous page.",
+      "source_hash": "997cac25c3a403f50c8b4ed581578972d459bfd44ed72514ae1d6ed5439971ce",
+      "score": 0.499144583940506,
+      "lane": "raw_evidence"
+    },
+    {
+      "id": 168,
+      "text": "A written letter preserves a message for later reading.",
+      "source_hash": "7bc11282cd743c211efe9ce5161967ab80975a6502b20f2a9cd46089a093d7d7",
+      "score": 0.45911896228790283,
+      "lane": "raw_evidence"
+    }
+  ],
+  "experimental_association": [
+    {
+      "id": 505,
+      "text": "A new paragraph connects with an idea from the previous page.",
+      "source_hash": "997cac25c3a403f50c8b4ed581578972d459bfd44ed72514ae1d6ed5439971ce",
+      "score": 0.5619017094708524,
+      "lane": "experimental_association"
+    },
+    {
+      "id": 168,
+      "text": "A written letter preserves a message for later reading.",
+      "source_hash": "7bc11282cd743c211efe9ce5161967ab80975a6502b20f2a9cd46089a093d7d7",
+      "score": 0.49703933411593076,
+      "lane": "experimental_association"
+    },
+    {
+      "id": 515,
+      "text": "A notebook is open to a blank page beside a pencil.",
+      "source_hash": "b8308a2101fe4de1667b862a480b539cfec8dd1162a4bac5f9dc3360f8271b28",
+      "score": 0.4720419396177931,
+      "lane": "experimental_association"
+    }
+  ]
+}

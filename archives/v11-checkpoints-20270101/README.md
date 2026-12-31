@@ -1,0 +1,2 @@
+# V11 full episodic replay and SQLite/state demonstration
+Nine actual checkpoint/database files: three V10 episodic full-batch replay states (all 36 learned histories), three demo SQLite archives and matching three NPZ dynamic states. Contains only the synthetic research corpus and actual experiment state. Run restore.py to verify every part and reassemble exact ZIP; extract into experiments/v11 workspace. CHECKPOINTS.json inside ZIP verifies each file.

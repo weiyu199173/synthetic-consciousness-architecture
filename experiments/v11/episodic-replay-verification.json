@@ -1,0 +1,17 @@
+[
+  {
+    "source": "bernoulli_tick",
+    "full_result_exact": true,
+    "seeds": 12
+  },
+  {
+    "source": "thermal_first_passage",
+    "full_result_exact": true,
+    "seeds": 12
+  },
+  {
+    "source": "clustered_branching",
+    "full_result_exact": true,
+    "seeds": 12
+  }
+]

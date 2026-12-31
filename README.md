@@ -2,7 +2,7 @@
 
 > Exploring computational architectures that may support the emergence of consciousness, without claiming that the architecture is conscious.
 
-**研究状态：探索性计算实验 · Stage 01 / V1–V8（2026-12-31）已归档 · Stage 02 / V9–V10（2027-01-01）已完成**
+**研究状态：探索性计算实验 · Stage 01 / V1–V8（2026-12-31）已归档 · Stage 02 / V9–V10（2027-01-01）已完成 · Stage 03 / V11 用途验证已完成**
 
 本项目探索一个不同于单纯提升大模型能力的问题：能否在大模型之外构建一个持续演化的内部认知状态系统，让相对稳定的记忆、可变的象意、无目的的自发随机扰动与外部信息反馈相互作用，最终形成可观测、可复现、可检验的动态认知过程？
 
@@ -63,6 +63,16 @@ V8 的结果支持非线性阈值交互这一具体命题，并不证明出现�
 
 ![V10 single-pulse observations](experiments/v10/v10-single-pulse.png)
 
+
+## 第三阶段 · [V11 实际用途验证](experiments/v11/)（2027-01-01）
+
+本阶段不再以活动时长作为成果指标。52道冻结答案的事实与桥接证据任务，普通拼接语义检索完整命中45/52（Top-10），固定SCA 43/52，动态混合46/52；相同10条候选预算的纯静态组合亦46/52，未证明动态机制有总体检索优势。
+
+36个真实V10经历历史的426条已记录观察，非原文提问下原始检索Top-1 321/426，保留持续工作状态的学习SCA 8/426。这一失败结果是关键设计边界。已实际实现并验证一个独立双通道记忆模块：不可静默覆盖的原始证据档案、可校验恢复的动态状态、可独立查看的实验性候选。三份实际SQLite档案关闭重开后证据查询结果和状态数组完全一致。
+
+[完整V11用途报告](experiments/v11/V11-UTILITY-REPORT-20270101.md) · [数据与可运行源码ZIP](archives/sca-v11-data-20270101.zip) · [真实经历状态及数据库归档](archives/v11-checkpoints-20270101/)。
+
+![V11 evidence benchmark](experiments/v11/v11-utility-observations.png)
 
 ## 三、这项研究可能帮助什么？
 

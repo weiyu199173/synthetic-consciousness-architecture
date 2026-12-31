@@ -1,0 +1,1076 @@
+[
+  {
+    "id": 0,
+    "type": "fact",
+    "context": "A photographer wants both a nearby person and distant scenery sharp.",
+    "query": "What aperture choice helps?",
+    "required_slots": [
+      [
+        3
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A narrow aperture increases depth of field and keeps more of a scene sharp."
+      ]
+    ]
+  },
+  {
+    "id": 1,
+    "type": "fact",
+    "context": "A virtual character's mesh must stay lightweight for a real-time display.",
+    "query": "How can we retain small relief details without adding geometry?",
+    "required_slots": [
+      [
+        8,
+        468
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A normal map captures fine surface detail without adding polygons to a low-resolution mesh.",
+        "A baked texture can preserve surface information on simpler geometry."
+      ]
+    ]
+  },
+  {
+    "id": 2,
+    "type": "fact",
+    "context": "A building designer wants cooling without constantly running an air conditioner.",
+    "query": "How can outside air move through the rooms naturally?",
+    "required_slots": [
+      [
+        17
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "Natural ventilation moves cool outside air through openings in a building."
+      ]
+    ]
+  },
+  {
+    "id": 3,
+    "type": "fact",
+    "context": "A learner has a fact to retain over several months.",
+    "query": "What kind of repeated practice helps future recall?",
+    "required_slots": [
+      [
+        24
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "Repeated retrieval of a fact strengthens the ability to recall it later."
+      ]
+    ]
+  },
+  {
+    "id": 4,
+    "type": "fact",
+    "context": "An astronomer observes background galaxies apparently distorted near a massive object.",
+    "query": "Which effect bends the path of their light?",
+    "required_slots": [
+      [
+        32
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A gravitational lens bends the path of light near a massive object."
+      ]
+    ]
+  },
+  {
+    "id": 5,
+    "type": "fact",
+    "context": "An artist renders a polished metallic plate.",
+    "query": "What creates a concentrated reflected bright spot?",
+    "required_slots": [
+      [
+        40,
+        466
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A polished metal surface reflects light strongly and creates specular highlights.",
+        "A highlight can reveal the curvature of a surface."
+      ]
+    ]
+  },
+  {
+    "id": 6,
+    "type": "fact",
+    "context": "A gardener observes insects traveling from blossom to blossom.",
+    "query": "Which process assists plant reproduction?",
+    "required_slots": [
+      [
+        48,
+        474
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "Bees carry pollen between flowering plants while collecting nectar.",
+        "Pollinators transfer pollen between flowers."
+      ]
+    ]
+  },
+  {
+    "id": 7,
+    "type": "fact",
+    "context": "A biologist observes substances entering and leaving a cell.",
+    "query": "Which structure regulates the crossing?",
+    "required_slots": [
+      [
+        60
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "Cell membranes regulate the movement of substances into and out of cells."
+      ]
+    ]
+  },
+  {
+    "id": 8,
+    "type": "fact",
+    "context": "A composer wants to organize intervals of sound and silence.",
+    "query": "Which musical element controls the timing pattern?",
+    "required_slots": [
+      [
+        72
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A musical rhythm organizes sounds and silences over time."
+      ]
+    ]
+  },
+  {
+    "id": 9,
+    "type": "fact",
+    "context": "A baker's dough expands before baking.",
+    "query": "What causes the structure to increase in volume?",
+    "required_slots": [
+      [
+        85
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "Bread dough expands when gas becomes trapped in its structure."
+      ]
+    ]
+  },
+  {
+    "id": 10,
+    "type": "fact",
+    "context": "A weather observer notices a cloud forming on a cool morning.",
+    "query": "How do small droplets develop around airborne particles?",
+    "required_slots": [
+      [
+        97
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "Cloud droplets form when water vapor condenses onto small particles."
+      ]
+    ]
+  },
+  {
+    "id": 11,
+    "type": "fact",
+    "context": "A worker wants to lift a heavy load using a rigid bar and a pivot.",
+    "query": "How does the distance from the turning point affect force?",
+    "required_slots": [
+      [
+        108
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A lever changes the force required to move a load by changing distances from a pivot."
+      ]
+    ]
+  },
+  {
+    "id": 12,
+    "type": "fact",
+    "context": "An archive must detect whether a downloaded document changed.",
+    "query": "Which compact numerical record can help check the bytes?",
+    "required_slots": [
+      [
+        120,
+        262
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A hash function maps input data to a fixed length digest.",
+        "A checksum can detect accidental changes to stored bytes."
+      ]
+    ]
+  },
+  {
+    "id": 13,
+    "type": "fact",
+    "context": "A person sees two apparently unequal lines that measure the same length.",
+    "query": "What kind of phenomenon demonstrates this difference?",
+    "required_slots": [
+      [
+        143,
+        322
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A visual illusion can reveal differences between perception and physical measurements.",
+        "A visual illusion can differ from the physical measurements of a scene."
+      ]
+    ]
+  },
+  {
+    "id": 14,
+    "type": "fact",
+    "context": "A researcher wants to know whether a measured result can be obtained again.",
+    "query": "What should another researcher do?",
+    "required_slots": [
+      [
+        155
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "An independently repeated test can help assess whether a result is reproducible."
+      ]
+    ]
+  },
+  {
+    "id": 15,
+    "type": "fact",
+    "context": "A small electronic device must store electrical energy until later.",
+    "query": "Which component uses chemical storage?",
+    "required_slots": [
+      [
+        156
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A battery stores energy through chemical processes."
+      ]
+    ]
+  },
+  {
+    "id": 16,
+    "type": "fact",
+    "context": "Someone says 'move that one' after discussing several objects.",
+    "query": "Why is the reference difficult without previous turns?",
+    "required_slots": [
+      [
+        179,
+        300
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A message can contain an ambiguous reference that depends on prior context.",
+        "A question may refer to an object introduced earlier."
+      ]
+    ]
+  },
+  {
+    "id": 17,
+    "type": "fact",
+    "context": "A landscape is slowly reshaped by moving ice.",
+    "query": "Which natural process alters the shape of the valley?",
+    "required_slots": [
+      [
+        181
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A glacier changes the shape of a valley as ice moves."
+      ]
+    ]
+  },
+  {
+    "id": 18,
+    "type": "fact",
+    "context": "A process produces unpredictable discrete arrivals with a stable average rate.",
+    "query": "What kind of event timing should be recorded?",
+    "required_slots": [
+      [
+        192,
+        193
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A random event can occur at an unpredictable time despite a stable average rate.",
+        "Arrival times are measured over a long observation window."
+      ]
+    ]
+  },
+  {
+    "id": 19,
+    "type": "fact",
+    "context": "A simulated state becomes quiet after a disturbance.",
+    "query": "What mechanism gradually reduces the oscillation?",
+    "required_slots": [
+      [
+        222
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "Damping dissipates activity over time."
+      ]
+    ]
+  },
+  {
+    "id": 20,
+    "type": "fact",
+    "context": "A scientist has adjusted a model on one portion of the data.",
+    "query": "Which separate portion must remain untouched until evaluation?",
+    "required_slots": [
+      [
+        234,
+        235
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A held-out test set is not used to select model parameters.",
+        "Data from a final experiment remain unseen during calibration."
+      ]
+    ]
+  },
+  {
+    "id": 21,
+    "type": "fact",
+    "context": "A program repeatedly needs the result of an expensive computation.",
+    "query": "What prevents repeating the calculation unnecessarily?",
+    "required_slots": [
+      [
+        260,
+        261
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A cache reduces the need to repeat an expensive calculation.",
+        "A previously computed result is reused for a matching request."
+      ]
+    ]
+  },
+  {
+    "id": 22,
+    "type": "fact",
+    "context": "A remembered event is revised after a new recollection.",
+    "query": "What should be kept to avoid losing original evidence?",
+    "required_slots": [
+      [
+        290,
+        291
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A recollection can be uncertain and should not replace the original evidence.",
+        "An archive preserves a photograph even when a later description differs."
+      ]
+    ]
+  },
+  {
+    "id": 23,
+    "type": "fact",
+    "context": "A sentence contains an ambiguous word relating either to money or a riverside.",
+    "query": "What determines its interpretation?",
+    "required_slots": [
+      [
+        294,
+        295
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "Context changes the interpretation of an ambiguous phrase.",
+        "The word bank refers to different objects in a financial text and a river description."
+      ]
+    ]
+  },
+  {
+    "id": 24,
+    "type": "fact",
+    "context": "An observer recognizes an object while most of it is hidden by a box.",
+    "query": "Which perceptual situation allows that recognition?",
+    "required_slots": [
+      [
+        314,
+        315
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "An object partly hidden behind another can still be recognized.",
+        "Only the top of a cup is visible above a box."
+      ]
+    ]
+  },
+  {
+    "id": 25,
+    "type": "fact",
+    "context": "A vector search needs the relationship between two unit-length vectors.",
+    "query": "Which operation describes the cosine similarity?",
+    "required_slots": [
+      [
+        334,
+        335
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A dot product measures a relation between two vectors.",
+        "Normalized vectors give a cosine similarity through their dot product."
+      ]
+    ]
+  },
+  {
+    "id": 26,
+    "type": "fact",
+    "context": "A drink stays warm longer when covered.",
+    "query": "What property slows energy exchange with the surrounding air?",
+    "required_slots": [
+      [
+        358,
+        359
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "Insulation reduces the rate of heat transfer.",
+        "A covered container stays warm longer than an uncovered one."
+      ]
+    ]
+  },
+  {
+    "id": 27,
+    "type": "fact",
+    "context": "A dissolved substance becomes less concentrated when more solvent is added.",
+    "query": "What operation reduces solute per volume?",
+    "required_slots": [
+      [
+        380,
+        381
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "Concentration describes the amount of a substance in a specified volume.",
+        "Dilution reduces the amount of solute per unit volume."
+      ]
+    ]
+  },
+  {
+    "id": 28,
+    "type": "fact",
+    "context": "A sharp clap is heard again a moment after sound reaches a distant wall.",
+    "query": "What phenomenon creates the delayed second sound?",
+    "required_slots": [
+      [
+        398,
+        399
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "Reflection of sound can create an echo.",
+        "A distant wall returns a sharp clap after a delay."
+      ]
+    ]
+  },
+  {
+    "id": 29,
+    "type": "fact",
+    "context": "A simulation should recover its run after a shutdown.",
+    "query": "What stored information permits resumption?",
+    "required_slots": [
+      [
+        414,
+        415
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A checkpoint records enough state to support resumption.",
+        "A simulation restarts from a previously saved snapshot."
+      ]
+    ]
+  },
+  {
+    "id": 30,
+    "type": "fact",
+    "context": "A robot notices a new obstacle while navigating.",
+    "query": "Which process changes the planned route rather than ending the task?",
+    "required_slots": [
+      [
+        446,
+        447
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A planning system can revise a path when conditions change.",
+        "A moving obstacle causes a robot to choose a different route."
+      ]
+    ]
+  },
+  {
+    "id": 31,
+    "type": "fact",
+    "context": "An articulated mechanical cover should move separately without deforming a soft body.",
+    "query": "How should the component be represented?",
+    "required_slots": [
+      [
+        462,
+        463
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A separate rigid component can be moved without deforming a flexible body.",
+        "A mechanical cover is attached to a moving joint."
+      ]
+    ]
+  },
+  {
+    "id": 32,
+    "type": "fact",
+    "context": "A forest floor receives scattered light because leaves block direct sun.",
+    "query": "Which structure changes illumination below?",
+    "required_slots": [
+      [
+        484,
+        485
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A canopy changes the light reaching vegetation below.",
+        "A shaded forest floor receives scattered sunlight."
+      ]
+    ]
+  },
+  {
+    "id": 33,
+    "type": "fact",
+    "context": "A familiar drawing in an old notebook evokes a previous experience.",
+    "query": "Which observation illustrates this event?",
+    "required_slots": [
+      [
+        492,
+        493
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A person opens an old notebook and finds a forgotten drawing.",
+        "A sketch recalls a moment from a previous project."
+      ]
+    ]
+  },
+  {
+    "id": 34,
+    "type": "bridge",
+    "context": "An autonomous simulator returns to an earlier persistent numerical state after interruption.",
+    "query": "Find one record on why a trajectory can return to a stable state and another on how to resume a computer simulation.",
+    "required_slots": [
+      [
+        218,
+        219
+      ],
+      [
+        414,
+        415
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "An attractor can draw neighboring trajectories toward a common state.",
+        "Different initial positions approach the same stable configuration."
+      ],
+      [
+        "A checkpoint records enough state to support resumption.",
+        "A simulation restarts from a previously saved snapshot."
+      ]
+    ]
+  },
+  {
+    "id": 35,
+    "type": "bridge",
+    "context": "A low-power 3D environment needs realism and fast display.",
+    "query": "Find one record about surface detail without dense meshes and another about replacing geometry at a distance.",
+    "required_slots": [
+      [
+        8,
+        468
+      ],
+      [
+        13
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A normal map captures fine surface detail without adding polygons to a low-resolution mesh.",
+        "A baked texture can preserve surface information on simpler geometry."
+      ],
+      [
+        "A level-of-detail mesh replaces dense geometry when viewed from far away."
+      ]
+    ]
+  },
+  {
+    "id": 36,
+    "type": "bridge",
+    "context": "A courtyard includes a pond and a shaded building.",
+    "query": "Find one record about how canopy changes light and another about how openings cool indoor rooms.",
+    "required_slots": [
+      [
+        49,
+        484,
+        485
+      ],
+      [
+        17
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A forest canopy regulates the light reaching plants on the ground.",
+        "A canopy changes the light reaching vegetation below.",
+        "A shaded forest floor receives scattered sunlight."
+      ],
+      [
+        "Natural ventilation moves cool outside air through openings in a building."
+      ]
+    ]
+  },
+  {
+    "id": 37,
+    "type": "bridge",
+    "context": "A scholar wants an independent check of an AI memory experiment.",
+    "query": "Find one record about controlling a changed experimental variable and another about repeating a test from the same source state.",
+    "required_slots": [
+      [
+        232,
+        233
+      ],
+      [
+        155,
+        428,
+        429
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A comparison group helps isolate the effect of a changed variable.",
+        "Two simulations use identical parameters except for one intervention."
+      ],
+      [
+        "An independently repeated test can help assess whether a result is reproducible.",
+        "A deterministic computation can reproduce the same result from identical state.",
+        "Restoring a simulation also restores its random generator position."
+      ]
+    ]
+  },
+  {
+    "id": 38,
+    "type": "bridge",
+    "context": "A robot retrieves an old visual observation but a sensor reading is uncertain.",
+    "query": "Find one record about incomplete or noisy perception and another about preserving earlier evidence despite a revised recollection.",
+    "required_slots": [
+      [
+        448,
+        449,
+        330,
+        331
+      ],
+      [
+        290,
+        291
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "An observation can be noisy or incomplete.",
+        "A distance reading varies slightly while an object remains still.",
+        "Perceptual evidence can be incomplete.",
+        "A person hears a sound without seeing its source."
+      ],
+      [
+        "A recollection can be uncertain and should not replace the original evidence.",
+        "An archive preserves a photograph even when a later description differs."
+      ]
+    ]
+  },
+  {
+    "id": 39,
+    "type": "bridge",
+    "context": "A persistent assistant must remember a previous object reference and survive an unexpected restart.",
+    "query": "Find one record about context resolving a reference and another about saving a working state.",
+    "required_slots": [
+      [
+        179,
+        294,
+        295,
+        300,
+        301
+      ],
+      [
+        414,
+        415
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A message can contain an ambiguous reference that depends on prior context.",
+        "Context changes the interpretation of an ambiguous phrase.",
+        "The word bank refers to different objects in a financial text and a river description.",
+        "A question may refer to an object introduced earlier.",
+        "A pronoun depends on a preceding sentence for its reference."
+      ],
+      [
+        "A checkpoint records enough state to support resumption.",
+        "A simulation restarts from a previously saved snapshot."
+      ]
+    ]
+  },
+  {
+    "id": 40,
+    "type": "bridge",
+    "context": "An indoor environment is too reverberant and too hot.",
+    "query": "Find one record about controlling reflected acoustic energy and another about limiting heat transfer.",
+    "required_slots": [
+      [
+        400,
+        401
+      ],
+      [
+        358,
+        359
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "Absorbent materials reduce reflected sound energy.",
+        "A fabric curtain softens reverberation in a room."
+      ],
+      [
+        "Insulation reduces the rate of heat transfer.",
+        "A covered container stays warm longer than an uncovered one."
+      ]
+    ]
+  },
+  {
+    "id": 41,
+    "type": "bridge",
+    "context": "An animated material has to look realistic while rendering efficiently.",
+    "query": "Find one record about realistic reflected surfaces and another about transferring detailed surface or light information into a texture.",
+    "required_slots": [
+      [
+        40,
+        466,
+        467
+      ],
+      [
+        12,
+        468,
+        469
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A polished metal surface reflects light strongly and creates specular highlights.",
+        "A highlight can reveal the curvature of a surface.",
+        "A curved polished object reflects a bright light source."
+      ],
+      [
+        "Baking light into a texture saves rendering time in an interactive scene.",
+        "A baked texture can preserve surface information on simpler geometry.",
+        "A low-detail model displays a surface pattern captured from a detailed version."
+      ]
+    ]
+  },
+  {
+    "id": 42,
+    "type": "bridge",
+    "context": "A researcher observes a long activity interval that continues when the recording ends.",
+    "query": "Find one record about an incomplete endpoint and another about a process dissipating activity over time.",
+    "required_slots": [
+      [
+        244,
+        245
+      ],
+      [
+        222,
+        223
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A censored observation has an incompletely observed endpoint.",
+        "An activity episode is still running when the simulation finishes."
+      ],
+      [
+        "Damping dissipates activity over time.",
+        "A swinging object gradually loses amplitude."
+      ]
+    ]
+  },
+  {
+    "id": 43,
+    "type": "bridge",
+    "context": "A memory system processes sparse associations and must confirm that files were not corrupted.",
+    "query": "Find one record about storing only selected nonzero links and another about detecting changed bytes.",
+    "required_slots": [
+      [
+        131,
+        426,
+        427
+      ],
+      [
+        120,
+        262,
+        263
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A sparse matrix stores primarily the nonzero entries of a large matrix.",
+        "A sparse structure stores only selected nonzero entries.",
+        "A large graph maintains a list of neighboring nodes."
+      ],
+      [
+        "A hash function maps input data to a fixed length digest.",
+        "A checksum can detect accidental changes to stored bytes.",
+        "A file is compared with its previously recorded hash."
+      ]
+    ]
+  },
+  {
+    "id": 44,
+    "type": "bridge",
+    "context": "A teacher explains a diagram of an unfamiliar physical phenomenon using a familiar example.",
+    "query": "Find one record on analogy and another on a diagram describing connectivity.",
+    "required_slots": [
+      [
+        30,
+        298,
+        299
+      ],
+      [
+        169
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "An analogy links an unfamiliar concept with a familiar concept.",
+        "A metaphor associates an unfamiliar situation with a familiar image.",
+        "A writer compares knowledge to a branching tree."
+      ],
+      [
+        "A diagram can show how components of a system connect."
+      ]
+    ]
+  },
+  {
+    "id": 45,
+    "type": "bridge",
+    "context": "A new research trial needs to compare identical inputs and avoid tuning to the final result.",
+    "query": "Find one record describing paired comparisons and another about untouched evaluation data.",
+    "required_slots": [
+      [
+        238,
+        239
+      ],
+      [
+        234,
+        235
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A paired comparison links corresponding observations across conditions.",
+        "The same initial random seed is used in two experimental settings."
+      ],
+      [
+        "A held-out test set is not used to select model parameters.",
+        "Data from a final experiment remain unseen during calibration."
+      ]
+    ]
+  },
+  {
+    "id": 46,
+    "type": "bridge",
+    "context": "A computer assistant receives input events in irregular bursts.",
+    "query": "Find one record on clustered pulse timing and another about a program handling incoming events.",
+    "required_slots": [
+      [
+        200,
+        201
+      ],
+      [
+        418,
+        419
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A pulse train can contain long quiet intervals between dense clusters.",
+        "A detector records several events in rapid succession and then remains silent."
+      ],
+      [
+        "An event loop processes incoming events as they become available.",
+        "A program waits for an input before handling it."
+      ]
+    ]
+  },
+  {
+    "id": 47,
+    "type": "bridge",
+    "context": "After a rainstorm a camera records the glittering street.",
+    "query": "Find one record describing light reflected from transparent materials and another with the similar rainy-road observation.",
+    "required_slots": [
+      [
+        47
+      ],
+      [
+        510,
+        511
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "Transparent glass transmits visible light but some light is reflected."
+      ],
+      [
+        "A traveler photographs a familiar street after rainfall.",
+        "Water on the pavement reflects the lights of nearby buildings."
+      ]
+    ]
+  },
+  {
+    "id": 48,
+    "type": "bridge",
+    "context": "A small autonomous machine must continue updating movement when its sensor readings fluctuate.",
+    "query": "Find one record about positive time correlation in fluctuations and another about a repeated feedback control cycle.",
+    "required_slots": [
+      [
+        196,
+        197
+      ],
+      [
+        450,
+        451
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A fluctuating signal may have positive correlation between nearby samples.",
+        "A slowly drifting measurement stays close to its recent readings."
+      ],
+      [
+        "A control loop repeats measurement and adjustment.",
+        "A machine compares its current pose with a desired pose."
+      ]
+    ]
+  },
+  {
+    "id": 49,
+    "type": "bridge",
+    "context": "A memory system combines multiple earlier examples but should preserve the original factual record.",
+    "query": "Find one record about forming a prototype and another about retaining the original evidence.",
+    "required_slots": [
+      [
+        286,
+        287
+      ],
+      [
+        270,
+        271,
+        290,
+        291
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A prototype represents common features of a collection of examples.",
+        "Several observations contribute to a generalized description."
+      ],
+      [
+        "A versioned record retains an earlier state for inspection.",
+        "A document preserves its original entry alongside a later revision.",
+        "A recollection can be uncertain and should not replace the original evidence.",
+        "An archive preserves a photograph even when a later description differs."
+      ]
+    ]
+  },
+  {
+    "id": 50,
+    "type": "bridge",
+    "context": "A digital character's face should be sculpted realistically and remain suitable for animation.",
+    "query": "Find one record about changing local expressions and another about a rigid part moving without deforming a flexible body.",
+    "required_slots": [
+      [
+        460,
+        461
+      ],
+      [
+        462,
+        463
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "A facial expression can be modified through local shape changes.",
+        "Moving the corners of a mouth changes its apparent mood."
+      ],
+      [
+        "A separate rigid component can be moved without deforming a flexible body.",
+        "A mechanical cover is attached to a moving joint."
+      ]
+    ]
+  },
+  {
+    "id": 51,
+    "type": "bridge",
+    "context": "A reader hears a bell while looking at an unrelated scene and later recalls an older sound.",
+    "query": "Find one record about incomplete sensory observation and another about a contextual cue reactivating a record.",
+    "required_slots": [
+      [
+        330,
+        331
+      ],
+      [
+        288,
+        289
+      ]
+    ],
+    "reference_evidence": [
+      [
+        "Perceptual evidence can be incomplete.",
+        "A person hears a sound without seeing its source."
+      ],
+      [
+        "A contextual cue may reactivate a previously inactive record.",
+        "The smell of rain brings an earlier walk to mind."
+      ]
+    ]
+  }
+]

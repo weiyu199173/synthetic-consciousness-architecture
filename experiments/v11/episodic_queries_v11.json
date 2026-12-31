@@ -1,0 +1,14 @@
+[
+{"id":0,"question":"After precipitation ended, what was visible on the foliage beyond the window?","expected_detail":"shining droplets"},
+{"id":1,"question":"What nearby subject was being brought into focus by the person with a camera?","expected_detail":"flower"},
+{"id":2,"question":"What direction did the heated air move in the outdoor space lit by the sun?","expected_detail":"upward"},
+{"id":3,"question":"What writing implement lay next to the yet unused page?","expected_detail":"pencil"},
+{"id":4,"question":"Which distant ringing object made a noise that gradually disappeared indoors?","expected_detail":"bell"},
+{"id":5,"question":"Why did the observed spinning object lose motion around its support?","expected_detail":"bearing loses energy"},
+{"id":6,"question":"What were the two objects visible as reflections in the transparent entrance?","expected_detail":"evening sky and a tree"},
+{"id":7,"question":"What did the stored-energy gauge indicate was happening?","expected_detail":"decreasing"},
+{"id":8,"question":"How did the flock behave in flight over the open land?","expected_detail":"changes direction together"},
+{"id":9,"question":"Where was the machine's current execution state written so it could be kept?","expected_detail":"local file"},
+{"id":10,"question":"What changing illumination was recorded repeatedly on one vertical surface?","expected_detail":"daylight moving across the same wall"},
+{"id":11,"question":"On what surface did the hand set the unfamiliar shaped item?","expected_detail":"wooden table"}
+]

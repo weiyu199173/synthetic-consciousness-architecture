@@ -1,0 +1,52 @@
+fact|A photographer wants both a nearby person and distant scenery sharp.|What aperture choice helps?|3
+fact|A virtual character's mesh must stay lightweight for a real-time display.|How can we retain small relief details without adding geometry?|8,468
+fact|A building designer wants cooling without constantly running an air conditioner.|How can outside air move through the rooms naturally?|17
+fact|A learner has a fact to retain over several months.|What kind of repeated practice helps future recall?|24
+fact|An astronomer observes background galaxies apparently distorted near a massive object.|Which effect bends the path of their light?|32
+fact|An artist renders a polished metallic plate.|What creates a concentrated reflected bright spot?|40,466
+fact|A gardener observes insects traveling from blossom to blossom.|Which process assists plant reproduction?|48,474
+fact|A biologist observes substances entering and leaving a cell.|Which structure regulates the crossing?|60
+fact|A composer wants to organize intervals of sound and silence.|Which musical element controls the timing pattern?|72
+fact|A baker's dough expands before baking.|What causes the structure to increase in volume?|85
+fact|A weather observer notices a cloud forming on a cool morning.|How do small droplets develop around airborne particles?|97
+fact|A worker wants to lift a heavy load using a rigid bar and a pivot.|How does the distance from the turning point affect force?|108
+fact|An archive must detect whether a downloaded document changed.|Which compact numerical record can help check the bytes?|120,262
+fact|A person sees two apparently unequal lines that measure the same length.|What kind of phenomenon demonstrates this difference?|143,322
+fact|A researcher wants to know whether a measured result can be obtained again.|What should another researcher do?|155
+fact|A small electronic device must store electrical energy until later.|Which component uses chemical storage?|156
+fact|Someone says 'move that one' after discussing several objects.|Why is the reference difficult without previous turns?|179,300
+fact|A landscape is slowly reshaped by moving ice.|Which natural process alters the shape of the valley?|181
+fact|A process produces unpredictable discrete arrivals with a stable average rate.|What kind of event timing should be recorded?|192,193
+fact|A simulated state becomes quiet after a disturbance.|What mechanism gradually reduces the oscillation?|222
+fact|A scientist has adjusted a model on one portion of the data.|Which separate portion must remain untouched until evaluation?|234,235
+fact|A program repeatedly needs the result of an expensive computation.|What prevents repeating the calculation unnecessarily?|260,261
+fact|A remembered event is revised after a new recollection.|What should be kept to avoid losing original evidence?|290,291
+fact|A sentence contains an ambiguous word relating either to money or a riverside.|What determines its interpretation?|294,295
+fact|An observer recognizes an object while most of it is hidden by a box.|Which perceptual situation allows that recognition?|314,315
+fact|A vector search needs the relationship between two unit-length vectors.|Which operation describes the cosine similarity?|334,335
+fact|A drink stays warm longer when covered.|What property slows energy exchange with the surrounding air?|358,359
+fact|A dissolved substance becomes less concentrated when more solvent is added.|What operation reduces solute per volume?|380,381
+fact|A sharp clap is heard again a moment after sound reaches a distant wall.|What phenomenon creates the delayed second sound?|398,399
+fact|A simulation should recover its run after a shutdown.|What stored information permits resumption?|414,415
+fact|A robot notices a new obstacle while navigating.|Which process changes the planned route rather than ending the task?|446,447
+fact|An articulated mechanical cover should move separately without deforming a soft body.|How should the component be represented?|462,463
+fact|A forest floor receives scattered light because leaves block direct sun.|Which structure changes illumination below?|484,485
+fact|A familiar drawing in an old notebook evokes a previous experience.|Which observation illustrates this event?|492,493
+bridge|An autonomous simulator returns to an earlier persistent numerical state after interruption.|Find one record on why a trajectory can return to a stable state and another on how to resume a computer simulation.|218,219;414,415
+bridge|A low-power 3D environment needs realism and fast display.|Find one record about surface detail without dense meshes and another about replacing geometry at a distance.|8,468;13
+bridge|A courtyard includes a pond and a shaded building.|Find one record about how canopy changes light and another about how openings cool indoor rooms.|49,484,485;17
+bridge|A scholar wants an independent check of an AI memory experiment.|Find one record about controlling a changed experimental variable and another about repeating a test from the same source state.|232,233;155,428,429
+bridge|A robot retrieves an old visual observation but a sensor reading is uncertain.|Find one record about incomplete or noisy perception and another about preserving earlier evidence despite a revised recollection.|448,449,330,331;290,291
+bridge|A persistent assistant must remember a previous object reference and survive an unexpected restart.|Find one record about context resolving a reference and another about saving a working state.|179,294,295,300,301;414,415
+bridge|An indoor environment is too reverberant and too hot.|Find one record about controlling reflected acoustic energy and another about limiting heat transfer.|400,401;358,359
+bridge|An animated material has to look realistic while rendering efficiently.|Find one record about realistic reflected surfaces and another about transferring detailed surface or light information into a texture.|40,466,467;12,468,469
+bridge|A researcher observes a long activity interval that continues when the recording ends.|Find one record about an incomplete endpoint and another about a process dissipating activity over time.|244,245;222,223
+bridge|A memory system processes sparse associations and must confirm that files were not corrupted.|Find one record about storing only selected nonzero links and another about detecting changed bytes.|131,426,427;120,262,263
+bridge|A teacher explains a diagram of an unfamiliar physical phenomenon using a familiar example.|Find one record on analogy and another on a diagram describing connectivity.|30,298,299;169
+bridge|A new research trial needs to compare identical inputs and avoid tuning to the final result.|Find one record describing paired comparisons and another about untouched evaluation data.|238,239;234,235
+bridge|A computer assistant receives input events in irregular bursts.|Find one record on clustered pulse timing and another about a program handling incoming events.|200,201;418,419
+bridge|After a rainstorm a camera records the glittering street.|Find one record describing light reflected from transparent materials and another with the similar rainy-road observation.|47;510,511
+bridge|A small autonomous machine must continue updating movement when its sensor readings fluctuate.|Find one record about positive time correlation in fluctuations and another about a repeated feedback control cycle.|196,197;450,451
+bridge|A memory system combines multiple earlier examples but should preserve the original factual record.|Find one record about forming a prototype and another about retaining the original evidence.|286,287;270,271,290,291
+bridge|A digital character's face should be sculpted realistically and remain suitable for animation.|Find one record about changing local expressions and another about a rigid part moving without deforming a flexible body.|460,461;462,463
+bridge|A reader hears a bell while looking at an unrelated scene and later recalls an older sound.|Find one record about incomplete sensory observation and another about a contextual cue reactivating a record.|330,331;288,289
