@@ -2,7 +2,7 @@
 
 > Exploring computational architectures that may support the emergence of consciousness, without claiming that the architecture is conscious.
 
-**研究状态：探索性计算实验 · Stage 01 / V1–V8（2026-12-31）已归档 · Stage 02 / V9–V10（2027-01-01）已完成 · Stage 03 / V11 用途验证已完成**
+**研究状态：探索性计算实验 · Stage 01 / V1–V8（2026-12-31）已归档 · Stage 02 / V9–V10（2027-01-01）已完成 · Stage 03 / V11 用途验证已完成 · Stage 04 / V12-lite 真实模型接口试验已完成**
 
 本项目探索一个不同于单纯提升大模型能力的问题：能否在大模型之外构建一个持续演化的内部认知状态系统，让相对稳定的记忆、可变的象意、无目的的自发随机扰动与外部信息反馈相互作用，最终形成可观测、可复现、可检验的动态认知过程？
 
@@ -73,6 +73,14 @@ V8 的结果支持非线性阈值交互这一具体命题，并不证明出现�
 [完整V11用途报告](experiments/v11/V11-UTILITY-REPORT-20270101.md) · [数据与可运行源码ZIP](archives/sca-v11-data-20270101.zip) · [真实经历状态及数据库归档](archives/v11-checkpoints-20270101/)。
 
 ![V11 evidence benchmark](experiments/v11/v11-utility-observations.png)
+
+## 第四阶段 · [V12-lite 真实语言模型接口验证](experiments/v12-lite/)（2027-01-01）
+
+584 条合成记忆、12 个新情境、36 份等预算证据包；本次对话中的真实语言模型实际作答，固定来源编号独立计分。原始问题检索 10/12，问题＋完整短历史联合编码 12/12，Lite 双通道 12/12。单次混排批量推理并非独立盲测，不能据此主张动态机制优于普通检索。
+
+简化状态实际 3072 B，原始 512 条嵌入不变；保存重载精确一致。追加64个无关观察后 Lite 无扰动10/12、扰动83/96（12案×8方向，非独立96案）；仅检索诊断，一案偶发恢复，仍未证明稳定优势。完整结果、负面结果、真实模型回答、评分及数据保留。
+
+[完整 V12-lite 报告](experiments/v12-lite/V12-LITE-REPORT-20270101.md) · [完整实验 ZIP](archives/sca-v12-lite-20270101.zip)。
 
 ## 三、这项研究可能帮助什么？
 

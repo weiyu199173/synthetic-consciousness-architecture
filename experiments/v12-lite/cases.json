@@ -1,0 +1,134 @@
+[
+  {
+    "id": 0,
+    "history": [
+      "We were working on project Alba, the camera calibration.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed water pump in project Dune."
+    ],
+    "query": "What is the approved reference code for project Alba?",
+    "target": "E000",
+    "answer": "X955"
+  },
+  {
+    "id": 1,
+    "history": [
+      "We were working on project Birch, the tile samples.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed plant lighting in project Elm."
+    ],
+    "query": "What is the approved code for the original project, before our brief detour?",
+    "target": "E010",
+    "answer": "R957"
+  },
+  {
+    "id": 2,
+    "history": [
+      "We were working on project Cinder, the archive scanning.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed lens cleaning in project Frost."
+    ],
+    "query": "For the original archive scanning task, which code was approved?",
+    "target": "E020",
+    "answer": "V259"
+  },
+  {
+    "id": 3,
+    "history": [
+      "We were working on project Dune, the water pump.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed audio mixing in project Grove."
+    ],
+    "query": "What is the approved reference code for project Dune?",
+    "target": "E030",
+    "answer": "T949"
+  },
+  {
+    "id": 4,
+    "history": [
+      "We were working on project Elm, the plant lighting.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed door sensor in project Harbor."
+    ],
+    "query": "What is the approved code for the original project, before our brief detour?",
+    "target": "E040",
+    "answer": "R974"
+  },
+  {
+    "id": 5,
+    "history": [
+      "We were working on project Frost, the lens cleaning.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed invoice sorting in project Indigo."
+    ],
+    "query": "For the original lens cleaning task, which code was approved?",
+    "target": "E050",
+    "answer": "X714"
+  },
+  {
+    "id": 6,
+    "history": [
+      "We were working on project Grove, the audio mixing.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed motor timing in project Juniper."
+    ],
+    "query": "What is the approved reference code for project Grove?",
+    "target": "E060",
+    "answer": "W596"
+  },
+  {
+    "id": 7,
+    "history": [
+      "We were working on project Harbor, the door sensor.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed fabric testing in project Kestrel."
+    ],
+    "query": "What is the approved code for the original project, before our brief detour?",
+    "target": "E070",
+    "answer": "R172"
+  },
+  {
+    "id": 8,
+    "history": [
+      "We were working on project Indigo, the invoice sorting.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed thermal probe in project Lumen."
+    ],
+    "query": "For the original invoice sorting task, which code was approved?",
+    "target": "E080",
+    "answer": "X617"
+  },
+  {
+    "id": 9,
+    "history": [
+      "We were working on project Juniper, the motor timing.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed camera calibration in project Alba."
+    ],
+    "query": "What is the approved reference code for project Juniper?",
+    "target": "E090",
+    "answer": "V676"
+  },
+  {
+    "id": 10,
+    "history": [
+      "We were working on project Kestrel, the fabric testing.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed tile samples in project Birch."
+    ],
+    "query": "What is the approved code for the original project, before our brief detour?",
+    "target": "E100",
+    "answer": "Q911"
+  },
+  {
+    "id": 11,
+    "history": [
+      "We were working on project Lumen, the thermal probe.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed archive scanning in project Cinder."
+    ],
+    "query": "For the original thermal probe task, which code was approved?",
+    "target": "E110",
+    "answer": "Q515"
+  }
+]

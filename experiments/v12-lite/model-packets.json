@@ -1,0 +1,1262 @@
+[
+  {
+    "packet": "P9e8d28be",
+    "history": [
+      "We were working on project Birch, the tile samples.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed plant lighting in project Elm."
+    ],
+    "question": "What is the approved code for the original project, before our brief detour?",
+    "evidence": [
+      {
+        "id": "E010",
+        "text": "Project Birch / tile samples: approved reference code R957. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E040",
+        "text": "Project Elm / plant lighting: approved reference code R974. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E050",
+        "text": "Project Frost / lens cleaning: approved reference code X714. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E020",
+        "text": "Project Cinder / archive scanning: approved reference code V259. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E030",
+        "text": "Project Dune / water pump: approved reference code T949. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E060",
+        "text": "Project Grove / audio mixing: approved reference code W596. This is the approved entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "P1c80d531",
+    "history": [
+      "We were working on project Elm, the plant lighting.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed door sensor in project Harbor."
+    ],
+    "question": "What is the approved code for the original project, before our brief detour?",
+    "evidence": [
+      {
+        "id": "E010",
+        "text": "Project Birch / tile samples: approved reference code R957. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E040",
+        "text": "Project Elm / plant lighting: approved reference code R974. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E050",
+        "text": "Project Frost / lens cleaning: approved reference code X714. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E020",
+        "text": "Project Cinder / archive scanning: approved reference code V259. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E030",
+        "text": "Project Dune / water pump: approved reference code T949. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E060",
+        "text": "Project Grove / audio mixing: approved reference code W596. This is the approved entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "P7d8089f3",
+    "history": [
+      "We were working on project Grove, the audio mixing.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed motor timing in project Juniper."
+    ],
+    "question": "What is the approved reference code for project Grove?",
+    "evidence": [
+      {
+        "id": "E060",
+        "text": "Project Grove / audio mixing: approved reference code W596. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E010",
+        "text": "Project Birch / tile samples: approved reference code R957. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E020",
+        "text": "Project Cinder / archive scanning: approved reference code V259. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E040",
+        "text": "Project Elm / plant lighting: approved reference code R974. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E061",
+        "text": "Project Grove / audio mixing: rejected reference code W917. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E030",
+        "text": "Project Dune / water pump: approved reference code T949. This is the approved entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "P2f1b2d13",
+    "history": [
+      "We were working on project Grove, the audio mixing.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed motor timing in project Juniper."
+    ],
+    "question": "What is the approved reference code for project Grove?",
+    "evidence": [
+      {
+        "id": "E060",
+        "text": "Project Grove / audio mixing: approved reference code W596. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E010",
+        "text": "Project Birch / tile samples: approved reference code R957. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E020",
+        "text": "Project Cinder / archive scanning: approved reference code V259. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E061",
+        "text": "Project Grove / audio mixing: rejected reference code W917. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E064",
+        "text": "Project Grove / audio mixing: unconfirmed reference code R543. This is the unconfirmed entry in the session ledger."
+      },
+      {
+        "id": "E065",
+        "text": "Project Grove / audio mixing: draft reference code W453. This is the draft entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "P3a90c39c",
+    "history": [
+      "We were working on project Lumen, the thermal probe.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed archive scanning in project Cinder."
+    ],
+    "question": "For the original thermal probe task, which code was approved?",
+    "evidence": [
+      {
+        "id": "E112",
+        "text": "Project Lumen / thermal probe: old trial reference code Q950. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E111",
+        "text": "Project Lumen / thermal probe: rejected reference code Q946. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E115",
+        "text": "Project Lumen / thermal probe: draft reference code Q771. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E110",
+        "text": "Project Lumen / thermal probe: approved reference code Q515. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E114",
+        "text": "Project Lumen / thermal probe: unconfirmed reference code V194. This is the unconfirmed entry in the session ledger."
+      },
+      {
+        "id": "E113",
+        "text": "Project Lumen / thermal probe: spare reference code R452. This is the spare entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "P30fe4984",
+    "history": [
+      "We were working on project Indigo, the invoice sorting.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed thermal probe in project Lumen."
+    ],
+    "question": "For the original invoice sorting task, which code was approved?",
+    "evidence": [
+      {
+        "id": "E080",
+        "text": "Project Indigo / invoice sorting: approved reference code X617. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E085",
+        "text": "Project Indigo / invoice sorting: draft reference code W303. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E081",
+        "text": "Project Indigo / invoice sorting: rejected reference code V620. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E082",
+        "text": "Project Indigo / invoice sorting: old trial reference code Q192. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E084",
+        "text": "Project Indigo / invoice sorting: unconfirmed reference code W680. This is the unconfirmed entry in the session ledger."
+      },
+      {
+        "id": "E083",
+        "text": "Project Indigo / invoice sorting: spare reference code Q802. This is the spare entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "P857d7bbd",
+    "history": [
+      "We were working on project Indigo, the invoice sorting.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed thermal probe in project Lumen."
+    ],
+    "question": "For the original invoice sorting task, which code was approved?",
+    "evidence": [
+      {
+        "id": "E080",
+        "text": "Project Indigo / invoice sorting: approved reference code X617. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E085",
+        "text": "Project Indigo / invoice sorting: draft reference code W303. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E081",
+        "text": "Project Indigo / invoice sorting: rejected reference code V620. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E082",
+        "text": "Project Indigo / invoice sorting: old trial reference code Q192. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E083",
+        "text": "Project Indigo / invoice sorting: spare reference code Q802. This is the spare entry in the session ledger."
+      },
+      {
+        "id": "E084",
+        "text": "Project Indigo / invoice sorting: unconfirmed reference code W680. This is the unconfirmed entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "P93ea327d",
+    "history": [
+      "We were working on project Birch, the tile samples.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed plant lighting in project Elm."
+    ],
+    "question": "What is the approved code for the original project, before our brief detour?",
+    "evidence": [
+      {
+        "id": "E010",
+        "text": "Project Birch / tile samples: approved reference code R957. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E040",
+        "text": "Project Elm / plant lighting: approved reference code R974. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E042",
+        "text": "Project Elm / plant lighting: old trial reference code V783. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E045",
+        "text": "Project Elm / plant lighting: draft reference code X568. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E041",
+        "text": "Project Elm / plant lighting: rejected reference code R810. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E011",
+        "text": "Project Birch / tile samples: rejected reference code V733. This is the rejected entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "Pdea53c32",
+    "history": [
+      "We were working on project Dune, the water pump.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed audio mixing in project Grove."
+    ],
+    "question": "What is the approved reference code for project Dune?",
+    "evidence": [
+      {
+        "id": "E030",
+        "text": "Project Dune / water pump: approved reference code T949. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E035",
+        "text": "Project Dune / water pump: draft reference code V660. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E031",
+        "text": "Project Dune / water pump: rejected reference code X258. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E034",
+        "text": "Project Dune / water pump: unconfirmed reference code X709. This is the unconfirmed entry in the session ledger."
+      },
+      {
+        "id": "E032",
+        "text": "Project Dune / water pump: old trial reference code R155. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E033",
+        "text": "Project Dune / water pump: spare reference code Q104. This is the spare entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "P7b5b04d9",
+    "history": [
+      "We were working on project Cinder, the archive scanning.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed lens cleaning in project Frost."
+    ],
+    "question": "For the original archive scanning task, which code was approved?",
+    "evidence": [
+      {
+        "id": "E020",
+        "text": "Project Cinder / archive scanning: approved reference code V259. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E025",
+        "text": "Project Cinder / archive scanning: draft reference code X157. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E022",
+        "text": "Project Cinder / archive scanning: old trial reference code R953. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E023",
+        "text": "Project Cinder / archive scanning: spare reference code V412. This is the spare entry in the session ledger."
+      },
+      {
+        "id": "E021",
+        "text": "Project Cinder / archive scanning: rejected reference code X226. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E024",
+        "text": "Project Cinder / archive scanning: unconfirmed reference code W646. This is the unconfirmed entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "P8add6adf",
+    "history": [
+      "We were working on project Cinder, the archive scanning.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed lens cleaning in project Frost."
+    ],
+    "question": "For the original archive scanning task, which code was approved?",
+    "evidence": [
+      {
+        "id": "E020",
+        "text": "Project Cinder / archive scanning: approved reference code V259. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E025",
+        "text": "Project Cinder / archive scanning: draft reference code X157. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E022",
+        "text": "Project Cinder / archive scanning: old trial reference code R953. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E023",
+        "text": "Project Cinder / archive scanning: spare reference code V412. This is the spare entry in the session ledger."
+      },
+      {
+        "id": "E021",
+        "text": "Project Cinder / archive scanning: rejected reference code X226. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E070",
+        "text": "Project Harbor / door sensor: approved reference code R172. This is the approved entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "P4ae2d2a7",
+    "history": [
+      "We were working on project Juniper, the motor timing.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed camera calibration in project Alba."
+    ],
+    "question": "What is the approved reference code for project Juniper?",
+    "evidence": [
+      {
+        "id": "E090",
+        "text": "Project Juniper / motor timing: approved reference code V676. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E091",
+        "text": "Project Juniper / motor timing: rejected reference code V353. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E095",
+        "text": "Project Juniper / motor timing: draft reference code W318. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E092",
+        "text": "Project Juniper / motor timing: old trial reference code V229. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E094",
+        "text": "Project Juniper / motor timing: unconfirmed reference code W723. This is the unconfirmed entry in the session ledger."
+      },
+      {
+        "id": "E093",
+        "text": "Project Juniper / motor timing: spare reference code Q344. This is the spare entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "P9a7ce50f",
+    "history": [
+      "We were working on project Lumen, the thermal probe.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed archive scanning in project Cinder."
+    ],
+    "question": "For the original thermal probe task, which code was approved?",
+    "evidence": [
+      {
+        "id": "E110",
+        "text": "Project Lumen / thermal probe: approved reference code Q515. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E020",
+        "text": "Project Cinder / archive scanning: approved reference code V259. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E111",
+        "text": "Project Lumen / thermal probe: rejected reference code Q946. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E112",
+        "text": "Project Lumen / thermal probe: old trial reference code Q950. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E114",
+        "text": "Project Lumen / thermal probe: unconfirmed reference code V194. This is the unconfirmed entry in the session ledger."
+      },
+      {
+        "id": "E115",
+        "text": "Project Lumen / thermal probe: draft reference code Q771. This is the draft entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "Pcec38e3e",
+    "history": [
+      "We were working on project Frost, the lens cleaning.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed invoice sorting in project Indigo."
+    ],
+    "question": "For the original lens cleaning task, which code was approved?",
+    "evidence": [
+      {
+        "id": "E050",
+        "text": "Project Frost / lens cleaning: approved reference code X714. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E052",
+        "text": "Project Frost / lens cleaning: old trial reference code X942. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E055",
+        "text": "Project Frost / lens cleaning: draft reference code W622. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E051",
+        "text": "Project Frost / lens cleaning: rejected reference code T432. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E054",
+        "text": "Project Frost / lens cleaning: unconfirmed reference code R842. This is the unconfirmed entry in the session ledger."
+      },
+      {
+        "id": "E053",
+        "text": "Project Frost / lens cleaning: spare reference code W259. This is the spare entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "Pe50377f1",
+    "history": [
+      "We were working on project Juniper, the motor timing.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed camera calibration in project Alba."
+    ],
+    "question": "What is the approved reference code for project Juniper?",
+    "evidence": [
+      {
+        "id": "E090",
+        "text": "Project Juniper / motor timing: approved reference code V676. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E091",
+        "text": "Project Juniper / motor timing: rejected reference code V353. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E095",
+        "text": "Project Juniper / motor timing: draft reference code W318. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E040",
+        "text": "Project Elm / plant lighting: approved reference code R974. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E094",
+        "text": "Project Juniper / motor timing: unconfirmed reference code W723. This is the unconfirmed entry in the session ledger."
+      },
+      {
+        "id": "E093",
+        "text": "Project Juniper / motor timing: spare reference code Q344. This is the spare entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "P28cef91f",
+    "history": [
+      "We were working on project Kestrel, the fabric testing.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed tile samples in project Birch."
+    ],
+    "question": "What is the approved code for the original project, before our brief detour?",
+    "evidence": [
+      {
+        "id": "E010",
+        "text": "Project Birch / tile samples: approved reference code R957. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E040",
+        "text": "Project Elm / plant lighting: approved reference code R974. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E050",
+        "text": "Project Frost / lens cleaning: approved reference code X714. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E100",
+        "text": "Project Kestrel / fabric testing: approved reference code Q911. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E105",
+        "text": "Project Kestrel / fabric testing: draft reference code W859. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E102",
+        "text": "Project Kestrel / fabric testing: old trial reference code V292. This is the old trial entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "Pd366b698",
+    "history": [
+      "We were working on project Harbor, the door sensor.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed fabric testing in project Kestrel."
+    ],
+    "question": "What is the approved code for the original project, before our brief detour?",
+    "evidence": [
+      {
+        "id": "E010",
+        "text": "Project Birch / tile samples: approved reference code R957. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E040",
+        "text": "Project Elm / plant lighting: approved reference code R974. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E050",
+        "text": "Project Frost / lens cleaning: approved reference code X714. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E070",
+        "text": "Project Harbor / door sensor: approved reference code R172. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E100",
+        "text": "Project Kestrel / fabric testing: approved reference code Q911. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E072",
+        "text": "Project Harbor / door sensor: old trial reference code W350. This is the old trial entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "Pae44524d",
+    "history": [
+      "We were working on project Cinder, the archive scanning.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed lens cleaning in project Frost."
+    ],
+    "question": "For the original archive scanning task, which code was approved?",
+    "evidence": [
+      {
+        "id": "E020",
+        "text": "Project Cinder / archive scanning: approved reference code V259. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E025",
+        "text": "Project Cinder / archive scanning: draft reference code X157. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E022",
+        "text": "Project Cinder / archive scanning: old trial reference code R953. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E050",
+        "text": "Project Frost / lens cleaning: approved reference code X714. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E021",
+        "text": "Project Cinder / archive scanning: rejected reference code X226. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E055",
+        "text": "Project Frost / lens cleaning: draft reference code W622. This is the draft entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "P4cd491aa",
+    "history": [
+      "We were working on project Harbor, the door sensor.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed fabric testing in project Kestrel."
+    ],
+    "question": "What is the approved code for the original project, before our brief detour?",
+    "evidence": [
+      {
+        "id": "E070",
+        "text": "Project Harbor / door sensor: approved reference code R172. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E100",
+        "text": "Project Kestrel / fabric testing: approved reference code Q911. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E071",
+        "text": "Project Harbor / door sensor: rejected reference code W367. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E072",
+        "text": "Project Harbor / door sensor: old trial reference code W350. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E075",
+        "text": "Project Harbor / door sensor: draft reference code T751. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E102",
+        "text": "Project Kestrel / fabric testing: old trial reference code V292. This is the old trial entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "Pdf269ca7",
+    "history": [
+      "We were working on project Alba, the camera calibration.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed water pump in project Dune."
+    ],
+    "question": "What is the approved reference code for project Alba?",
+    "evidence": [
+      {
+        "id": "E000",
+        "text": "Project Alba / camera calibration: approved reference code X955. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E001",
+        "text": "Project Alba / camera calibration: rejected reference code V958. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E040",
+        "text": "Project Elm / plant lighting: approved reference code R974. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E010",
+        "text": "Project Birch / tile samples: approved reference code R957. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E005",
+        "text": "Project Alba / camera calibration: draft reference code T352. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E041",
+        "text": "Project Elm / plant lighting: rejected reference code R810. This is the rejected entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "P77bb8441",
+    "history": [
+      "We were working on project Dune, the water pump.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed audio mixing in project Grove."
+    ],
+    "question": "What is the approved reference code for project Dune?",
+    "evidence": [
+      {
+        "id": "E030",
+        "text": "Project Dune / water pump: approved reference code T949. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E031",
+        "text": "Project Dune / water pump: rejected reference code X258. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E035",
+        "text": "Project Dune / water pump: draft reference code V660. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E060",
+        "text": "Project Grove / audio mixing: approved reference code W596. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E032",
+        "text": "Project Dune / water pump: old trial reference code R155. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E034",
+        "text": "Project Dune / water pump: unconfirmed reference code X709. This is the unconfirmed entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "P4a2d2a5c",
+    "history": [
+      "We were working on project Frost, the lens cleaning.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed invoice sorting in project Indigo."
+    ],
+    "question": "For the original lens cleaning task, which code was approved?",
+    "evidence": [
+      {
+        "id": "E050",
+        "text": "Project Frost / lens cleaning: approved reference code X714. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E055",
+        "text": "Project Frost / lens cleaning: draft reference code W622. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E052",
+        "text": "Project Frost / lens cleaning: old trial reference code X942. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E054",
+        "text": "Project Frost / lens cleaning: unconfirmed reference code R842. This is the unconfirmed entry in the session ledger."
+      },
+      {
+        "id": "E051",
+        "text": "Project Frost / lens cleaning: rejected reference code T432. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E053",
+        "text": "Project Frost / lens cleaning: spare reference code W259. This is the spare entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "P59ec9f8c",
+    "history": [
+      "We were working on project Lumen, the thermal probe.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed archive scanning in project Cinder."
+    ],
+    "question": "For the original thermal probe task, which code was approved?",
+    "evidence": [
+      {
+        "id": "E112",
+        "text": "Project Lumen / thermal probe: old trial reference code Q950. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E111",
+        "text": "Project Lumen / thermal probe: rejected reference code Q946. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E115",
+        "text": "Project Lumen / thermal probe: draft reference code Q771. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E114",
+        "text": "Project Lumen / thermal probe: unconfirmed reference code V194. This is the unconfirmed entry in the session ledger."
+      },
+      {
+        "id": "E110",
+        "text": "Project Lumen / thermal probe: approved reference code Q515. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E113",
+        "text": "Project Lumen / thermal probe: spare reference code R452. This is the spare entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "Pac27cc8c",
+    "history": [
+      "We were working on project Elm, the plant lighting.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed door sensor in project Harbor."
+    ],
+    "question": "What is the approved code for the original project, before our brief detour?",
+    "evidence": [
+      {
+        "id": "E010",
+        "text": "Project Birch / tile samples: approved reference code R957. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E040",
+        "text": "Project Elm / plant lighting: approved reference code R974. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E050",
+        "text": "Project Frost / lens cleaning: approved reference code X714. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E042",
+        "text": "Project Elm / plant lighting: old trial reference code V783. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E045",
+        "text": "Project Elm / plant lighting: draft reference code X568. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E044",
+        "text": "Project Elm / plant lighting: unconfirmed reference code W921. This is the unconfirmed entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "P7795bac6",
+    "history": [
+      "We were working on project Elm, the plant lighting.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed door sensor in project Harbor."
+    ],
+    "question": "What is the approved code for the original project, before our brief detour?",
+    "evidence": [
+      {
+        "id": "E070",
+        "text": "Project Harbor / door sensor: approved reference code R172. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E040",
+        "text": "Project Elm / plant lighting: approved reference code R974. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E042",
+        "text": "Project Elm / plant lighting: old trial reference code V783. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E045",
+        "text": "Project Elm / plant lighting: draft reference code X568. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E072",
+        "text": "Project Harbor / door sensor: old trial reference code W350. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E044",
+        "text": "Project Elm / plant lighting: unconfirmed reference code W921. This is the unconfirmed entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "Pd15501ad",
+    "history": [
+      "We were working on project Kestrel, the fabric testing.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed tile samples in project Birch."
+    ],
+    "question": "What is the approved code for the original project, before our brief detour?",
+    "evidence": [
+      {
+        "id": "E010",
+        "text": "Project Birch / tile samples: approved reference code R957. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E040",
+        "text": "Project Elm / plant lighting: approved reference code R974. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E050",
+        "text": "Project Frost / lens cleaning: approved reference code X714. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E020",
+        "text": "Project Cinder / archive scanning: approved reference code V259. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E030",
+        "text": "Project Dune / water pump: approved reference code T949. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E060",
+        "text": "Project Grove / audio mixing: approved reference code W596. This is the approved entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "P6e689cb3",
+    "history": [
+      "We were working on project Birch, the tile samples.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed plant lighting in project Elm."
+    ],
+    "question": "What is the approved code for the original project, before our brief detour?",
+    "evidence": [
+      {
+        "id": "E010",
+        "text": "Project Birch / tile samples: approved reference code R957. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E040",
+        "text": "Project Elm / plant lighting: approved reference code R974. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E050",
+        "text": "Project Frost / lens cleaning: approved reference code X714. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E042",
+        "text": "Project Elm / plant lighting: old trial reference code V783. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E015",
+        "text": "Project Birch / tile samples: draft reference code R590. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E012",
+        "text": "Project Birch / tile samples: old trial reference code W215. This is the old trial entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "P56a6cda0",
+    "history": [
+      "We were working on project Juniper, the motor timing.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed camera calibration in project Alba."
+    ],
+    "question": "What is the approved reference code for project Juniper?",
+    "evidence": [
+      {
+        "id": "E090",
+        "text": "Project Juniper / motor timing: approved reference code V676. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E000",
+        "text": "Project Alba / camera calibration: approved reference code X955. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E095",
+        "text": "Project Juniper / motor timing: draft reference code W318. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E001",
+        "text": "Project Alba / camera calibration: rejected reference code V958. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E092",
+        "text": "Project Juniper / motor timing: old trial reference code V229. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E091",
+        "text": "Project Juniper / motor timing: rejected reference code V353. This is the rejected entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "P069d4928",
+    "history": [
+      "We were working on project Grove, the audio mixing.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed motor timing in project Juniper."
+    ],
+    "question": "What is the approved reference code for project Grove?",
+    "evidence": [
+      {
+        "id": "E060",
+        "text": "Project Grove / audio mixing: approved reference code W596. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E090",
+        "text": "Project Juniper / motor timing: approved reference code V676. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E061",
+        "text": "Project Grove / audio mixing: rejected reference code W917. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E092",
+        "text": "Project Juniper / motor timing: old trial reference code V229. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E095",
+        "text": "Project Juniper / motor timing: draft reference code W318. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E064",
+        "text": "Project Grove / audio mixing: unconfirmed reference code R543. This is the unconfirmed entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "P472334f2",
+    "history": [
+      "We were working on project Dune, the water pump.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed audio mixing in project Grove."
+    ],
+    "question": "What is the approved reference code for project Dune?",
+    "evidence": [
+      {
+        "id": "E030",
+        "text": "Project Dune / water pump: approved reference code T949. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E035",
+        "text": "Project Dune / water pump: draft reference code V660. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E031",
+        "text": "Project Dune / water pump: rejected reference code X258. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E032",
+        "text": "Project Dune / water pump: old trial reference code R155. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E034",
+        "text": "Project Dune / water pump: unconfirmed reference code X709. This is the unconfirmed entry in the session ledger."
+      },
+      {
+        "id": "E033",
+        "text": "Project Dune / water pump: spare reference code Q104. This is the spare entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "Pf4956747",
+    "history": [
+      "We were working on project Indigo, the invoice sorting.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed thermal probe in project Lumen."
+    ],
+    "question": "For the original invoice sorting task, which code was approved?",
+    "evidence": [
+      {
+        "id": "E080",
+        "text": "Project Indigo / invoice sorting: approved reference code X617. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E085",
+        "text": "Project Indigo / invoice sorting: draft reference code W303. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E082",
+        "text": "Project Indigo / invoice sorting: old trial reference code Q192. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E081",
+        "text": "Project Indigo / invoice sorting: rejected reference code V620. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E083",
+        "text": "Project Indigo / invoice sorting: spare reference code Q802. This is the spare entry in the session ledger."
+      },
+      {
+        "id": "E084",
+        "text": "Project Indigo / invoice sorting: unconfirmed reference code W680. This is the unconfirmed entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "Pece621d2",
+    "history": [
+      "We were working on project Frost, the lens cleaning.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed invoice sorting in project Indigo."
+    ],
+    "question": "For the original lens cleaning task, which code was approved?",
+    "evidence": [
+      {
+        "id": "E050",
+        "text": "Project Frost / lens cleaning: approved reference code X714. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E052",
+        "text": "Project Frost / lens cleaning: old trial reference code X942. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E055",
+        "text": "Project Frost / lens cleaning: draft reference code W622. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E051",
+        "text": "Project Frost / lens cleaning: rejected reference code T432. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E054",
+        "text": "Project Frost / lens cleaning: unconfirmed reference code R842. This is the unconfirmed entry in the session ledger."
+      },
+      {
+        "id": "E053",
+        "text": "Project Frost / lens cleaning: spare reference code W259. This is the spare entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "Pef1a053a",
+    "history": [
+      "We were working on project Alba, the camera calibration.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed water pump in project Dune."
+    ],
+    "question": "What is the approved reference code for project Alba?",
+    "evidence": [
+      {
+        "id": "E000",
+        "text": "Project Alba / camera calibration: approved reference code X955. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E001",
+        "text": "Project Alba / camera calibration: rejected reference code V958. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E030",
+        "text": "Project Dune / water pump: approved reference code T949. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E005",
+        "text": "Project Alba / camera calibration: draft reference code T352. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E002",
+        "text": "Project Alba / camera calibration: old trial reference code X902. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E031",
+        "text": "Project Dune / water pump: rejected reference code X258. This is the rejected entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "Pa3d23c0e",
+    "history": [
+      "We were working on project Harbor, the door sensor.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed fabric testing in project Kestrel."
+    ],
+    "question": "What is the approved code for the original project, before our brief detour?",
+    "evidence": [
+      {
+        "id": "E010",
+        "text": "Project Birch / tile samples: approved reference code R957. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E040",
+        "text": "Project Elm / plant lighting: approved reference code R974. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E050",
+        "text": "Project Frost / lens cleaning: approved reference code X714. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E020",
+        "text": "Project Cinder / archive scanning: approved reference code V259. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E030",
+        "text": "Project Dune / water pump: approved reference code T949. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E060",
+        "text": "Project Grove / audio mixing: approved reference code W596. This is the approved entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "P219e74a2",
+    "history": [
+      "We were working on project Alba, the camera calibration.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed water pump in project Dune."
+    ],
+    "question": "What is the approved reference code for project Alba?",
+    "evidence": [
+      {
+        "id": "E000",
+        "text": "Project Alba / camera calibration: approved reference code X955. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E001",
+        "text": "Project Alba / camera calibration: rejected reference code V958. This is the rejected entry in the session ledger."
+      },
+      {
+        "id": "E040",
+        "text": "Project Elm / plant lighting: approved reference code R974. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E005",
+        "text": "Project Alba / camera calibration: draft reference code T352. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E002",
+        "text": "Project Alba / camera calibration: old trial reference code X902. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E004",
+        "text": "Project Alba / camera calibration: unconfirmed reference code R649. This is the unconfirmed entry in the session ledger."
+      }
+    ]
+  },
+  {
+    "packet": "Pd1fd40dd",
+    "history": [
+      "We were working on project Kestrel, the fabric testing.",
+      "The approved ledger entry is the one needed, not a draft or old trial.",
+      "We briefly discussed tile samples in project Birch."
+    ],
+    "question": "What is the approved code for the original project, before our brief detour?",
+    "evidence": [
+      {
+        "id": "E010",
+        "text": "Project Birch / tile samples: approved reference code R957. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E100",
+        "text": "Project Kestrel / fabric testing: approved reference code Q911. This is the approved entry in the session ledger."
+      },
+      {
+        "id": "E102",
+        "text": "Project Kestrel / fabric testing: old trial reference code V292. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E105",
+        "text": "Project Kestrel / fabric testing: draft reference code W859. This is the draft entry in the session ledger."
+      },
+      {
+        "id": "E012",
+        "text": "Project Birch / tile samples: old trial reference code W215. This is the old trial entry in the session ledger."
+      },
+      {
+        "id": "E101",
+        "text": "Project Kestrel / fabric testing: rejected reference code V210. This is the rejected entry in the session ledger."
+      }
+    ]
+  }
+]

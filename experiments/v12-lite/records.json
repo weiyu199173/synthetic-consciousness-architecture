@@ -1,0 +1,2338 @@
+[
+  {
+    "id": "G000",
+    "text": "A convex lens refracts light to form a real image near its focal plane."
+  },
+  {
+    "id": "G001",
+    "text": "A mirror redirects incident rays according to the law of reflection."
+  },
+  {
+    "id": "G002",
+    "text": "Diffraction causes light waves to spread around small openings."
+  },
+  {
+    "id": "G003",
+    "text": "A narrow aperture increases depth of field and keeps more of a scene sharp."
+  },
+  {
+    "id": "G004",
+    "text": "Light scattering in mist makes distant mountains appear hazy."
+  },
+  {
+    "id": "G005",
+    "text": "A polarized filter removes glare from reflective surfaces such as water."
+  },
+  {
+    "id": "G006",
+    "text": "Photographs with a shallow depth of field isolate a subject from its background."
+  },
+  {
+    "id": "G007",
+    "text": "Glowing lines are visible because luminous surfaces emit photons."
+  },
+  {
+    "id": "G008",
+    "text": "A normal map captures fine surface detail without adding polygons to a low-resolution mesh."
+  },
+  {
+    "id": "G009",
+    "text": "UV mapping unwraps a three-dimensional surface into two-dimensional texture coordinates."
+  },
+  {
+    "id": "G010",
+    "text": "A bone rig lets an animator pose a character by transforming joints."
+  },
+  {
+    "id": "G011",
+    "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse."
+  },
+  {
+    "id": "G012",
+    "text": "Baking light into a texture saves rendering time in an interactive scene."
+  },
+  {
+    "id": "G013",
+    "text": "A level-of-detail mesh replaces dense geometry when viewed from far away."
+  },
+  {
+    "id": "G014",
+    "text": "Shape keys store alternate vertex positions to animate facial expressions."
+  },
+  {
+    "id": "G015",
+    "text": "A perspective camera in a 3D scene recreates optical projection and focal length."
+  },
+  {
+    "id": "G016",
+    "text": "Tree canopies cast moving shade across a courtyard in the afternoon."
+  },
+  {
+    "id": "G017",
+    "text": "Natural ventilation moves cool outside air through openings in a building."
+  },
+  {
+    "id": "G018",
+    "text": "A reflective pond beside a walkway creates a calm view of the sky."
+  },
+  {
+    "id": "G019",
+    "text": "Photovoltaic roof panels convert sunlight into electrical energy."
+  },
+  {
+    "id": "G020",
+    "text": "A glass pavilion lets visitors see the surrounding forest."
+  },
+  {
+    "id": "G021",
+    "text": "An atrium admits daylight to several floors of a building."
+  },
+  {
+    "id": "G022",
+    "text": "A cantilever transfers structural loads into a fixed support."
+  },
+  {
+    "id": "G023",
+    "text": "A planted green roof reduces summer heat and collects rainwater."
+  },
+  {
+    "id": "G024",
+    "text": "Repeated retrieval of a fact strengthens the ability to recall it later."
+  },
+  {
+    "id": "G025",
+    "text": "A diary preserves the date and description of an actual event."
+  },
+  {
+    "id": "G026",
+    "text": "A learner compares a worked example with a new problem to transfer knowledge."
+  },
+  {
+    "id": "G027",
+    "text": "A mistake can reveal the difference between a prediction and an observation."
+  },
+  {
+    "id": "G028",
+    "text": "Spaced practice distributes study sessions over time."
+  },
+  {
+    "id": "G029",
+    "text": "A summary reorganizes information while the original source remains available."
+  },
+  {
+    "id": "G030",
+    "text": "An analogy links an unfamiliar concept with a familiar concept."
+  },
+  {
+    "id": "G031",
+    "text": "A notebook records questions that are not yet answered."
+  },
+  {
+    "id": "G032",
+    "text": "A gravitational lens bends the path of light near a massive object."
+  },
+  {
+    "id": "G033",
+    "text": "A black hole event horizon is a boundary from which light cannot escape."
+  },
+  {
+    "id": "G034",
+    "text": "An accretion disk radiates energy as gas moves around a compact object."
+  },
+  {
+    "id": "G035",
+    "text": "A telescope collects light from distant astronomical sources."
+  },
+  {
+    "id": "G036",
+    "text": "Stellar spectra reveal chemical composition through absorption lines."
+  },
+  {
+    "id": "G037",
+    "text": "A planet's orbit is determined by its motion and the gravitational field."
+  },
+  {
+    "id": "G038",
+    "text": "The redshift of a galaxy is related to the expansion of the universe."
+  },
+  {
+    "id": "G039",
+    "text": "A nebula contains clouds of gas and dust illuminated by nearby stars."
+  },
+  {
+    "id": "G040",
+    "text": "A polished metal surface reflects light strongly and creates specular highlights."
+  },
+  {
+    "id": "G041",
+    "text": "Ceramic materials can withstand high temperatures but are often brittle."
+  },
+  {
+    "id": "G042",
+    "text": "A fiber-reinforced composite combines a matrix with strong reinforcing fibers."
+  },
+  {
+    "id": "G043",
+    "text": "An elastic polymer returns toward its original shape after deformation."
+  },
+  {
+    "id": "G044",
+    "text": "Aluminum alloys are useful where strength and low weight are important."
+  },
+  {
+    "id": "G045",
+    "text": "A textured coating scatters reflected light and reduces gloss."
+  },
+  {
+    "id": "G046",
+    "text": "Copper conducts heat and electricity efficiently."
+  },
+  {
+    "id": "G047",
+    "text": "Transparent glass transmits visible light but some light is reflected."
+  },
+  {
+    "id": "G048",
+    "text": "Bees carry pollen between flowering plants while collecting nectar."
+  },
+  {
+    "id": "G049",
+    "text": "A forest canopy regulates the light reaching plants on the ground."
+  },
+  {
+    "id": "G050",
+    "text": "Decomposers return nutrients from dead organic matter to soil."
+  },
+  {
+    "id": "G051",
+    "text": "Mangrove roots stabilize sediment along tropical coasts."
+  },
+  {
+    "id": "G052",
+    "text": "Fish migrate between habitats in response to seasonal conditions."
+  },
+  {
+    "id": "G053",
+    "text": "A wetland stores water and provides habitat for amphibians."
+  },
+  {
+    "id": "G054",
+    "text": "Plant leaves use sunlight to produce chemical energy through photosynthesis."
+  },
+  {
+    "id": "G055",
+    "text": "Predators influence the abundance and behavior of prey species."
+  },
+  {
+    "id": "G056",
+    "text": "Coral reefs support diverse organisms in shallow marine environments."
+  },
+  {
+    "id": "G057",
+    "text": "A seed may remain dormant until moisture and temperature are suitable."
+  },
+  {
+    "id": "G058",
+    "text": "Fungi exchange nutrients with roots through mycorrhizal associations."
+  },
+  {
+    "id": "G059",
+    "text": "Biodiversity can increase the range of functions within an ecosystem."
+  },
+  {
+    "id": "G060",
+    "text": "Cell membranes regulate the movement of substances into and out of cells."
+  },
+  {
+    "id": "G061",
+    "text": "Nerve cells transmit signals by changes in electrical potential."
+  },
+  {
+    "id": "G062",
+    "text": "Muscle fibers contract when molecular motors interact with filaments."
+  },
+  {
+    "id": "G063",
+    "text": "A DNA sequence stores hereditary information."
+  },
+  {
+    "id": "G064",
+    "text": "Enzymes accelerate chemical reactions without being consumed."
+  },
+  {
+    "id": "G065",
+    "text": "The heart circulates blood through vessels."
+  },
+  {
+    "id": "G066",
+    "text": "Bone tissue adapts its structure to repeated mechanical loading."
+  },
+  {
+    "id": "G067",
+    "text": "The retina converts light into neural signals."
+  },
+  {
+    "id": "G068",
+    "text": "An insect's compound eye consists of many small optical units."
+  },
+  {
+    "id": "G069",
+    "text": "An organism's internal clock can coordinate activity with daily cycles."
+  },
+  {
+    "id": "G070",
+    "text": "Cells use ATP to transfer energy to chemical processes."
+  },
+  {
+    "id": "G071",
+    "text": "Sensory receptors respond selectively to environmental changes."
+  },
+  {
+    "id": "G072",
+    "text": "A musical rhythm organizes sounds and silences over time."
+  },
+  {
+    "id": "G073",
+    "text": "A chord consists of multiple pitches sounded together."
+  },
+  {
+    "id": "G074",
+    "text": "A slow tempo can create a different impression from a fast tempo."
+  },
+  {
+    "id": "G075",
+    "text": "A resonant body amplifies frequencies produced by an instrument."
+  },
+  {
+    "id": "G076",
+    "text": "A musician can practice a passage at reduced speed."
+  },
+  {
+    "id": "G077",
+    "text": "Acoustic reflections affect the sound heard in a concert room."
+  },
+  {
+    "id": "G078",
+    "text": "A microphone converts changes in air pressure into a recording signal."
+  },
+  {
+    "id": "G079",
+    "text": "A melody may be recognized when transposed into another key."
+  },
+  {
+    "id": "G080",
+    "text": "A drum produces a transient sound when its membrane is struck."
+  },
+  {
+    "id": "G081",
+    "text": "A rest indicates a period of silence in musical notation."
+  },
+  {
+    "id": "G082",
+    "text": "Volume and pitch are different properties of a sound."
+  },
+  {
+    "id": "G083",
+    "text": "A rehearsal allows musicians to coordinate timing and expression."
+  },
+  {
+    "id": "G084",
+    "text": "A rolling boil creates bubbles as liquid water changes into vapor."
+  },
+  {
+    "id": "G085",
+    "text": "Bread dough expands when gas becomes trapped in its structure."
+  },
+  {
+    "id": "G086",
+    "text": "Caramelization changes the color and flavor of heated sugar."
+  },
+  {
+    "id": "G087",
+    "text": "An airtight container slows moisture loss from stored ingredients."
+  },
+  {
+    "id": "G088",
+    "text": "A knife with a sharp edge cuts with less force than a blunt one."
+  },
+  {
+    "id": "G089",
+    "text": "Steam carries heat to the surface of food in a covered pot."
+  },
+  {
+    "id": "G090",
+    "text": "Stirring redistributes ingredients and heat within a mixture."
+  },
+  {
+    "id": "G091",
+    "text": "Oil and water can form an emulsion with suitable stabilizers."
+  },
+  {
+    "id": "G092",
+    "text": "Roasted spices release aromatic compounds when warmed."
+  },
+  {
+    "id": "G093",
+    "text": "A recipe records a sequence of ingredients and preparation steps."
+  },
+  {
+    "id": "G094",
+    "text": "Refrigeration slows some processes that cause food to spoil."
+  },
+  {
+    "id": "G095",
+    "text": "A kitchen scale measures ingredient mass consistently."
+  },
+  {
+    "id": "G096",
+    "text": "Warm air can hold more water vapor than cooler air under comparable conditions."
+  },
+  {
+    "id": "G097",
+    "text": "Cloud droplets form when water vapor condenses onto small particles."
+  },
+  {
+    "id": "G098",
+    "text": "Wind occurs in part because of differences in atmospheric pressure."
+  },
+  {
+    "id": "G099",
+    "text": "Dew forms when a surface cools enough for water vapor to condense."
+  },
+  {
+    "id": "G100",
+    "text": "A rainbow forms through refraction and internal reflection in water droplets."
+  },
+  {
+    "id": "G101",
+    "text": "Fog reduces visibility by scattering light near the ground."
+  },
+  {
+    "id": "G102",
+    "text": "Mountain slopes can influence the movement and uplift of air."
+  },
+  {
+    "id": "G103",
+    "text": "Snow reflects much of the visible sunlight reaching its surface."
+  },
+  {
+    "id": "G104",
+    "text": "A cold front marks a transition between different air masses."
+  },
+  {
+    "id": "G105",
+    "text": "Sea breezes are driven by temperature differences between land and water."
+  },
+  {
+    "id": "G106",
+    "text": "A barometer measures atmospheric pressure."
+  },
+  {
+    "id": "G107",
+    "text": "A weather forecast estimates future atmospheric conditions from observations and models."
+  },
+  {
+    "id": "G108",
+    "text": "A lever changes the force required to move a load by changing distances from a pivot."
+  },
+  {
+    "id": "G109",
+    "text": "A gear transmits rotation through contacting teeth."
+  },
+  {
+    "id": "G110",
+    "text": "Friction between surfaces can resist their relative motion."
+  },
+  {
+    "id": "G111",
+    "text": "A spring stores energy as it is compressed or stretched."
+  },
+  {
+    "id": "G112",
+    "text": "A flywheel stores rotational energy."
+  },
+  {
+    "id": "G113",
+    "text": "A pulley can change the direction of a pulling force."
+  },
+  {
+    "id": "G114",
+    "text": "A wheel bearing reduces resistance to rotation."
+  },
+  {
+    "id": "G115",
+    "text": "Torque measures the turning effect of a force around an axis."
+  },
+  {
+    "id": "G116",
+    "text": "A flexible joint allows parts to move relative to each other."
+  },
+  {
+    "id": "G117",
+    "text": "A shock absorber dissipates energy from motion."
+  },
+  {
+    "id": "G118",
+    "text": "A hydraulic cylinder uses fluid pressure to produce movement."
+  },
+  {
+    "id": "G119",
+    "text": "A structural beam bends under a transverse load."
+  },
+  {
+    "id": "G120",
+    "text": "A hash function maps input data to a fixed length digest."
+  },
+  {
+    "id": "G121",
+    "text": "A database index accelerates selected queries at the cost of storage."
+  },
+  {
+    "id": "G122",
+    "text": "A queue processes items in an organized order."
+  },
+  {
+    "id": "G123",
+    "text": "A cache retains recently used information to reduce repeated work."
+  },
+  {
+    "id": "G124",
+    "text": "A transaction groups related database operations as one unit."
+  },
+  {
+    "id": "G125",
+    "text": "A state machine represents transitions between defined states."
+  },
+  {
+    "id": "G126",
+    "text": "A checksum helps detect changes in transmitted data."
+  },
+  {
+    "id": "G127",
+    "text": "A recursion uses a function call on a smaller instance of a problem."
+  },
+  {
+    "id": "G128",
+    "text": "A process can preserve state by writing a checkpoint to disk."
+  },
+  {
+    "id": "G129",
+    "text": "A unit test checks a small behavior against an expected result."
+  },
+  {
+    "id": "G130",
+    "text": "Version control stores earlier revisions of a source file."
+  },
+  {
+    "id": "G131",
+    "text": "A sparse matrix stores primarily the nonzero entries of a large matrix."
+  },
+  {
+    "id": "G132",
+    "text": "Attention changes which features of a complex scene are noticed."
+  },
+  {
+    "id": "G133",
+    "text": "An ambiguous drawing can support more than one interpretation."
+  },
+  {
+    "id": "G134",
+    "text": "Repetition can make a stimulus feel familiar."
+  },
+  {
+    "id": "G135",
+    "text": "A person can remember a general meaning while forgetting exact words."
+  },
+  {
+    "id": "G136",
+    "text": "Expectations influence how uncertain information is interpreted."
+  },
+  {
+    "id": "G137",
+    "text": "A sudden noise can interrupt attention to another activity."
+  },
+  {
+    "id": "G138",
+    "text": "A person may associate a smell with a past place."
+  },
+  {
+    "id": "G139",
+    "text": "A category allows different examples to share a common description."
+  },
+  {
+    "id": "G140",
+    "text": "An insufficient cue can fail to retrieve a stored memory."
+  },
+  {
+    "id": "G141",
+    "text": "A new context can change how a familiar object is understood."
+  },
+  {
+    "id": "G142",
+    "text": "A similarity between situations can help a person apply a past example."
+  },
+  {
+    "id": "G143",
+    "text": "A visual illusion can reveal differences between perception and physical measurements."
+  },
+  {
+    "id": "G144",
+    "text": "A ruler compares distance against evenly spaced markings."
+  },
+  {
+    "id": "G145",
+    "text": "A clock measures the passage of time using a regular process."
+  },
+  {
+    "id": "G146",
+    "text": "An uncertainty interval communicates limits on an estimate."
+  },
+  {
+    "id": "G147",
+    "text": "A sensor calibration compares readings with a known reference."
+  },
+  {
+    "id": "G148",
+    "text": "A repeated measurement can reveal variation in an instrument."
+  },
+  {
+    "id": "G149",
+    "text": "A control experiment helps distinguish the effect of one changed condition."
+  },
+  {
+    "id": "G150",
+    "text": "A histogram summarizes how values are distributed across intervals."
+  },
+  {
+    "id": "G151",
+    "text": "A thermometer indicates temperature through a measurable physical change."
+  },
+  {
+    "id": "G152",
+    "text": "A stopwatch measures the duration between two events."
+  },
+  {
+    "id": "G153",
+    "text": "A sample mean describes the central tendency of observations."
+  },
+  {
+    "id": "G154",
+    "text": "A scatterplot displays paired numerical measurements."
+  },
+  {
+    "id": "G155",
+    "text": "An independently repeated test can help assess whether a result is reproducible."
+  },
+  {
+    "id": "G156",
+    "text": "A battery stores energy through chemical processes."
+  },
+  {
+    "id": "G157",
+    "text": "A solar cell converts incident radiation into electrical power."
+  },
+  {
+    "id": "G158",
+    "text": "A generator converts mechanical energy into electrical energy."
+  },
+  {
+    "id": "G159",
+    "text": "A resistor dissipates electrical energy as heat."
+  },
+  {
+    "id": "G160",
+    "text": "A thermal insulator reduces the rate of heat transfer."
+  },
+  {
+    "id": "G161",
+    "text": "A heat exchanger transfers thermal energy between fluids."
+  },
+  {
+    "id": "G162",
+    "text": "An LED produces light when current moves through semiconductor material."
+  },
+  {
+    "id": "G163",
+    "text": "An electric motor converts electrical energy into mechanical motion."
+  },
+  {
+    "id": "G164",
+    "text": "A turbine rotates when a flowing fluid exerts forces on its blades."
+  },
+  {
+    "id": "G165",
+    "text": "A capacitor stores energy in an electric field."
+  },
+  {
+    "id": "G166",
+    "text": "Renewable energy production can vary with weather conditions."
+  },
+  {
+    "id": "G167",
+    "text": "A power meter measures electrical energy use over time."
+  },
+  {
+    "id": "G168",
+    "text": "A written letter preserves a message for later reading."
+  },
+  {
+    "id": "G169",
+    "text": "A diagram can show how components of a system connect."
+  },
+  {
+    "id": "G170",
+    "text": "A question can request missing information from another person."
+  },
+  {
+    "id": "G171",
+    "text": "A translation expresses meaning using another language."
+  },
+  {
+    "id": "G172",
+    "text": "A glossary defines terms used within a document."
+  },
+  {
+    "id": "G173",
+    "text": "A camera captures an image of a physical scene."
+  },
+  {
+    "id": "G174",
+    "text": "A radio transmitter sends signals through electromagnetic waves."
+  },
+  {
+    "id": "G175",
+    "text": "A conversation can include corrections when speakers misunderstand one another."
+  },
+  {
+    "id": "G176",
+    "text": "A caption connects descriptive text with an image."
+  },
+  {
+    "id": "G177",
+    "text": "A speech recognizer converts recorded speech into text."
+  },
+  {
+    "id": "G178",
+    "text": "A map symbolizes geographical relationships using visual marks."
+  },
+  {
+    "id": "G179",
+    "text": "A message can contain an ambiguous reference that depends on prior context."
+  },
+  {
+    "id": "G180",
+    "text": "A river transports sediment from higher areas toward lower regions."
+  },
+  {
+    "id": "G181",
+    "text": "A glacier changes the shape of a valley as ice moves."
+  },
+  {
+    "id": "G182",
+    "text": "A delta forms where sediment accumulates near a river mouth."
+  },
+  {
+    "id": "G183",
+    "text": "A mountain ridge separates drainage basins."
+  },
+  {
+    "id": "G184",
+    "text": "The shoreline shifts as waves deposit and remove sand."
+  },
+  {
+    "id": "G185",
+    "text": "A contour line connects points with the same elevation."
+  },
+  {
+    "id": "G186",
+    "text": "A cave may form as water dissolves soluble rock."
+  },
+  {
+    "id": "G187",
+    "text": "An urban park introduces vegetation to a built environment."
+  },
+  {
+    "id": "G188",
+    "text": "A bridge connects separated areas across an obstacle."
+  },
+  {
+    "id": "G189",
+    "text": "A desert receives relatively little precipitation."
+  },
+  {
+    "id": "G190",
+    "text": "A lake stores water in a basin surrounded by land."
+  },
+  {
+    "id": "G191",
+    "text": "A satellite image can show large-scale geographic features."
+  },
+  {
+    "id": "G192",
+    "text": "A random event can occur at an unpredictable time despite a stable average rate."
+  },
+  {
+    "id": "G193",
+    "text": "Arrival times are measured over a long observation window."
+  },
+  {
+    "id": "G194",
+    "text": "Independent trials do not inherit the outcome of the previous trial."
+  },
+  {
+    "id": "G195",
+    "text": "A coin toss sequence can contain several consecutive equal outcomes."
+  },
+  {
+    "id": "G196",
+    "text": "A fluctuating signal may have positive correlation between nearby samples."
+  },
+  {
+    "id": "G197",
+    "text": "A slowly drifting measurement stays close to its recent readings."
+  },
+  {
+    "id": "G198",
+    "text": "A first passage time records when a trajectory reaches a boundary."
+  },
+  {
+    "id": "G199",
+    "text": "A moving particle crosses a marked line for the first time."
+  },
+  {
+    "id": "G200",
+    "text": "A pulse train can contain long quiet intervals between dense clusters."
+  },
+  {
+    "id": "G201",
+    "text": "A detector records several events in rapid succession and then remains silent."
+  },
+  {
+    "id": "G202",
+    "text": "Noise amplitude describes the size of fluctuations."
+  },
+  {
+    "id": "G203",
+    "text": "Two signals can have equal variance but different temporal patterns."
+  },
+  {
+    "id": "G204",
+    "text": "An average can conceal variability among individual trials."
+  },
+  {
+    "id": "G205",
+    "text": "Repeating an experiment reveals a distribution rather than a single value."
+  },
+  {
+    "id": "G206",
+    "text": "A random walk changes position through a sequence of random steps."
+  },
+  {
+    "id": "G207",
+    "text": "A simulated walker sometimes returns to its starting neighborhood."
+  },
+  {
+    "id": "G208",
+    "text": "A probability distribution assigns likelihood to possible outcomes."
+  },
+  {
+    "id": "G209",
+    "text": "A histogram summarizes the frequencies of measured intervals."
+  },
+  {
+    "id": "G210",
+    "text": "A reproducible random seed permits a numerical experiment to be repeated."
+  },
+  {
+    "id": "G211",
+    "text": "A second calculation uses the same sequence of simulated disturbances."
+  },
+  {
+    "id": "G212",
+    "text": "A system's next state can depend on its current state and incoming information."
+  },
+  {
+    "id": "G213",
+    "text": "A simulator updates a state vector at each discrete step."
+  },
+  {
+    "id": "G214",
+    "text": "Feedback can amplify or reduce an existing deviation."
+  },
+  {
+    "id": "G215",
+    "text": "A regulator increases its corrective signal as the measured error grows."
+  },
+  {
+    "id": "G216",
+    "text": "An equilibrium is a state that remains unchanged under fixed dynamics."
+  },
+  {
+    "id": "G217",
+    "text": "A pendulum resting at its lowest position stays still."
+  },
+  {
+    "id": "G218",
+    "text": "An attractor can draw neighboring trajectories toward a common state."
+  },
+  {
+    "id": "G219",
+    "text": "Different initial positions approach the same stable configuration."
+  },
+  {
+    "id": "G220",
+    "text": "A transient response occurs before a system settles."
+  },
+  {
+    "id": "G221",
+    "text": "A disturbance briefly changes a measured quantity before recovery."
+  },
+  {
+    "id": "G222",
+    "text": "Damping dissipates activity over time."
+  },
+  {
+    "id": "G223",
+    "text": "A swinging object gradually loses amplitude."
+  },
+  {
+    "id": "G224",
+    "text": "A slow variable retains a trace of earlier activity."
+  },
+  {
+    "id": "G225",
+    "text": "A reservoir empties gradually after an incoming flow stops."
+  },
+  {
+    "id": "G226",
+    "text": "A nonlinear response need not be proportional to its input."
+  },
+  {
+    "id": "G227",
+    "text": "Increasing a small stimulus crosses a threshold and changes the observed response."
+  },
+  {
+    "id": "G228",
+    "text": "Coupled components can influence each other's evolution."
+  },
+  {
+    "id": "G229",
+    "text": "Two connected oscillators exchange motion through a spring."
+  },
+  {
+    "id": "G230",
+    "text": "A phase portrait visualizes trajectories through a state space."
+  },
+  {
+    "id": "G231",
+    "text": "A diagram places velocity on one axis and position on another."
+  },
+  {
+    "id": "G232",
+    "text": "A comparison group helps isolate the effect of a changed variable."
+  },
+  {
+    "id": "G233",
+    "text": "Two simulations use identical parameters except for one intervention."
+  },
+  {
+    "id": "G234",
+    "text": "A held-out test set is not used to select model parameters."
+  },
+  {
+    "id": "G235",
+    "text": "Data from a final experiment remain unseen during calibration."
+  },
+  {
+    "id": "G236",
+    "text": "A confidence interval represents uncertainty under stated statistical assumptions."
+  },
+  {
+    "id": "G237",
+    "text": "Repeated samples produce intervals with different endpoints."
+  },
+  {
+    "id": "G238",
+    "text": "A paired comparison links corresponding observations across conditions."
+  },
+  {
+    "id": "G239",
+    "text": "The same initial random seed is used in two experimental settings."
+  },
+  {
+    "id": "G240",
+    "text": "A median is the middle value of an ordered sample."
+  },
+  {
+    "id": "G241",
+    "text": "A single unusually large observation can affect the mean more strongly than the median."
+  },
+  {
+    "id": "G242",
+    "text": "An outlier requires investigation rather than automatic deletion."
+  },
+  {
+    "id": "G243",
+    "text": "A rare observation is checked against the original record."
+  },
+  {
+    "id": "G244",
+    "text": "A censored observation has an incompletely observed endpoint."
+  },
+  {
+    "id": "G245",
+    "text": "An activity episode is still running when the simulation finishes."
+  },
+  {
+    "id": "G246",
+    "text": "A correlation measures association rather than establishing causation."
+  },
+  {
+    "id": "G247",
+    "text": "Two measured quantities change together without a known mechanism of influence."
+  },
+  {
+    "id": "G248",
+    "text": "A sampling distribution characterizes variability of an estimator."
+  },
+  {
+    "id": "G249",
+    "text": "Bootstrap resampling repeatedly draws observations from a recorded sample."
+  },
+  {
+    "id": "G250",
+    "text": "A sensitivity analysis checks how findings change under alternative assumptions."
+  },
+  {
+    "id": "G251",
+    "text": "The calculation is repeated using several plausible threshold values."
+  },
+  {
+    "id": "G252",
+    "text": "A representation can compress details while retaining a useful structure."
+  },
+  {
+    "id": "G253",
+    "text": "A short vector summarizes patterns in a longer document."
+  },
+  {
+    "id": "G254",
+    "text": "An encoding maps observations into a form suitable for computation."
+  },
+  {
+    "id": "G255",
+    "text": "A text encoder converts phrases into numerical coordinates."
+  },
+  {
+    "id": "G256",
+    "text": "A similarity score compares the relationship between representations."
+  },
+  {
+    "id": "G257",
+    "text": "Related descriptions occupy nearby regions of an embedding space."
+  },
+  {
+    "id": "G258",
+    "text": "A lookup table maps a known identity to its stored value."
+  },
+  {
+    "id": "G259",
+    "text": "An index retrieves a record by its identifier."
+  },
+  {
+    "id": "G260",
+    "text": "A cache reduces the need to repeat an expensive calculation."
+  },
+  {
+    "id": "G261",
+    "text": "A previously computed result is reused for a matching request."
+  },
+  {
+    "id": "G262",
+    "text": "A checksum can detect accidental changes to stored bytes."
+  },
+  {
+    "id": "G263",
+    "text": "A file is compared with its previously recorded hash."
+  },
+  {
+    "id": "G264",
+    "text": "An input stream arrives as a sequence of observations."
+  },
+  {
+    "id": "G265",
+    "text": "A sensor supplies measurements at successive moments."
+  },
+  {
+    "id": "G266",
+    "text": "An output buffer temporarily holds data before transfer."
+  },
+  {
+    "id": "G267",
+    "text": "A program groups several records into a single write."
+  },
+  {
+    "id": "G268",
+    "text": "A model may combine evidence from different sources."
+  },
+  {
+    "id": "G269",
+    "text": "A classifier compares an image description with contextual text."
+  },
+  {
+    "id": "G270",
+    "text": "A versioned record retains an earlier state for inspection."
+  },
+  {
+    "id": "G271",
+    "text": "A document preserves its original entry alongside a later revision."
+  },
+  {
+    "id": "G272",
+    "text": "A stored episode can include both content and context."
+  },
+  {
+    "id": "G273",
+    "text": "A journal entry records what happened and when it occurred."
+  },
+  {
+    "id": "G274",
+    "text": "Recall can bring a related event into awareness."
+  },
+  {
+    "id": "G275",
+    "text": "A familiar sound reminds someone of an earlier place."
+  },
+  {
+    "id": "G276",
+    "text": "Recently used information may remain easier to retrieve."
+  },
+  {
+    "id": "G277",
+    "text": "A learner remembers a phrase rehearsed a few minutes earlier."
+  },
+  {
+    "id": "G278",
+    "text": "Repetition can strengthen an association without creating a new fact."
+  },
+  {
+    "id": "G279",
+    "text": "Two concepts become more readily linked after repeated practice."
+  },
+  {
+    "id": "G280",
+    "text": "Interference can make retrieval more difficult."
+  },
+  {
+    "id": "G281",
+    "text": "Several similar names compete during a recall task."
+  },
+  {
+    "id": "G282",
+    "text": "Forgetting can reduce accessibility while leaving a stored record intact."
+  },
+  {
+    "id": "G283",
+    "text": "An old note remains in an archive although it is seldom opened."
+  },
+  {
+    "id": "G284",
+    "text": "A new observation can be integrated with an existing concept."
+  },
+  {
+    "id": "G285",
+    "text": "A learner updates a category after seeing another example."
+  },
+  {
+    "id": "G286",
+    "text": "A prototype represents common features of a collection of examples."
+  },
+  {
+    "id": "G287",
+    "text": "Several observations contribute to a generalized description."
+  },
+  {
+    "id": "G288",
+    "text": "A contextual cue may reactivate a previously inactive record."
+  },
+  {
+    "id": "G289",
+    "text": "The smell of rain brings an earlier walk to mind."
+  },
+  {
+    "id": "G290",
+    "text": "A recollection can be uncertain and should not replace the original evidence."
+  },
+  {
+    "id": "G291",
+    "text": "An archive preserves a photograph even when a later description differs."
+  },
+  {
+    "id": "G292",
+    "text": "A synonym can express a similar meaning using another word."
+  },
+  {
+    "id": "G293",
+    "text": "A writer replaces a term while preserving the general idea."
+  },
+  {
+    "id": "G294",
+    "text": "Context changes the interpretation of an ambiguous phrase."
+  },
+  {
+    "id": "G295",
+    "text": "The word bank refers to different objects in a financial text and a river description."
+  },
+  {
+    "id": "G296",
+    "text": "A sentence combines words into a meaningful relation."
+  },
+  {
+    "id": "G297",
+    "text": "A short clause tells the reader who performed an action."
+  },
+  {
+    "id": "G298",
+    "text": "A metaphor associates an unfamiliar situation with a familiar image."
+  },
+  {
+    "id": "G299",
+    "text": "A writer compares knowledge to a branching tree."
+  },
+  {
+    "id": "G300",
+    "text": "A question may refer to an object introduced earlier."
+  },
+  {
+    "id": "G301",
+    "text": "A pronoun depends on a preceding sentence for its reference."
+  },
+  {
+    "id": "G302",
+    "text": "A summary keeps central points while omitting details."
+  },
+  {
+    "id": "G303",
+    "text": "A reader condenses several paragraphs into a brief outline."
+  },
+  {
+    "id": "G304",
+    "text": "A definition explains how a term is used."
+  },
+  {
+    "id": "G305",
+    "text": "A dictionary entry distinguishes several possible meanings."
+  },
+  {
+    "id": "G306",
+    "text": "A contradiction occurs when statements cannot both be accepted in the same sense."
+  },
+  {
+    "id": "G307",
+    "text": "A report describes a door as both open and closed at the same moment."
+  },
+  {
+    "id": "G308",
+    "text": "A translation conveys meaning across languages."
+  },
+  {
+    "id": "G309",
+    "text": "The same instruction is written in two different scripts."
+  },
+  {
+    "id": "G310",
+    "text": "A dialogue can establish context across multiple turns."
+  },
+  {
+    "id": "G311",
+    "text": "A later response refers to a choice discussed earlier."
+  },
+  {
+    "id": "G312",
+    "text": "Visual contrast helps separate a shape from its background."
+  },
+  {
+    "id": "G313",
+    "text": "A dark symbol stands out on light paper."
+  },
+  {
+    "id": "G314",
+    "text": "An object partly hidden behind another can still be recognized."
+  },
+  {
+    "id": "G315",
+    "text": "Only the top of a cup is visible above a box."
+  },
+  {
+    "id": "G316",
+    "text": "Depth cues help observers judge distances."
+  },
+  {
+    "id": "G317",
+    "text": "Nearby surfaces move more rapidly across a view than remote scenery."
+  },
+  {
+    "id": "G318",
+    "text": "Attention can shift between objects in a scene."
+  },
+  {
+    "id": "G319",
+    "text": "A reader glances from a diagram to a written label."
+  },
+  {
+    "id": "G320",
+    "text": "Repeated stimuli may become less noticeable."
+  },
+  {
+    "id": "G321",
+    "text": "A continuous background hum is no longer attended to after a while."
+  },
+  {
+    "id": "G322",
+    "text": "A visual illusion can differ from the physical measurements of a scene."
+  },
+  {
+    "id": "G323",
+    "text": "Two equal lines appear unequal because of surrounding shapes."
+  },
+  {
+    "id": "G324",
+    "text": "A blurry image lacks fine spatial detail."
+  },
+  {
+    "id": "G325",
+    "text": "A distant sign becomes clearer after focusing a camera."
+  },
+  {
+    "id": "G326",
+    "text": "A moving shadow indicates a changing relation between light and objects."
+  },
+  {
+    "id": "G327",
+    "text": "The shadow of a tree shifts across a pavement."
+  },
+  {
+    "id": "G328",
+    "text": "Multiple sensory channels can describe the same event."
+  },
+  {
+    "id": "G329",
+    "text": "A falling object is both seen and heard."
+  },
+  {
+    "id": "G330",
+    "text": "Perceptual evidence can be incomplete."
+  },
+  {
+    "id": "G331",
+    "text": "A person hears a sound without seeing its source."
+  },
+  {
+    "id": "G332",
+    "text": "A vector has components that can represent a direction."
+  },
+  {
+    "id": "G333",
+    "text": "A point is described by coordinates along several axes."
+  },
+  {
+    "id": "G334",
+    "text": "A dot product measures a relation between two vectors."
+  },
+  {
+    "id": "G335",
+    "text": "Normalized vectors give a cosine similarity through their dot product."
+  },
+  {
+    "id": "G336",
+    "text": "A matrix can represent a linear transformation."
+  },
+  {
+    "id": "G337",
+    "text": "A calculation rotates or rescales a collection of points."
+  },
+  {
+    "id": "G338",
+    "text": "An eigenvector retains its direction under a suitable linear transformation."
+  },
+  {
+    "id": "G339",
+    "text": "A vector is multiplied by a matrix and scaled along the same line."
+  },
+  {
+    "id": "G340",
+    "text": "A derivative describes a local rate of change."
+  },
+  {
+    "id": "G341",
+    "text": "The slope of a position curve gives its instantaneous velocity."
+  },
+  {
+    "id": "G342",
+    "text": "An integral can accumulate a changing quantity across an interval."
+  },
+  {
+    "id": "G343",
+    "text": "The area under a speed curve represents distance traveled."
+  },
+  {
+    "id": "G344",
+    "text": "A function maps inputs to outputs."
+  },
+  {
+    "id": "G345",
+    "text": "A numerical rule assigns one measured response to each input."
+  },
+  {
+    "id": "G346",
+    "text": "A graph contains nodes linked by edges."
+  },
+  {
+    "id": "G347",
+    "text": "Several paths connect different locations in a network."
+  },
+  {
+    "id": "G348",
+    "text": "A norm describes the magnitude of a vector."
+  },
+  {
+    "id": "G349",
+    "text": "A unit vector is rescaled to have length one."
+  },
+  {
+    "id": "G350",
+    "text": "An optimization problem searches for values that improve a criterion."
+  },
+  {
+    "id": "G351",
+    "text": "A parameter is adjusted to minimize an observed error."
+  },
+  {
+    "id": "G352",
+    "text": "Thermal motion produces microscopic fluctuations."
+  },
+  {
+    "id": "G353",
+    "text": "Small particles move irregularly in a surrounding fluid."
+  },
+  {
+    "id": "G354",
+    "text": "Heat flows naturally from warmer to cooler regions."
+  },
+  {
+    "id": "G355",
+    "text": "A hot cup cools in contact with room air."
+  },
+  {
+    "id": "G356",
+    "text": "Temperature reflects a statistical property of microscopic motion."
+  },
+  {
+    "id": "G357",
+    "text": "A thermometer records the thermal condition of a sample."
+  },
+  {
+    "id": "G358",
+    "text": "Insulation reduces the rate of heat transfer."
+  },
+  {
+    "id": "G359",
+    "text": "A covered container stays warm longer than an uncovered one."
+  },
+  {
+    "id": "G360",
+    "text": "A phase transition changes the physical state of a material."
+  },
+  {
+    "id": "G361",
+    "text": "Ice melts into liquid water as energy is supplied."
+  },
+  {
+    "id": "G362",
+    "text": "Energy can be transferred between mechanical and thermal forms."
+  },
+  {
+    "id": "G363",
+    "text": "Friction warms surfaces as motion slows."
+  },
+  {
+    "id": "G364",
+    "text": "A gas expands when allowed to occupy a larger volume."
+  },
+  {
+    "id": "G365",
+    "text": "Air spreads through an opened chamber."
+  },
+  {
+    "id": "G366",
+    "text": "Evaporation carries energy away from a liquid surface."
+  },
+  {
+    "id": "G367",
+    "text": "Water gradually disappears from an exposed dish."
+  },
+  {
+    "id": "G368",
+    "text": "A thermal gradient is a spatial temperature difference."
+  },
+  {
+    "id": "G369",
+    "text": "One end of a metal rod is warmer than the other."
+  },
+  {
+    "id": "G370",
+    "text": "A steady state may involve a continuous flow of energy."
+  },
+  {
+    "id": "G371",
+    "text": "A heated room maintains a nearly constant temperature while losing heat outside."
+  },
+  {
+    "id": "G372",
+    "text": "A chemical reaction rearranges atoms into different molecules."
+  },
+  {
+    "id": "G373",
+    "text": "Two starting substances form products with different properties."
+  },
+  {
+    "id": "G374",
+    "text": "A catalyst can change the rate of a reaction."
+  },
+  {
+    "id": "G375",
+    "text": "A substance assists a reaction without being consumed overall."
+  },
+  {
+    "id": "G376",
+    "text": "An acid and a base can react to form different chemical species."
+  },
+  {
+    "id": "G377",
+    "text": "A pH indicator changes color during a controlled experiment."
+  },
+  {
+    "id": "G378",
+    "text": "A solution contains dissolved substances in a solvent."
+  },
+  {
+    "id": "G379",
+    "text": "Salt disperses throughout a glass of water."
+  },
+  {
+    "id": "G380",
+    "text": "Concentration describes the amount of a substance in a specified volume."
+  },
+  {
+    "id": "G381",
+    "text": "Dilution reduces the amount of solute per unit volume."
+  },
+  {
+    "id": "G382",
+    "text": "A reversible reaction can approach an equilibrium composition."
+  },
+  {
+    "id": "G383",
+    "text": "Forward and reverse processes continue at balanced rates."
+  },
+  {
+    "id": "G384",
+    "text": "Molecular structure influences material properties."
+  },
+  {
+    "id": "G385",
+    "text": "Different arrangements of atoms produce different behavior."
+  },
+  {
+    "id": "G386",
+    "text": "Surface area can influence the rate of a process."
+  },
+  {
+    "id": "G387",
+    "text": "Finely divided material presents more interface to its surroundings."
+  },
+  {
+    "id": "G388",
+    "text": "A chemical bond connects atoms through interactions."
+  },
+  {
+    "id": "G389",
+    "text": "A molecular model shows atoms joined in a definite arrangement."
+  },
+  {
+    "id": "G390",
+    "text": "A precipitate is a solid that forms in a solution."
+  },
+  {
+    "id": "G391",
+    "text": "A previously clear liquid contains visible suspended particles."
+  },
+  {
+    "id": "G392",
+    "text": "Sound waves involve disturbances that travel through a medium."
+  },
+  {
+    "id": "G393",
+    "text": "A speaker causes the surrounding air pressure to vary."
+  },
+  {
+    "id": "G394",
+    "text": "Frequency relates to the rate of periodic oscillation."
+  },
+  {
+    "id": "G395",
+    "text": "A higher tone has more cycles in the same interval."
+  },
+  {
+    "id": "G396",
+    "text": "Amplitude describes the size of an oscillation."
+  },
+  {
+    "id": "G397",
+    "text": "A vibrating string moves farther from rest when plucked strongly."
+  },
+  {
+    "id": "G398",
+    "text": "Reflection of sound can create an echo."
+  },
+  {
+    "id": "G399",
+    "text": "A distant wall returns a sharp clap after a delay."
+  },
+  {
+    "id": "G400",
+    "text": "Absorbent materials reduce reflected sound energy."
+  },
+  {
+    "id": "G401",
+    "text": "A fabric curtain softens reverberation in a room."
+  },
+  {
+    "id": "G402",
+    "text": "Interference occurs when waves overlap."
+  },
+  {
+    "id": "G403",
+    "text": "Two sound signals can reinforce or partly cancel each other."
+  },
+  {
+    "id": "G404",
+    "text": "Resonance occurs when a system responds strongly near a characteristic frequency."
+  },
+  {
+    "id": "G405",
+    "text": "A vibrating object responds to a matching periodic excitation."
+  },
+  {
+    "id": "G406",
+    "text": "A microphone converts acoustic changes into an electrical signal."
+  },
+  {
+    "id": "G407",
+    "text": "A recorded waveform captures a spoken phrase."
+  },
+  {
+    "id": "G408",
+    "text": "A spectrum separates contributions at different frequencies."
+  },
+  {
+    "id": "G409",
+    "text": "A graph displays the frequency components of a musical note."
+  },
+  {
+    "id": "G410",
+    "text": "A quiet interval separates two acoustic events."
+  },
+  {
+    "id": "G411",
+    "text": "A recording shows little activity between distant bell sounds."
+  },
+  {
+    "id": "G412",
+    "text": "A process can maintain a private working state."
+  },
+  {
+    "id": "G413",
+    "text": "A running application stores intermediate variables in memory."
+  },
+  {
+    "id": "G414",
+    "text": "A checkpoint records enough state to support resumption."
+  },
+  {
+    "id": "G415",
+    "text": "A simulation restarts from a previously saved snapshot."
+  },
+  {
+    "id": "G416",
+    "text": "Concurrent tasks may communicate through a queue."
+  },
+  {
+    "id": "G417",
+    "text": "One worker produces records that another worker consumes."
+  },
+  {
+    "id": "G418",
+    "text": "An event loop processes incoming events as they become available."
+  },
+  {
+    "id": "G419",
+    "text": "A program waits for an input before handling it."
+  },
+  {
+    "id": "G420",
+    "text": "A database transaction groups related changes together."
+  },
+  {
+    "id": "G421",
+    "text": "A failed transaction leaves the earlier consistent state intact."
+  },
+  {
+    "id": "G422",
+    "text": "A timestamp records the order or timing of events."
+  },
+  {
+    "id": "G423",
+    "text": "Two measurements are labeled with their acquisition times."
+  },
+  {
+    "id": "G424",
+    "text": "A scheduler allocates time to different tasks."
+  },
+  {
+    "id": "G425",
+    "text": "A program divides computation across available processors."
+  },
+  {
+    "id": "G426",
+    "text": "A sparse structure stores only selected nonzero entries."
+  },
+  {
+    "id": "G427",
+    "text": "A large graph maintains a list of neighboring nodes."
+  },
+  {
+    "id": "G428",
+    "text": "A deterministic computation can reproduce the same result from identical state."
+  },
+  {
+    "id": "G429",
+    "text": "Restoring a simulation also restores its random generator position."
+  },
+  {
+    "id": "G430",
+    "text": "A log preserves selected events for later analysis."
+  },
+  {
+    "id": "G431",
+    "text": "An engineer inspects a trace to locate the stage where an error occurred."
+  },
+  {
+    "id": "G432",
+    "text": "A sensor measures an aspect of the physical environment."
+  },
+  {
+    "id": "G433",
+    "text": "A distance sensor reports the position of a nearby obstacle."
+  },
+  {
+    "id": "G434",
+    "text": "A controller uses observations to adjust movement."
+  },
+  {
+    "id": "G435",
+    "text": "A mobile machine changes direction when its path is obstructed."
+  },
+  {
+    "id": "G436",
+    "text": "A trajectory describes a sequence of positions through time."
+  },
+  {
+    "id": "G437",
+    "text": "A robot moves between two waypoints along a planned path."
+  },
+  {
+    "id": "G438",
+    "text": "A joint allows relative motion between connected components."
+  },
+  {
+    "id": "G439",
+    "text": "A rotating hinge changes the angle between two rigid links."
+  },
+  {
+    "id": "G440",
+    "text": "A coordinate transformation relates measurements in different frames."
+  },
+  {
+    "id": "G441",
+    "text": "A camera position is expressed relative to a stationary platform."
+  },
+  {
+    "id": "G442",
+    "text": "An actuator converts a control signal into physical motion."
+  },
+  {
+    "id": "G443",
+    "text": "A motor turns a wheel after receiving an electrical command."
+  },
+  {
+    "id": "G444",
+    "text": "A calibration identifies the relationship between measured and expected values."
+  },
+  {
+    "id": "G445",
+    "text": "Known points are used to check the accuracy of a camera."
+  },
+  {
+    "id": "G446",
+    "text": "A planning system can revise a path when conditions change."
+  },
+  {
+    "id": "G447",
+    "text": "A moving obstacle causes a robot to choose a different route."
+  },
+  {
+    "id": "G448",
+    "text": "An observation can be noisy or incomplete."
+  },
+  {
+    "id": "G449",
+    "text": "A distance reading varies slightly while an object remains still."
+  },
+  {
+    "id": "G450",
+    "text": "A control loop repeats measurement and adjustment."
+  },
+  {
+    "id": "G451",
+    "text": "A machine compares its current pose with a desired pose."
+  },
+  {
+    "id": "G452",
+    "text": "A silhouette helps define the recognizable shape of a character."
+  },
+  {
+    "id": "G453",
+    "text": "A figure is identifiable even when fine detail is hidden by shadow."
+  },
+  {
+    "id": "G454",
+    "text": "A material shader describes how a surface interacts with light."
+  },
+  {
+    "id": "G455",
+    "text": "Metallic and rough surfaces reflect light differently."
+  },
+  {
+    "id": "G456",
+    "text": "Texture coordinates map two-dimensional images onto geometry."
+  },
+  {
+    "id": "G457",
+    "text": "A painted pattern follows the curved surface of an object."
+  },
+  {
+    "id": "G458",
+    "text": "A mesh consists of connected vertices and faces."
+  },
+  {
+    "id": "G459",
+    "text": "A digital sculpt changes the geometry around a cheek."
+  },
+  {
+    "id": "G460",
+    "text": "A facial expression can be modified through local shape changes."
+  },
+  {
+    "id": "G461",
+    "text": "Moving the corners of a mouth changes its apparent mood."
+  },
+  {
+    "id": "G462",
+    "text": "A separate rigid component can be moved without deforming a flexible body."
+  },
+  {
+    "id": "G463",
+    "text": "A mechanical cover is attached to a moving joint."
+  },
+  {
+    "id": "G464",
+    "text": "A camera's focal length affects framing and perspective choices."
+  },
+  {
+    "id": "G465",
+    "text": "A portrait is photographed using a longer lens at a chosen distance."
+  },
+  {
+    "id": "G466",
+    "text": "A highlight can reveal the curvature of a surface."
+  },
+  {
+    "id": "G467",
+    "text": "A curved polished object reflects a bright light source."
+  },
+  {
+    "id": "G468",
+    "text": "A baked texture can preserve surface information on simpler geometry."
+  },
+  {
+    "id": "G469",
+    "text": "A low-detail model displays a surface pattern captured from a detailed version."
+  },
+  {
+    "id": "G470",
+    "text": "A reference image can guide proportions without being part of the rendered model."
+  },
+  {
+    "id": "G471",
+    "text": "An artist compares a sculpt with an orthographic drawing."
+  },
+  {
+    "id": "G472",
+    "text": "An ecosystem contains interacting organisms and physical surroundings."
+  },
+  {
+    "id": "G473",
+    "text": "Plants, insects and soil conditions influence a garden."
+  },
+  {
+    "id": "G474",
+    "text": "Pollinators transfer pollen between flowers."
+  },
+  {
+    "id": "G475",
+    "text": "An insect visits several blossoms while collecting nectar."
+  },
+  {
+    "id": "G476",
+    "text": "A food web describes feeding relationships among organisms."
+  },
+  {
+    "id": "G477",
+    "text": "Plants and animals are connected by several chains of consumption."
+  },
+  {
+    "id": "G478",
+    "text": "Seasonal conditions affect the timing of biological activity."
+  },
+  {
+    "id": "G479",
+    "text": "Trees produce new leaves at different times of the year."
+  },
+  {
+    "id": "G480",
+    "text": "A population can vary over time."
+  },
+  {
+    "id": "G481",
+    "text": "An observer records the number of birds visiting a field each morning."
+  },
+  {
+    "id": "G482",
+    "text": "A stream transports water through a landscape."
+  },
+  {
+    "id": "G483",
+    "text": "Flow increases after a period of heavy rain."
+  },
+  {
+    "id": "G484",
+    "text": "A canopy changes the light reaching vegetation below."
+  },
+  {
+    "id": "G485",
+    "text": "A shaded forest floor receives scattered sunlight."
+  },
+  {
+    "id": "G486",
+    "text": "Decomposition returns material to the environment."
+  },
+  {
+    "id": "G487",
+    "text": "Fallen leaves gradually break down on the soil."
+  },
+  {
+    "id": "G488",
+    "text": "Habitats differ in resources and shelter."
+  },
+  {
+    "id": "G489",
+    "text": "Some birds use dense shrubs while others occupy open spaces."
+  },
+  {
+    "id": "G490",
+    "text": "Environmental feedback can influence the behavior of organisms."
+  },
+  {
+    "id": "G491",
+    "text": "A plant bends toward a brighter part of a window."
+  },
+  {
+    "id": "G492",
+    "text": "A person opens an old notebook and finds a forgotten drawing."
+  },
+  {
+    "id": "G493",
+    "text": "A sketch recalls a moment from a previous project."
+  },
+  {
+    "id": "G494",
+    "text": "A cup of tea cools beside a keyboard."
+  },
+  {
+    "id": "G495",
+    "text": "Steam disappears as the drink approaches room temperature."
+  },
+  {
+    "id": "G496",
+    "text": "A window reflects both the room and the outside sky."
+  },
+  {
+    "id": "G497",
+    "text": "A faint reflection overlaps the view of a garden."
+  },
+  {
+    "id": "G498",
+    "text": "A pencil rolls across a sloped table and stops at an edge."
+  },
+  {
+    "id": "G499",
+    "text": "A small obstruction interrupts a smooth movement."
+  },
+  {
+    "id": "G500",
+    "text": "A sequence of messages arrives unevenly throughout an afternoon."
+  },
+  {
+    "id": "G501",
+    "text": "Several notifications appear together after a long silence."
+  },
+  {
+    "id": "G502",
+    "text": "A lamp turns on in a dark room."
+  },
+  {
+    "id": "G503",
+    "text": "Furniture becomes visible as the surroundings brighten."
+  },
+  {
+    "id": "G504",
+    "text": "A hand turns a page while reading a book."
+  },
+  {
+    "id": "G505",
+    "text": "A new paragraph connects with an idea from the previous page."
+  },
+  {
+    "id": "G506",
+    "text": "Two friends resume a conversation after an interruption."
+  },
+  {
+    "id": "G507",
+    "text": "A familiar phrase restores the earlier topic."
+  },
+  {
+    "id": "G508",
+    "text": "A child builds an arrangement using differently colored blocks."
+  },
+  {
+    "id": "G509",
+    "text": "A pattern emerges from repeated placements of objects."
+  },
+  {
+    "id": "G510",
+    "text": "A traveler photographs a familiar street after rainfall."
+  },
+  {
+    "id": "G511",
+    "text": "Water on the pavement reflects the lights of nearby buildings."
+  },
+  {
+    "id": "E000",
+    "text": "Project Alba / camera calibration: approved reference code X955. This is the approved entry in the session ledger."
+  },
+  {
+    "id": "E001",
+    "text": "Project Alba / camera calibration: rejected reference code V958. This is the rejected entry in the session ledger."
+  },
+  {
+    "id": "E002",
+    "text": "Project Alba / camera calibration: old trial reference code X902. This is the old trial entry in the session ledger."
+  },
+  {
+    "id": "E003",
+    "text": "Project Alba / camera calibration: spare reference code Q921. This is the spare entry in the session ledger."
+  },
+  {
+    "id": "E004",
+    "text": "Project Alba / camera calibration: unconfirmed reference code R649. This is the unconfirmed entry in the session ledger."
+  },
+  {
+    "id": "E005",
+    "text": "Project Alba / camera calibration: draft reference code T352. This is the draft entry in the session ledger."
+  },
+  {
+    "id": "E010",
+    "text": "Project Birch / tile samples: approved reference code R957. This is the approved entry in the session ledger."
+  },
+  {
+    "id": "E011",
+    "text": "Project Birch / tile samples: rejected reference code V733. This is the rejected entry in the session ledger."
+  },
+  {
+    "id": "E012",
+    "text": "Project Birch / tile samples: old trial reference code W215. This is the old trial entry in the session ledger."
+  },
+  {
+    "id": "E013",
+    "text": "Project Birch / tile samples: spare reference code V364. This is the spare entry in the session ledger."
+  },
+  {
+    "id": "E014",
+    "text": "Project Birch / tile samples: unconfirmed reference code R600. This is the unconfirmed entry in the session ledger."
+  },
+  {
+    "id": "E015",
+    "text": "Project Birch / tile samples: draft reference code R590. This is the draft entry in the session ledger."
+  },
+  {
+    "id": "E020",
+    "text": "Project Cinder / archive scanning: approved reference code V259. This is the approved entry in the session ledger."
+  },
+  {
+    "id": "E021",
+    "text": "Project Cinder / archive scanning: rejected reference code X226. This is the rejected entry in the session ledger."
+  },
+  {
+    "id": "E022",
+    "text": "Project Cinder / archive scanning: old trial reference code R953. This is the old trial entry in the session ledger."
+  },
+  {
+    "id": "E023",
+    "text": "Project Cinder / archive scanning: spare reference code V412. This is the spare entry in the session ledger."
+  },
+  {
+    "id": "E024",
+    "text": "Project Cinder / archive scanning: unconfirmed reference code W646. This is the unconfirmed entry in the session ledger."
+  },
+  {
+    "id": "E025",
+    "text": "Project Cinder / archive scanning: draft reference code X157. This is the draft entry in the session ledger."
+  },
+  {
+    "id": "E030",
+    "text": "Project Dune / water pump: approved reference code T949. This is the approved entry in the session ledger."
+  },
+  {
+    "id": "E031",
+    "text": "Project Dune / water pump: rejected reference code X258. This is the rejected entry in the session ledger."
+  },
+  {
+    "id": "E032",
+    "text": "Project Dune / water pump: old trial reference code R155. This is the old trial entry in the session ledger."
+  },
+  {
+    "id": "E033",
+    "text": "Project Dune / water pump: spare reference code Q104. This is the spare entry in the session ledger."
+  },
+  {
+    "id": "E034",
+    "text": "Project Dune / water pump: unconfirmed reference code X709. This is the unconfirmed entry in the session ledger."
+  },
+  {
+    "id": "E035",
+    "text": "Project Dune / water pump: draft reference code V660. This is the draft entry in the session ledger."
+  },
+  {
+    "id": "E040",
+    "text": "Project Elm / plant lighting: approved reference code R974. This is the approved entry in the session ledger."
+  },
+  {
+    "id": "E041",
+    "text": "Project Elm / plant lighting: rejected reference code R810. This is the rejected entry in the session ledger."
+  },
+  {
+    "id": "E042",
+    "text": "Project Elm / plant lighting: old trial reference code V783. This is the old trial entry in the session ledger."
+  },
+  {
+    "id": "E043",
+    "text": "Project Elm / plant lighting: spare reference code Q766. This is the spare entry in the session ledger."
+  },
+  {
+    "id": "E044",
+    "text": "Project Elm / plant lighting: unconfirmed reference code W921. This is the unconfirmed entry in the session ledger."
+  },
+  {
+    "id": "E045",
+    "text": "Project Elm / plant lighting: draft reference code X568. This is the draft entry in the session ledger."
+  },
+  {
+    "id": "E050",
+    "text": "Project Frost / lens cleaning: approved reference code X714. This is the approved entry in the session ledger."
+  },
+  {
+    "id": "E051",
+    "text": "Project Frost / lens cleaning: rejected reference code T432. This is the rejected entry in the session ledger."
+  },
+  {
+    "id": "E052",
+    "text": "Project Frost / lens cleaning: old trial reference code X942. This is the old trial entry in the session ledger."
+  },
+  {
+    "id": "E053",
+    "text": "Project Frost / lens cleaning: spare reference code W259. This is the spare entry in the session ledger."
+  },
+  {
+    "id": "E054",
+    "text": "Project Frost / lens cleaning: unconfirmed reference code R842. This is the unconfirmed entry in the session ledger."
+  },
+  {
+    "id": "E055",
+    "text": "Project Frost / lens cleaning: draft reference code W622. This is the draft entry in the session ledger."
+  },
+  {
+    "id": "E060",
+    "text": "Project Grove / audio mixing: approved reference code W596. This is the approved entry in the session ledger."
+  },
+  {
+    "id": "E061",
+    "text": "Project Grove / audio mixing: rejected reference code W917. This is the rejected entry in the session ledger."
+  },
+  {
+    "id": "E062",
+    "text": "Project Grove / audio mixing: old trial reference code X210. This is the old trial entry in the session ledger."
+  },
+  {
+    "id": "E063",
+    "text": "Project Grove / audio mixing: spare reference code W366. This is the spare entry in the session ledger."
+  },
+  {
+    "id": "E064",
+    "text": "Project Grove / audio mixing: unconfirmed reference code R543. This is the unconfirmed entry in the session ledger."
+  },
+  {
+    "id": "E065",
+    "text": "Project Grove / audio mixing: draft reference code W453. This is the draft entry in the session ledger."
+  },
+  {
+    "id": "E070",
+    "text": "Project Harbor / door sensor: approved reference code R172. This is the approved entry in the session ledger."
+  },
+  {
+    "id": "E071",
+    "text": "Project Harbor / door sensor: rejected reference code W367. This is the rejected entry in the session ledger."
+  },
+  {
+    "id": "E072",
+    "text": "Project Harbor / door sensor: old trial reference code W350. This is the old trial entry in the session ledger."
+  },
+  {
+    "id": "E073",
+    "text": "Project Harbor / door sensor: spare reference code T323. This is the spare entry in the session ledger."
+  },
+  {
+    "id": "E074",
+    "text": "Project Harbor / door sensor: unconfirmed reference code R455. This is the unconfirmed entry in the session ledger."
+  },
+  {
+    "id": "E075",
+    "text": "Project Harbor / door sensor: draft reference code T751. This is the draft entry in the session ledger."
+  },
+  {
+    "id": "E080",
+    "text": "Project Indigo / invoice sorting: approved reference code X617. This is the approved entry in the session ledger."
+  },
+  {
+    "id": "E081",
+    "text": "Project Indigo / invoice sorting: rejected reference code V620. This is the rejected entry in the session ledger."
+  },
+  {
+    "id": "E082",
+    "text": "Project Indigo / invoice sorting: old trial reference code Q192. This is the old trial entry in the session ledger."
+  },
+  {
+    "id": "E083",
+    "text": "Project Indigo / invoice sorting: spare reference code Q802. This is the spare entry in the session ledger."
+  },
+  {
+    "id": "E084",
+    "text": "Project Indigo / invoice sorting: unconfirmed reference code W680. This is the unconfirmed entry in the session ledger."
+  },
+  {
+    "id": "E085",
+    "text": "Project Indigo / invoice sorting: draft reference code W303. This is the draft entry in the session ledger."
+  },
+  {
+    "id": "E090",
+    "text": "Project Juniper / motor timing: approved reference code V676. This is the approved entry in the session ledger."
+  },
+  {
+    "id": "E091",
+    "text": "Project Juniper / motor timing: rejected reference code V353. This is the rejected entry in the session ledger."
+  },
+  {
+    "id": "E092",
+    "text": "Project Juniper / motor timing: old trial reference code V229. This is the old trial entry in the session ledger."
+  },
+  {
+    "id": "E093",
+    "text": "Project Juniper / motor timing: spare reference code Q344. This is the spare entry in the session ledger."
+  },
+  {
+    "id": "E094",
+    "text": "Project Juniper / motor timing: unconfirmed reference code W723. This is the unconfirmed entry in the session ledger."
+  },
+  {
+    "id": "E095",
+    "text": "Project Juniper / motor timing: draft reference code W318. This is the draft entry in the session ledger."
+  },
+  {
+    "id": "E100",
+    "text": "Project Kestrel / fabric testing: approved reference code Q911. This is the approved entry in the session ledger."
+  },
+  {
+    "id": "E101",
+    "text": "Project Kestrel / fabric testing: rejected reference code V210. This is the rejected entry in the session ledger."
+  },
+  {
+    "id": "E102",
+    "text": "Project Kestrel / fabric testing: old trial reference code V292. This is the old trial entry in the session ledger."
+  },
+  {
+    "id": "E103",
+    "text": "Project Kestrel / fabric testing: spare reference code V677. This is the spare entry in the session ledger."
+  },
+  {
+    "id": "E104",
+    "text": "Project Kestrel / fabric testing: unconfirmed reference code T403. This is the unconfirmed entry in the session ledger."
+  },
+  {
+    "id": "E105",
+    "text": "Project Kestrel / fabric testing: draft reference code W859. This is the draft entry in the session ledger."
+  },
+  {
+    "id": "E110",
+    "text": "Project Lumen / thermal probe: approved reference code Q515. This is the approved entry in the session ledger."
+  },
+  {
+    "id": "E111",
+    "text": "Project Lumen / thermal probe: rejected reference code Q946. This is the rejected entry in the session ledger."
+  },
+  {
+    "id": "E112",
+    "text": "Project Lumen / thermal probe: old trial reference code Q950. This is the old trial entry in the session ledger."
+  },
+  {
+    "id": "E113",
+    "text": "Project Lumen / thermal probe: spare reference code R452. This is the spare entry in the session ledger."
+  },
+  {
+    "id": "E114",
+    "text": "Project Lumen / thermal probe: unconfirmed reference code V194. This is the unconfirmed entry in the session ledger."
+  },
+  {
+    "id": "E115",
+    "text": "Project Lumen / thermal probe: draft reference code Q771. This is the draft entry in the session ledger."
+  }
+]

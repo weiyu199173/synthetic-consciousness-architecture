@@ -1,0 +1,506 @@
+{
+  "Pdf269ca7": {
+    "case": 0,
+    "condition": "raw",
+    "answer": "X955",
+    "target": "E000",
+    "retrieved": [
+      "E000",
+      "E001",
+      "E040",
+      "E010",
+      "E005",
+      "E041"
+    ]
+  },
+  "Pef1a053a": {
+    "case": 0,
+    "condition": "static",
+    "answer": "X955",
+    "target": "E000",
+    "retrieved": [
+      "E000",
+      "E001",
+      "E030",
+      "E005",
+      "E002",
+      "E031"
+    ]
+  },
+  "P219e74a2": {
+    "case": 0,
+    "condition": "lite",
+    "answer": "X955",
+    "target": "E000",
+    "retrieved": [
+      "E000",
+      "E001",
+      "E040",
+      "E005",
+      "E002",
+      "E004"
+    ]
+  },
+  "P9e8d28be": {
+    "case": 1,
+    "condition": "raw",
+    "answer": "R957",
+    "target": "E010",
+    "retrieved": [
+      "E010",
+      "E040",
+      "E050",
+      "E020",
+      "E030",
+      "E060"
+    ]
+  },
+  "P93ea327d": {
+    "case": 1,
+    "condition": "static",
+    "answer": "R957",
+    "target": "E010",
+    "retrieved": [
+      "E010",
+      "E040",
+      "E042",
+      "E045",
+      "E041",
+      "E011"
+    ]
+  },
+  "P6e689cb3": {
+    "case": 1,
+    "condition": "lite",
+    "answer": "R957",
+    "target": "E010",
+    "retrieved": [
+      "E010",
+      "E040",
+      "E050",
+      "E042",
+      "E015",
+      "E012"
+    ]
+  },
+  "P8add6adf": {
+    "case": 2,
+    "condition": "raw",
+    "answer": "V259",
+    "target": "E020",
+    "retrieved": [
+      "E020",
+      "E025",
+      "E022",
+      "E023",
+      "E021",
+      "E070"
+    ]
+  },
+  "Pae44524d": {
+    "case": 2,
+    "condition": "static",
+    "answer": "V259",
+    "target": "E020",
+    "retrieved": [
+      "E020",
+      "E025",
+      "E022",
+      "E050",
+      "E021",
+      "E055"
+    ]
+  },
+  "P7b5b04d9": {
+    "case": 2,
+    "condition": "lite",
+    "answer": "V259",
+    "target": "E020",
+    "retrieved": [
+      "E020",
+      "E025",
+      "E022",
+      "E023",
+      "E021",
+      "E024"
+    ]
+  },
+  "Pdea53c32": {
+    "case": 3,
+    "condition": "raw",
+    "answer": "T949",
+    "target": "E030",
+    "retrieved": [
+      "E030",
+      "E035",
+      "E031",
+      "E034",
+      "E032",
+      "E033"
+    ]
+  },
+  "P77bb8441": {
+    "case": 3,
+    "condition": "static",
+    "answer": "T949",
+    "target": "E030",
+    "retrieved": [
+      "E030",
+      "E031",
+      "E035",
+      "E060",
+      "E032",
+      "E034"
+    ]
+  },
+  "P472334f2": {
+    "case": 3,
+    "condition": "lite",
+    "answer": "T949",
+    "target": "E030",
+    "retrieved": [
+      "E030",
+      "E035",
+      "E031",
+      "E032",
+      "E034",
+      "E033"
+    ]
+  },
+  "P1c80d531": {
+    "case": 4,
+    "condition": "raw",
+    "answer": "R974",
+    "target": "E040",
+    "retrieved": [
+      "E010",
+      "E040",
+      "E050",
+      "E020",
+      "E030",
+      "E060"
+    ]
+  },
+  "P7795bac6": {
+    "case": 4,
+    "condition": "static",
+    "answer": "R974",
+    "target": "E040",
+    "retrieved": [
+      "E070",
+      "E040",
+      "E042",
+      "E045",
+      "E072",
+      "E044"
+    ]
+  },
+  "Pac27cc8c": {
+    "case": 4,
+    "condition": "lite",
+    "answer": "R974",
+    "target": "E040",
+    "retrieved": [
+      "E010",
+      "E040",
+      "E050",
+      "E042",
+      "E045",
+      "E044"
+    ]
+  },
+  "Pece621d2": {
+    "case": 5,
+    "condition": "raw",
+    "answer": "X714",
+    "target": "E050",
+    "retrieved": [
+      "E050",
+      "E052",
+      "E055",
+      "E051",
+      "E054",
+      "E053"
+    ]
+  },
+  "P4a2d2a5c": {
+    "case": 5,
+    "condition": "static",
+    "answer": "X714",
+    "target": "E050",
+    "retrieved": [
+      "E050",
+      "E055",
+      "E052",
+      "E054",
+      "E051",
+      "E053"
+    ]
+  },
+  "Pcec38e3e": {
+    "case": 5,
+    "condition": "lite",
+    "answer": "X714",
+    "target": "E050",
+    "retrieved": [
+      "E050",
+      "E052",
+      "E055",
+      "E051",
+      "E054",
+      "E053"
+    ]
+  },
+  "P7d8089f3": {
+    "case": 6,
+    "condition": "raw",
+    "answer": "W596",
+    "target": "E060",
+    "retrieved": [
+      "E060",
+      "E010",
+      "E020",
+      "E040",
+      "E061",
+      "E030"
+    ]
+  },
+  "P069d4928": {
+    "case": 6,
+    "condition": "static",
+    "answer": "W596",
+    "target": "E060",
+    "retrieved": [
+      "E060",
+      "E090",
+      "E061",
+      "E092",
+      "E095",
+      "E064"
+    ]
+  },
+  "P2f1b2d13": {
+    "case": 6,
+    "condition": "lite",
+    "answer": "W596",
+    "target": "E060",
+    "retrieved": [
+      "E060",
+      "E010",
+      "E020",
+      "E061",
+      "E064",
+      "E065"
+    ]
+  },
+  "Pa3d23c0e": {
+    "case": 7,
+    "condition": "raw",
+    "answer": "R172",
+    "target": "E070",
+    "retrieved": [
+      "E010",
+      "E040",
+      "E050",
+      "E020",
+      "E030",
+      "E060"
+    ]
+  },
+  "P4cd491aa": {
+    "case": 7,
+    "condition": "static",
+    "answer": "R172",
+    "target": "E070",
+    "retrieved": [
+      "E070",
+      "E100",
+      "E071",
+      "E072",
+      "E075",
+      "E102"
+    ]
+  },
+  "Pd366b698": {
+    "case": 7,
+    "condition": "lite",
+    "answer": "R172",
+    "target": "E070",
+    "retrieved": [
+      "E010",
+      "E040",
+      "E050",
+      "E070",
+      "E100",
+      "E072"
+    ]
+  },
+  "P30fe4984": {
+    "case": 8,
+    "condition": "raw",
+    "answer": "X617",
+    "target": "E080",
+    "retrieved": [
+      "E080",
+      "E085",
+      "E081",
+      "E082",
+      "E084",
+      "E083"
+    ]
+  },
+  "Pf4956747": {
+    "case": 8,
+    "condition": "static",
+    "answer": "X617",
+    "target": "E080",
+    "retrieved": [
+      "E080",
+      "E085",
+      "E082",
+      "E081",
+      "E083",
+      "E084"
+    ]
+  },
+  "P857d7bbd": {
+    "case": 8,
+    "condition": "lite",
+    "answer": "X617",
+    "target": "E080",
+    "retrieved": [
+      "E080",
+      "E085",
+      "E081",
+      "E082",
+      "E083",
+      "E084"
+    ]
+  },
+  "Pe50377f1": {
+    "case": 9,
+    "condition": "raw",
+    "answer": "V676",
+    "target": "E090",
+    "retrieved": [
+      "E090",
+      "E091",
+      "E095",
+      "E040",
+      "E094",
+      "E093"
+    ]
+  },
+  "P56a6cda0": {
+    "case": 9,
+    "condition": "static",
+    "answer": "V676",
+    "target": "E090",
+    "retrieved": [
+      "E090",
+      "E000",
+      "E095",
+      "E001",
+      "E092",
+      "E091"
+    ]
+  },
+  "P4ae2d2a7": {
+    "case": 9,
+    "condition": "lite",
+    "answer": "V676",
+    "target": "E090",
+    "retrieved": [
+      "E090",
+      "E091",
+      "E095",
+      "E092",
+      "E094",
+      "E093"
+    ]
+  },
+  "Pd15501ad": {
+    "case": 10,
+    "condition": "raw",
+    "answer": "Q911",
+    "target": "E100",
+    "retrieved": [
+      "E010",
+      "E040",
+      "E050",
+      "E020",
+      "E030",
+      "E060"
+    ]
+  },
+  "Pd1fd40dd": {
+    "case": 10,
+    "condition": "static",
+    "answer": "Q911",
+    "target": "E100",
+    "retrieved": [
+      "E010",
+      "E100",
+      "E102",
+      "E105",
+      "E012",
+      "E101"
+    ]
+  },
+  "P28cef91f": {
+    "case": 10,
+    "condition": "lite",
+    "answer": "Q911",
+    "target": "E100",
+    "retrieved": [
+      "E010",
+      "E040",
+      "E050",
+      "E100",
+      "E105",
+      "E102"
+    ]
+  },
+  "P3a90c39c": {
+    "case": 11,
+    "condition": "raw",
+    "answer": "Q515",
+    "target": "E110",
+    "retrieved": [
+      "E112",
+      "E111",
+      "E115",
+      "E110",
+      "E114",
+      "E113"
+    ]
+  },
+  "P9a7ce50f": {
+    "case": 11,
+    "condition": "static",
+    "answer": "Q515",
+    "target": "E110",
+    "retrieved": [
+      "E110",
+      "E020",
+      "E111",
+      "E112",
+      "E114",
+      "E115"
+    ]
+  },
+  "P59ec9f8c": {
+    "case": 11,
+    "condition": "lite",
+    "answer": "Q515",
+    "target": "E110",
+    "retrieved": [
+      "E112",
+      "E111",
+      "E115",
+      "E114",
+      "E110",
+      "E113"
+    ]
+  }
+}

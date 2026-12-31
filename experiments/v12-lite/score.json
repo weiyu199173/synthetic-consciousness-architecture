@@ -1,0 +1,335 @@
+{
+  "raw": {
+    "n": 12,
+    "correct": 10,
+    "abstain": 2,
+    "wrong": 0,
+    "target_in_context": 10,
+    "unsupported": 0,
+    "ranks": [
+      1,
+      2,
+      1,
+      4,
+      1,
+      1,
+      1,
+      1,
+      1,
+      null,
+      1,
+      null
+    ],
+    "cases": [
+      {
+        "case": 1,
+        "packet": "P9e8d28be",
+        "correct": true,
+        "answer": "R957",
+        "source": "E010"
+      },
+      {
+        "case": 4,
+        "packet": "P1c80d531",
+        "correct": true,
+        "answer": "R974",
+        "source": "E040"
+      },
+      {
+        "case": 6,
+        "packet": "P7d8089f3",
+        "correct": true,
+        "answer": "W596",
+        "source": "E060"
+      },
+      {
+        "case": 11,
+        "packet": "P3a90c39c",
+        "correct": true,
+        "answer": "Q515",
+        "source": "E110"
+      },
+      {
+        "case": 8,
+        "packet": "P30fe4984",
+        "correct": true,
+        "answer": "X617",
+        "source": "E080"
+      },
+      {
+        "case": 3,
+        "packet": "Pdea53c32",
+        "correct": true,
+        "answer": "T949",
+        "source": "E030"
+      },
+      {
+        "case": 2,
+        "packet": "P8add6adf",
+        "correct": true,
+        "answer": "V259",
+        "source": "E020"
+      },
+      {
+        "case": 9,
+        "packet": "Pe50377f1",
+        "correct": true,
+        "answer": "V676",
+        "source": "E090"
+      },
+      {
+        "case": 0,
+        "packet": "Pdf269ca7",
+        "correct": true,
+        "answer": "X955",
+        "source": "E000"
+      },
+      {
+        "case": 10,
+        "packet": "Pd15501ad",
+        "correct": false,
+        "answer": "INSUFFICIENT",
+        "source": "-"
+      },
+      {
+        "case": 5,
+        "packet": "Pece621d2",
+        "correct": true,
+        "answer": "X714",
+        "source": "E050"
+      },
+      {
+        "case": 7,
+        "packet": "Pa3d23c0e",
+        "correct": false,
+        "answer": "INSUFFICIENT",
+        "source": "-"
+      }
+    ],
+    "mean_retrieval_ms": 1.82587925,
+    "median_retrieval_ms": 1.304507,
+    "mrr": 0.7291666666666666
+  },
+  "lite": {
+    "n": 12,
+    "correct": 12,
+    "abstain": 0,
+    "wrong": 0,
+    "target_in_context": 12,
+    "unsupported": 0,
+    "ranks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      4,
+      4,
+      5,
+      2,
+      1,
+      1,
+      1
+    ],
+    "cases": [
+      {
+        "case": 6,
+        "packet": "P2f1b2d13",
+        "correct": true,
+        "answer": "W596",
+        "source": "E060"
+      },
+      {
+        "case": 8,
+        "packet": "P857d7bbd",
+        "correct": true,
+        "answer": "X617",
+        "source": "E080"
+      },
+      {
+        "case": 2,
+        "packet": "P7b5b04d9",
+        "correct": true,
+        "answer": "V259",
+        "source": "E020"
+      },
+      {
+        "case": 9,
+        "packet": "P4ae2d2a7",
+        "correct": true,
+        "answer": "V676",
+        "source": "E090"
+      },
+      {
+        "case": 5,
+        "packet": "Pcec38e3e",
+        "correct": true,
+        "answer": "X714",
+        "source": "E050"
+      },
+      {
+        "case": 10,
+        "packet": "P28cef91f",
+        "correct": true,
+        "answer": "Q911",
+        "source": "E100"
+      },
+      {
+        "case": 7,
+        "packet": "Pd366b698",
+        "correct": true,
+        "answer": "R172",
+        "source": "E070"
+      },
+      {
+        "case": 11,
+        "packet": "P59ec9f8c",
+        "correct": true,
+        "answer": "Q515",
+        "source": "E110"
+      },
+      {
+        "case": 4,
+        "packet": "Pac27cc8c",
+        "correct": true,
+        "answer": "R974",
+        "source": "E040"
+      },
+      {
+        "case": 1,
+        "packet": "P6e689cb3",
+        "correct": true,
+        "answer": "R957",
+        "source": "E010"
+      },
+      {
+        "case": 3,
+        "packet": "P472334f2",
+        "correct": true,
+        "answer": "T949",
+        "source": "E030"
+      },
+      {
+        "case": 0,
+        "packet": "P219e74a2",
+        "correct": true,
+        "answer": "X955",
+        "source": "E000"
+      }
+    ],
+    "mean_retrieval_ms": 2.047745083333333,
+    "median_retrieval_ms": 2.1390105,
+    "mrr": 0.7666666666666666
+  },
+  "static": {
+    "n": 12,
+    "correct": 12,
+    "abstain": 0,
+    "wrong": 0,
+    "target_in_context": 12,
+    "unsupported": 0,
+    "ranks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "cases": [
+      {
+        "case": 1,
+        "packet": "P93ea327d",
+        "correct": true,
+        "answer": "R957",
+        "source": "E010"
+      },
+      {
+        "case": 11,
+        "packet": "P9a7ce50f",
+        "correct": true,
+        "answer": "Q515",
+        "source": "E110"
+      },
+      {
+        "case": 2,
+        "packet": "Pae44524d",
+        "correct": true,
+        "answer": "V259",
+        "source": "E020"
+      },
+      {
+        "case": 7,
+        "packet": "P4cd491aa",
+        "correct": true,
+        "answer": "R172",
+        "source": "E070"
+      },
+      {
+        "case": 3,
+        "packet": "P77bb8441",
+        "correct": true,
+        "answer": "T949",
+        "source": "E030"
+      },
+      {
+        "case": 5,
+        "packet": "P4a2d2a5c",
+        "correct": true,
+        "answer": "X714",
+        "source": "E050"
+      },
+      {
+        "case": 4,
+        "packet": "P7795bac6",
+        "correct": true,
+        "answer": "R974",
+        "source": "E040"
+      },
+      {
+        "case": 9,
+        "packet": "P56a6cda0",
+        "correct": true,
+        "answer": "V676",
+        "source": "E090"
+      },
+      {
+        "case": 6,
+        "packet": "P069d4928",
+        "correct": true,
+        "answer": "W596",
+        "source": "E060"
+      },
+      {
+        "case": 8,
+        "packet": "Pf4956747",
+        "correct": true,
+        "answer": "X617",
+        "source": "E080"
+      },
+      {
+        "case": 0,
+        "packet": "Pef1a053a",
+        "correct": true,
+        "answer": "X955",
+        "source": "E000"
+      },
+      {
+        "case": 10,
+        "packet": "Pd1fd40dd",
+        "correct": true,
+        "answer": "Q911",
+        "source": "E100"
+      }
+    ],
+    "mean_retrieval_ms": 0.4091379166666667,
+    "median_retrieval_ms": 0.243378,
+    "mrr": 0.9166666666666666
+  }
+}

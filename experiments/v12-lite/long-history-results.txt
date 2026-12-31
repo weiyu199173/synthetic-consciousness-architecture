@@ -1,0 +1,25 @@
+delay 0
+raw 11 / 12 MRR 0.746
+recent_static 12 / 12 MRR 0.85
+full_static_pool 12 / 12 MRR 0.85
+lite_noise_0_0 12 / 12 MRR 0.767
+lite_noise_0.06 96 / 96 MRR 0.767
+delay 4
+raw 11 / 12 MRR 0.746
+recent_static 10 / 12 MRR 0.736
+full_static_pool 12 / 12 MRR 0.836
+lite_noise_0_0 12 / 12 MRR 0.767
+lite_noise_0.06 96 / 96 MRR 0.767
+delay 16
+raw 11 / 12 MRR 0.746
+recent_static 10 / 12 MRR 0.688
+full_static_pool 12 / 12 MRR 0.774
+lite_noise_0_0 11 / 12 MRR 0.742
+lite_noise_0.06 88 / 96 MRR 0.743
+delay 64
+raw 11 / 12 MRR 0.746
+recent_static 11 / 12 MRR 0.621
+full_static_pool 10 / 12 MRR 0.736
+lite_noise_0_0 10 / 12 MRR 0.725
+lite_noise_0.06 83 / 96 MRR 0.731
+latent size float32 bytes 1536
