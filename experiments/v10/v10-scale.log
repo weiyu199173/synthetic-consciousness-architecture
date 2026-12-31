@@ -1,0 +1,9 @@
+bernoulli_tick 192_original {'N': 192, 'k': 0.035, 'quiet_mean': 0.4952083333333333, 'wide_mean': 0.0, 'longest_max': 112, 'median_episode': 26.0, 'episodes_ge100': 1, 'tail_active_mean': 24.333333333333332}
+bernoulli_tick 512_original {'N': 512, 'k': 0.035, 'quiet_mean': 0.8969999999999999, 'wide_mean': 0.0, 'longest_max': 22, 'median_episode': 4.0, 'episodes_ge100': 0, 'tail_active_mean': 0.08333333333333333}
+bernoulli_tick 512_scaled_inhibition {'N': 512, 'k': 0.013125000000000001, 'quiet_mean': 0.4959583333333333, 'wide_mean': 0.0, 'longest_max': 135, 'median_episode': 22.0, 'episodes_ge100': 1, 'tail_active_mean': 15.083333333333334}
+thermal_first_passage 192_original {'N': 192, 'k': 0.035, 'quiet_mean': 0.4860416666666667, 'wide_mean': 0.0, 'longest_max': 113, 'median_episode': 28.0, 'episodes_ge100': 5, 'tail_active_mean': 21.5}
+thermal_first_passage 512_original {'N': 512, 'k': 0.035, 'quiet_mean': 0.8978749999999999, 'wide_mean': 0.0, 'longest_max': 18, 'median_episode': 4.0, 'episodes_ge100': 0, 'tail_active_mean': 0.3333333333333333}
+thermal_first_passage 512_scaled_inhibition {'N': 512, 'k': 0.013125000000000001, 'quiet_mean': 0.5067083333333333, 'wide_mean': 0.0, 'longest_max': 96, 'median_episode': 21.0, 'episodes_ge100': 0, 'tail_active_mean': 14.25}
+clustered_branching 192_original {'N': 192, 'k': 0.035, 'quiet_mean': 0.6545, 'wide_mean': 0.0, 'longest_max': 146, 'median_episode': 31.0, 'episodes_ge100': 4, 'tail_active_mean': 35.666666666666664}
+clustered_branching 512_original {'N': 512, 'k': 0.035, 'quiet_mean': 0.9137916666666667, 'wide_mean': 0.0, 'longest_max': 28, 'median_episode': 5.0, 'episodes_ge100': 0, 'tail_active_mean': 2.1666666666666665}
+clustered_branching 512_scaled_inhibition {'N': 512, 'k': 0.013125000000000001, 'quiet_mean': 0.6575416666666666, 'wide_mean': 0.0, 'longest_max': 138, 'median_episode': 26.0, 'episodes_ge100': 5, 'tail_active_mean': 34.333333333333336}

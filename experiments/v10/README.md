@@ -1,0 +1,5 @@
+# V10 — dynamic memory observations only
+2027-01-01. 512 actual semantic memory vectors, 34 domains, five incremental experimental conditions and three stochastic event sources. Includes the fixed-varying strength, association, prototype and new observation comparisons; scale and update-rate controls; exact batch replay; 5000-tick no-input continuation; and 720 paired one-pulse traces.
+- [Full observation record](V10-OBSERVATIONS-20270101.md), [protocol](V10-PROTOCOL.md), [summary](v10-summary.csv), [full experiment data](v10-results.json), [pulse replay](v10-pulse-replay.json).
+- [Data ZIP](../../archives/sca-v10-data-20270101.zip) includes exact source, frozen inputs, data and manifest. [22 state checkpoints (split archive)](../../archives/v10-checkpoints-20270101/) include all 36 learned states plus selected checks; run its restore.py to reassemble/check ZIP, then extract here.
+- Reproducibility steps in the full observation record. The base archive is preserved without alteration; dynamic values are separate. Observations are numerical and no subjective-state meaning is assigned.

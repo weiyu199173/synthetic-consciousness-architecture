@@ -1,0 +1,284 @@
+{
+  "v10-state-bernoulli_tick-prototype.npz": {
+    "rows": [
+      {
+        "seed": 42001,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 23,
+        "raw_weighted": 19,
+        "learned_prototype_weighted": 20
+      },
+      {
+        "seed": 42002,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 19,
+        "learned_prototype_weighted": 20
+      },
+      {
+        "seed": 42003,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 23,
+        "raw_weighted": 20,
+        "learned_prototype_weighted": 19
+      },
+      {
+        "seed": 42004,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 19,
+        "learned_prototype_weighted": 20
+      },
+      {
+        "seed": 42005,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 19,
+        "learned_prototype_weighted": 20
+      },
+      {
+        "seed": 42006,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 19,
+        "learned_prototype_weighted": 20
+      },
+      {
+        "seed": 42007,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 19,
+        "learned_prototype_weighted": 20
+      },
+      {
+        "seed": 42008,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 23,
+        "raw_weighted": 20,
+        "learned_prototype_weighted": 19
+      },
+      {
+        "seed": 42009,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 23,
+        "raw_weighted": 19,
+        "learned_prototype_weighted": 20
+      },
+      {
+        "seed": 42010,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 19,
+        "learned_prototype_weighted": 19
+      },
+      {
+        "seed": 42011,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 19,
+        "learned_prototype_weighted": 20
+      },
+      {
+        "seed": 42012,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 20,
+        "learned_prototype_weighted": 20
+      }
+    ],
+    "mean": {
+      "raw_unweighted": 24.0,
+      "learned_prototype_unweighted": 23.666666666666668,
+      "raw_weighted": 19.25,
+      "learned_prototype_weighted": 19.75
+    }
+  },
+  "v10-state-clustered_branching-prototype.npz": {
+    "rows": [
+      {
+        "seed": 42001,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 20,
+        "learned_prototype_weighted": 20
+      },
+      {
+        "seed": 42002,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 20,
+        "learned_prototype_weighted": 20
+      },
+      {
+        "seed": 42003,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 23,
+        "raw_weighted": 20,
+        "learned_prototype_weighted": 19
+      },
+      {
+        "seed": 42004,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 20,
+        "learned_prototype_weighted": 20
+      },
+      {
+        "seed": 42005,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 20,
+        "learned_prototype_weighted": 20
+      },
+      {
+        "seed": 42006,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 20,
+        "learned_prototype_weighted": 20
+      },
+      {
+        "seed": 42007,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 20,
+        "learned_prototype_weighted": 20
+      },
+      {
+        "seed": 42008,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 20,
+        "learned_prototype_weighted": 20
+      },
+      {
+        "seed": 42009,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 21,
+        "learned_prototype_weighted": 20
+      },
+      {
+        "seed": 42010,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 19,
+        "learned_prototype_weighted": 20
+      },
+      {
+        "seed": 42011,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 20,
+        "learned_prototype_weighted": 20
+      },
+      {
+        "seed": 42012,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 20,
+        "learned_prototype_weighted": 20
+      }
+    ],
+    "mean": {
+      "raw_unweighted": 24.0,
+      "learned_prototype_unweighted": 23.916666666666668,
+      "raw_weighted": 20.0,
+      "learned_prototype_weighted": 19.916666666666668
+    }
+  },
+  "v10-state-thermal_first_passage-prototype.npz": {
+    "rows": [
+      {
+        "seed": 42001,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 19,
+        "learned_prototype_weighted": 20
+      },
+      {
+        "seed": 42002,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 19,
+        "learned_prototype_weighted": 19
+      },
+      {
+        "seed": 42003,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 23,
+        "raw_weighted": 20,
+        "learned_prototype_weighted": 20
+      },
+      {
+        "seed": 42004,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 19,
+        "learned_prototype_weighted": 20
+      },
+      {
+        "seed": 42005,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 19,
+        "learned_prototype_weighted": 20
+      },
+      {
+        "seed": 42006,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 19,
+        "learned_prototype_weighted": 20
+      },
+      {
+        "seed": 42007,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 19,
+        "learned_prototype_weighted": 20
+      },
+      {
+        "seed": 42008,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 20,
+        "learned_prototype_weighted": 18
+      },
+      {
+        "seed": 42009,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 23,
+        "raw_weighted": 19,
+        "learned_prototype_weighted": 19
+      },
+      {
+        "seed": 42010,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 23,
+        "raw_weighted": 19,
+        "learned_prototype_weighted": 19
+      },
+      {
+        "seed": 42011,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 19,
+        "learned_prototype_weighted": 20
+      },
+      {
+        "seed": 42012,
+        "raw_unweighted": 24,
+        "learned_prototype_unweighted": 24,
+        "raw_weighted": 20,
+        "learned_prototype_weighted": 19
+      }
+    ],
+    "mean": {
+      "raw_unweighted": 24.0,
+      "learned_prototype_unweighted": 23.75,
+      "raw_weighted": 19.25,
+      "learned_prototype_weighted": 19.5
+    }
+  }
+}

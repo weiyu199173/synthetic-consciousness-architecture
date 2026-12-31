@@ -1,0 +1,3 @@
+bernoulli_tick {'source': 'bernoulli_tick', 'full_result_exact': True, 'all_episode_records_exact': True, 'seeds_count': 12} elapsed 27.07082671499984
+thermal_first_passage {'source': 'thermal_first_passage', 'full_result_exact': True, 'all_episode_records_exact': True, 'seeds_count': 12} elapsed 34.55904850800016
+clustered_branching {'source': 'clustered_branching', 'full_result_exact': True, 'all_episode_records_exact': True, 'seeds_count': 12} elapsed 28.664778786999705

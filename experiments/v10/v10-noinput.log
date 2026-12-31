@@ -1,0 +1,12 @@
+v10-state-bernoulli_tick-prototype.npz True begin/end 12 12 quiet 0 switch 0 delta 1.8445111396592218e-08
+v10-state-bernoulli_tick-prototype.npz False begin/end 12 12 quiet 0 switch 0 delta 1.1102230246251565e-16
+v10-state-clustered_branching-prototype.npz True begin/end 3 3 quiet 0 switch 0 delta 4.996160714310083e-09
+v10-state-clustered_branching-prototype.npz False begin/end 3 3 quiet 0 switch 0 delta 1.942890293094024e-16
+v10-state-thermal_first_passage-prototype.npz True begin/end 11 12 quiet 0 switch 0 delta 6.16882489493098e-07
+v10-state-thermal_first_passage-prototype.npz False begin/end 11 11 quiet 0 switch 0 delta 2.7755575615628914e-17
+v10-state-bernoulli_tick-episodic.npz True begin/end 10 9 quiet 0 switch 0 delta 1.0105537684435006e-08
+v10-state-bernoulli_tick-episodic.npz False begin/end 10 10 quiet 0 switch 0 delta 1.3877787807814457e-16
+v10-state-clustered_branching-episodic.npz True begin/end 3 3 quiet 0 switch 0 delta 7.527510913207802e-09
+v10-state-clustered_branching-episodic.npz False begin/end 3 3 quiet 0 switch 0 delta 1.3877787807814457e-17
+v10-state-thermal_first_passage-episodic.npz True begin/end 8 8 quiet 0 switch 0 delta 3.6140159025144225e-08
+v10-state-thermal_first_passage-episodic.npz False begin/end 8 8 quiet 0 switch 0 delta 5.551115123125783e-17

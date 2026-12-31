@@ -1,0 +1,5632 @@
+[
+  {
+    "source_snapshot": "v10-state-bernoulli_tick-prototype.npz",
+    "seed": 42001,
+    "no_further_input": true,
+    "plasticity_continues": true,
+    "ticks": 5000,
+    "begin_count": 12,
+    "end_count": 12,
+    "quiet_ticks": 0,
+    "longest": 5000,
+    "active_end": true,
+    "ever_nodes": 12,
+    "dominant_switches": 0,
+    "final_delta": 1.8445111396592218e-08,
+    "raw_begin_end_active_overlap": 12,
+    "final_active_nodes": [
+      {
+        "id": 132,
+        "text": "Attention changes which features of a complex scene are noticed.",
+        "activation": 0.18637206352153715
+      },
+      {
+        "id": 143,
+        "text": "A visual illusion can reveal differences between perception and physical measurements.",
+        "activation": 0.2024431154741438
+      },
+      {
+        "id": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "activation": 0.19265387299298792
+      },
+      {
+        "id": 197,
+        "text": "A slowly drifting measurement stays close to its recent readings.",
+        "activation": 0.18671293059668614
+      },
+      {
+        "id": 316,
+        "text": "Depth cues help observers judge distances.",
+        "activation": 0.19956580452807818
+      },
+      {
+        "id": 318,
+        "text": "Attention can shift between objects in a scene.",
+        "activation": 0.21330537189408602
+      },
+      {
+        "id": 322,
+        "text": "A visual illusion can differ from the physical measurements of a scene.",
+        "activation": 0.21266023718728996
+      },
+      {
+        "id": 325,
+        "text": "A distant sign becomes clearer after focusing a camera.",
+        "activation": 0.20663684087781212
+      },
+      {
+        "id": 326,
+        "text": "A moving shadow indicates a changing relation between light and objects.",
+        "activation": 0.2174038103125751
+      },
+      {
+        "id": 432,
+        "text": "A sensor measures an aspect of the physical environment.",
+        "activation": 0.19986666947842138
+      },
+      {
+        "id": 433,
+        "text": "A distance sensor reports the position of a nearby obstacle.",
+        "activation": 0.23100989946505424
+      },
+      {
+        "id": 449,
+        "text": "A distance reading varies slightly while an object remains still.",
+        "activation": 0.2544181188649736
+      }
+    ],
+    "weight_change_mean_abs": 0.021714025222460534,
+    "changed_neighbor_fraction": 0.0737913486005089,
+    "trace": [
+      {
+        "t": 1,
+        "active_nodes": 12,
+        "max_activation": 0.25587343994035733,
+        "max_state_delta": 0.006986260609211779,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 101,
+        "active_nodes": 12,
+        "max_activation": 0.2557070043196662,
+        "max_state_delta": 0.00015017809599374154,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 201,
+        "active_nodes": 12,
+        "max_activation": 0.25558269240946824,
+        "max_state_delta": 0.005681508090568804,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 301,
+        "active_nodes": 12,
+        "max_activation": 0.25534779021321513,
+        "max_state_delta": 7.159978281832957e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 401,
+        "active_nodes": 12,
+        "max_activation": 0.2552049830807029,
+        "max_state_delta": 0.003988205290427108,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 501,
+        "active_nodes": 12,
+        "max_activation": 0.2550559055397753,
+        "max_state_delta": 9.2598252576237e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 601,
+        "active_nodes": 12,
+        "max_activation": 0.2549113971996762,
+        "max_state_delta": 1.4123386526954107e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 701,
+        "active_nodes": 12,
+        "max_activation": 0.25486000261970887,
+        "max_state_delta": 5.060421158720185e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 801,
+        "active_nodes": 12,
+        "max_activation": 0.2547355696502695,
+        "max_state_delta": 1.4066560833324304e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 901,
+        "active_nodes": 12,
+        "max_activation": 0.2546734253201101,
+        "max_state_delta": 6.900645472443512e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1001,
+        "active_nodes": 12,
+        "max_activation": 0.2545529400401446,
+        "max_state_delta": 9.641488986075059e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1101,
+        "active_nodes": 12,
+        "max_activation": 0.2545478702121366,
+        "max_state_delta": 6.7835303480257014e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1201,
+        "active_nodes": 12,
+        "max_activation": 0.254518982675793,
+        "max_state_delta": 2.9248200420356474e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1301,
+        "active_nodes": 12,
+        "max_activation": 0.2545005324517157,
+        "max_state_delta": 2.3404489934986117e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1401,
+        "active_nodes": 12,
+        "max_activation": 0.2544201913672407,
+        "max_state_delta": 2.077508625766833e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1501,
+        "active_nodes": 12,
+        "max_activation": 0.25441234124086776,
+        "max_state_delta": 3.37644497826195e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1601,
+        "active_nodes": 12,
+        "max_activation": 0.2544985076497265,
+        "max_state_delta": 4.039265662114655e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1701,
+        "active_nodes": 12,
+        "max_activation": 0.25447370638477307,
+        "max_state_delta": 3.0788975287077136e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1801,
+        "active_nodes": 12,
+        "max_activation": 0.25447551570057314,
+        "max_state_delta": 1.9739284373154753e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1901,
+        "active_nodes": 12,
+        "max_activation": 0.2544744049207154,
+        "max_state_delta": 1.4519348320307657e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2001,
+        "active_nodes": 12,
+        "max_activation": 0.2544734531547107,
+        "max_state_delta": 1.1311377879075213e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2101,
+        "active_nodes": 12,
+        "max_activation": 0.2544789322033409,
+        "max_state_delta": 1.2153367659473169e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2201,
+        "active_nodes": 12,
+        "max_activation": 0.25443031386633636,
+        "max_state_delta": 3.7209296618906373e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2301,
+        "active_nodes": 12,
+        "max_activation": 0.2544340923068156,
+        "max_state_delta": 3.7240131878640836e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2401,
+        "active_nodes": 12,
+        "max_activation": 0.2544295496292029,
+        "max_state_delta": 2.7282117611715506e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2501,
+        "active_nodes": 12,
+        "max_activation": 0.25442625496422117,
+        "max_state_delta": 2.065674235329773e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2601,
+        "active_nodes": 12,
+        "max_activation": 0.2544235497142129,
+        "max_state_delta": 1.605922946054661e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2701,
+        "active_nodes": 12,
+        "max_activation": 0.2544217608203392,
+        "max_state_delta": 1.273811791005497e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2801,
+        "active_nodes": 12,
+        "max_activation": 0.25442045447429074,
+        "max_state_delta": 1.0254406335868937e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2901,
+        "active_nodes": 12,
+        "max_activation": 0.25441950830714044,
+        "max_state_delta": 8.343850512321227e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3001,
+        "active_nodes": 12,
+        "max_activation": 0.2544188316148832,
+        "max_state_delta": 6.841511644289922e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3101,
+        "active_nodes": 12,
+        "max_activation": 0.254418356462509,
+        "max_state_delta": 5.640531123701775e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3201,
+        "active_nodes": 12,
+        "max_activation": 0.2544180316180098,
+        "max_state_delta": 4.6688257131222155e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3301,
+        "active_nodes": 12,
+        "max_activation": 0.2544178182885784,
+        "max_state_delta": 3.8757805578826243e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3401,
+        "active_nodes": 12,
+        "max_activation": 0.25441768705124207,
+        "max_state_delta": 3.224515812416673e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3501,
+        "active_nodes": 12,
+        "max_activation": 0.25441761559731546,
+        "max_state_delta": 2.6872898545304835e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3601,
+        "active_nodes": 12,
+        "max_activation": 0.2544175870474378,
+        "max_state_delta": 2.2426887555382358e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3701,
+        "active_nodes": 12,
+        "max_activation": 0.2544175886773378,
+        "max_state_delta": 1.8738490686898146e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3801,
+        "active_nodes": 12,
+        "max_activation": 0.2544176109458301,
+        "max_state_delta": 1.5672907559272087e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3901,
+        "active_nodes": 12,
+        "max_activation": 0.25441764674906153,
+        "max_state_delta": 1.3121199109178416e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4001,
+        "active_nodes": 12,
+        "max_activation": 0.25441769084631044,
+        "max_state_delta": 1.099462834663889e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4101,
+        "active_nodes": 12,
+        "max_activation": 0.25441773941706897,
+        "max_state_delta": 9.220501838436146e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4201,
+        "active_nodes": 12,
+        "max_activation": 0.25441778971922574,
+        "max_state_delta": 7.739023263897415e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4301,
+        "active_nodes": 12,
+        "max_activation": 0.25441783982542093,
+        "max_state_delta": 6.5008561533908e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4401,
+        "active_nodes": 12,
+        "max_activation": 0.25441788841999285,
+        "max_state_delta": 5.465201731447156e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4501,
+        "active_nodes": 12,
+        "max_activation": 0.2544179346429422,
+        "max_state_delta": 4.598262308419532e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4601,
+        "active_nodes": 12,
+        "max_activation": 0.2544179779703807,
+        "max_state_delta": 3.87200080609329e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4701,
+        "active_nodes": 12,
+        "max_activation": 0.25441801812327697,
+        "max_state_delta": 3.263132127007129e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4801,
+        "active_nodes": 12,
+        "max_activation": 0.2544180549981223,
+        "max_state_delta": 2.7522986972838837e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4901,
+        "active_nodes": 12,
+        "max_activation": 0.254418088614538,
+        "max_state_delta": 2.3233940202316283e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 5000,
+        "active_nodes": 12,
+        "max_activation": 0.2544181188649736,
+        "max_state_delta": 1.8445111396592218e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      }
+    ]
+  },
+  {
+    "source_snapshot": "v10-state-bernoulli_tick-prototype.npz",
+    "seed": 42001,
+    "no_further_input": true,
+    "plasticity_continues": false,
+    "ticks": 5000,
+    "begin_count": 12,
+    "end_count": 12,
+    "quiet_ticks": 0,
+    "longest": 5000,
+    "active_end": true,
+    "ever_nodes": 12,
+    "dominant_switches": 0,
+    "final_delta": 1.1102230246251565e-16,
+    "raw_begin_end_active_overlap": 12,
+    "final_active_nodes": [
+      {
+        "id": 132,
+        "text": "Attention changes which features of a complex scene are noticed.",
+        "activation": 0.18324907966114612
+      },
+      {
+        "id": 143,
+        "text": "A visual illusion can reveal differences between perception and physical measurements.",
+        "activation": 0.20289459114271952
+      },
+      {
+        "id": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "activation": 0.19172786531927757
+      },
+      {
+        "id": 197,
+        "text": "A slowly drifting measurement stays close to its recent readings.",
+        "activation": 0.1871374806121051
+      },
+      {
+        "id": 316,
+        "text": "Depth cues help observers judge distances.",
+        "activation": 0.20017011990796965
+      },
+      {
+        "id": 318,
+        "text": "Attention can shift between objects in a scene.",
+        "activation": 0.21364985147702664
+      },
+      {
+        "id": 322,
+        "text": "A visual illusion can differ from the physical measurements of a scene.",
+        "activation": 0.213678363541758
+      },
+      {
+        "id": 325,
+        "text": "A distant sign becomes clearer after focusing a camera.",
+        "activation": 0.20739296454199813
+      },
+      {
+        "id": 326,
+        "text": "A moving shadow indicates a changing relation between light and objects.",
+        "activation": 0.21967669155860672
+      },
+      {
+        "id": 432,
+        "text": "A sensor measures an aspect of the physical environment.",
+        "activation": 0.20094075255967797
+      },
+      {
+        "id": 433,
+        "text": "A distance sensor reports the position of a nearby obstacle.",
+        "activation": 0.2323018276124234
+      },
+      {
+        "id": 449,
+        "text": "A distance reading varies slightly while an object remains still.",
+        "activation": 0.25581502719733973
+      }
+    ],
+    "weight_change_mean_abs": 0.0,
+    "changed_neighbor_fraction": 0.0,
+    "trace": [
+      {
+        "t": 1,
+        "active_nodes": 12,
+        "max_activation": 0.25587343994035733,
+        "max_state_delta": 0.006986260609211779,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 101,
+        "active_nodes": 12,
+        "max_activation": 0.25582485539172184,
+        "max_state_delta": 1.709159231505497e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 201,
+        "active_nodes": 12,
+        "max_activation": 0.25581927856702846,
+        "max_state_delta": 5.156642457898597e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 301,
+        "active_nodes": 12,
+        "max_activation": 0.25581700163826226,
+        "max_state_delta": 2.8194115524182717e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 401,
+        "active_nodes": 12,
+        "max_activation": 0.255815988379669,
+        "max_state_delta": 1.5419747322747979e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 501,
+        "active_nodes": 12,
+        "max_activation": 0.2558155093274192,
+        "max_state_delta": 8.433320185935456e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 601,
+        "active_nodes": 12,
+        "max_activation": 0.2558152738195122,
+        "max_state_delta": 4.612199385606308e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 701,
+        "active_nodes": 12,
+        "max_activation": 0.2558151550733202,
+        "max_state_delta": 2.522339388050243e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 801,
+        "active_nodes": 12,
+        "max_activation": 0.25581509416932763,
+        "max_state_delta": 1.3793908584802672e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 901,
+        "active_nodes": 12,
+        "max_activation": 0.255815062548337,
+        "max_state_delta": 7.543324825887154e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1001,
+        "active_nodes": 12,
+        "max_activation": 0.2558150459775976,
+        "max_state_delta": 4.125083365169591e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1101,
+        "active_nodes": 12,
+        "max_activation": 0.2558150372288493,
+        "max_state_delta": 2.255792441729909e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1201,
+        "active_nodes": 12,
+        "max_activation": 0.2558150325810206,
+        "max_state_delta": 1.233568830416587e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1301,
+        "active_nodes": 12,
+        "max_activation": 0.25581503009864126,
+        "max_state_delta": 6.745687688991531e-10,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1401,
+        "active_nodes": 12,
+        "max_activation": 0.2558150287666378,
+        "max_state_delta": 3.688824870562435e-10,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1501,
+        "active_nodes": 12,
+        "max_activation": 0.2558150280489646,
+        "max_state_delta": 2.0172001569118692e-10,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1601,
+        "active_nodes": 12,
+        "max_activation": 0.2558150276608696,
+        "max_state_delta": 1.1030841517989387e-10,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1701,
+        "active_nodes": 12,
+        "max_activation": 0.25581502745030976,
+        "max_state_delta": 6.03208108462816e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1801,
+        "active_nodes": 12,
+        "max_activation": 0.25581502733573264,
+        "max_state_delta": 3.3202440796742394e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1901,
+        "active_nodes": 12,
+        "max_activation": 0.25581502727321775,
+        "max_state_delta": 1.898949053558141e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2001,
+        "active_nodes": 12,
+        "max_activation": 0.25581502723902577,
+        "max_state_delta": 1.0860437549276014e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2101,
+        "active_nodes": 12,
+        "max_activation": 0.25581502722028365,
+        "max_state_delta": 6.211156589053246e-12,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2201,
+        "active_nodes": 12,
+        "max_activation": 0.25581502720998917,
+        "max_state_delta": 3.5520753005613415e-12,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2301,
+        "active_nodes": 12,
+        "max_activation": 0.25581502720432453,
+        "max_state_delta": 2.03143057930788e-12,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2401,
+        "active_nodes": 12,
+        "max_activation": 0.255815027201202,
+        "max_state_delta": 1.1617512507555716e-12,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2501,
+        "active_nodes": 12,
+        "max_activation": 0.25581502719947824,
+        "max_state_delta": 6.643990912991171e-13,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2601,
+        "active_nodes": 12,
+        "max_activation": 0.2558150271985254,
+        "max_state_delta": 3.7997383017795983e-13,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2701,
+        "active_nodes": 12,
+        "max_activation": 0.2558150271979979,
+        "max_state_delta": 2.1731227928256658e-13,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2801,
+        "active_nodes": 12,
+        "max_activation": 0.25581502719770555,
+        "max_state_delta": 1.2426171203117065e-13,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2901,
+        "active_nodes": 12,
+        "max_activation": 0.2558150271975432,
+        "max_state_delta": 7.109590693943346e-14,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3001,
+        "active_nodes": 12,
+        "max_activation": 0.2558150271974531,
+        "max_state_delta": 4.0620284913472915e-14,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3101,
+        "active_nodes": 12,
+        "max_activation": 0.25581502719740307,
+        "max_state_delta": 2.32314167902814e-14,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3201,
+        "active_nodes": 12,
+        "max_activation": 0.255815027197375,
+        "max_state_delta": 1.326716514427062e-14,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3301,
+        "active_nodes": 12,
+        "max_activation": 0.25581502719735966,
+        "max_state_delta": 7.605027718682322e-15,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3401,
+        "active_nodes": 12,
+        "max_activation": 0.255815027197351,
+        "max_state_delta": 4.343747583845925e-15,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3501,
+        "active_nodes": 12,
+        "max_activation": 0.25581502719734606,
+        "max_state_delta": 2.42861286636753e-15,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3601,
+        "active_nodes": 12,
+        "max_activation": 0.25581502719734345,
+        "max_state_delta": 1.4016565685892601e-15,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3701,
+        "active_nodes": 12,
+        "max_activation": 0.2558150271973416,
+        "max_state_delta": 8.326672684688674e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3801,
+        "active_nodes": 12,
+        "max_activation": 0.25581502719734095,
+        "max_state_delta": 4.440892098500626e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3901,
+        "active_nodes": 12,
+        "max_activation": 0.2558150271973404,
+        "max_state_delta": 2.7755575615628914e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4001,
+        "active_nodes": 12,
+        "max_activation": 0.25581502719734023,
+        "max_state_delta": 1.6653345369377348e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4101,
+        "active_nodes": 12,
+        "max_activation": 0.2558150271973401,
+        "max_state_delta": 8.326672684688674e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4201,
+        "active_nodes": 12,
+        "max_activation": 0.25581502719734006,
+        "max_state_delta": 4.163336342344337e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4301,
+        "active_nodes": 12,
+        "max_activation": 0.25581502719734,
+        "max_state_delta": 5.551115123125783e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4401,
+        "active_nodes": 12,
+        "max_activation": 0.25581502719734,
+        "max_state_delta": 5.551115123125783e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4501,
+        "active_nodes": 12,
+        "max_activation": 0.25581502719733995,
+        "max_state_delta": 5.551115123125783e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4601,
+        "active_nodes": 12,
+        "max_activation": 0.25581502719733984,
+        "max_state_delta": 1.1102230246251565e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4701,
+        "active_nodes": 12,
+        "max_activation": 0.25581502719733984,
+        "max_state_delta": 5.551115123125783e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4801,
+        "active_nodes": 12,
+        "max_activation": 0.25581502719733984,
+        "max_state_delta": 5.551115123125783e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4901,
+        "active_nodes": 12,
+        "max_activation": 0.25581502719733984,
+        "max_state_delta": 1.1102230246251565e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 5000,
+        "active_nodes": 12,
+        "max_activation": 0.25581502719733973,
+        "max_state_delta": 1.1102230246251565e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      }
+    ]
+  },
+  {
+    "source_snapshot": "v10-state-clustered_branching-prototype.npz",
+    "seed": 42001,
+    "no_further_input": true,
+    "plasticity_continues": true,
+    "ticks": 5000,
+    "begin_count": 3,
+    "end_count": 3,
+    "quiet_ticks": 0,
+    "longest": 5000,
+    "active_end": true,
+    "ever_nodes": 3,
+    "dominant_switches": 0,
+    "final_delta": 4.996160714310083e-09,
+    "raw_begin_end_active_overlap": 3,
+    "final_active_nodes": [
+      {
+        "id": 326,
+        "text": "A moving shadow indicates a changing relation between light and objects.",
+        "activation": 0.19159663207057878
+      },
+      {
+        "id": 433,
+        "text": "A distance sensor reports the position of a nearby obstacle.",
+        "activation": 0.192614488684922
+      },
+      {
+        "id": 449,
+        "text": "A distance reading varies slightly while an object remains still.",
+        "activation": 0.22174891599172034
+      }
+    ],
+    "weight_change_mean_abs": 0.016387493862797434,
+    "changed_neighbor_fraction": 0.08969465648854962,
+    "trace": [
+      {
+        "t": 1,
+        "active_nodes": 3,
+        "max_activation": 0.22165037071293942,
+        "max_state_delta": 0.004078479408650165,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 101,
+        "active_nodes": 3,
+        "max_activation": 0.22169186924968268,
+        "max_state_delta": 0.004418531037324494,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 201,
+        "active_nodes": 3,
+        "max_activation": 0.22170979087217962,
+        "max_state_delta": 0.00793200516881623,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 301,
+        "active_nodes": 3,
+        "max_activation": 0.22249414435289666,
+        "max_state_delta": 4.012168460465482e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 401,
+        "active_nodes": 3,
+        "max_activation": 0.22227160474446783,
+        "max_state_delta": 0.006474627605912497,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 501,
+        "active_nodes": 3,
+        "max_activation": 0.22213010542867792,
+        "max_state_delta": 1.7212535404972917e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 601,
+        "active_nodes": 3,
+        "max_activation": 0.222092771598827,
+        "max_state_delta": 1.3000909764138147e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 701,
+        "active_nodes": 3,
+        "max_activation": 0.22197138679656922,
+        "max_state_delta": 0.0001418242365640171,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 801,
+        "active_nodes": 3,
+        "max_activation": 0.22188994009490148,
+        "max_state_delta": 0.00015724344642804866,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 901,
+        "active_nodes": 3,
+        "max_activation": 0.2218287508058296,
+        "max_state_delta": 4.20423597022046e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1001,
+        "active_nodes": 3,
+        "max_activation": 0.22180271446857888,
+        "max_state_delta": 7.610281494874194e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1101,
+        "active_nodes": 3,
+        "max_activation": 0.22177662256025182,
+        "max_state_delta": 5.863119972124298e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1201,
+        "active_nodes": 3,
+        "max_activation": 0.22175633858583493,
+        "max_state_delta": 4.5589181667943235e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1301,
+        "active_nodes": 3,
+        "max_activation": 0.22174084693974896,
+        "max_state_delta": 3.571599444959772e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1401,
+        "active_nodes": 3,
+        "max_activation": 0.22173882637833978,
+        "max_state_delta": 2.813603588044944e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1501,
+        "active_nodes": 3,
+        "max_activation": 0.22173125209954583,
+        "max_state_delta": 2.229668052189382e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1601,
+        "active_nodes": 3,
+        "max_activation": 0.2217259783354031,
+        "max_state_delta": 1.7730786496666928e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1701,
+        "active_nodes": 3,
+        "max_activation": 0.22172259389269977,
+        "max_state_delta": 1.4142664011146389e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1801,
+        "active_nodes": 3,
+        "max_activation": 0.22172069295452623,
+        "max_state_delta": 1.1309074199050695e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1901,
+        "active_nodes": 3,
+        "max_activation": 0.2217199308685285,
+        "max_state_delta": 9.062451751390421e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2001,
+        "active_nodes": 3,
+        "max_activation": 0.2217200243535968,
+        "max_state_delta": 7.369898925510543e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2101,
+        "active_nodes": 3,
+        "max_activation": 0.22172074419733706,
+        "max_state_delta": 6.120636607750973e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2201,
+        "active_nodes": 3,
+        "max_activation": 0.22172190720967802,
+        "max_state_delta": 5.091871470089271e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2301,
+        "active_nodes": 3,
+        "max_activation": 0.2217233687440001,
+        "max_state_delta": 4.242690341271782e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2401,
+        "active_nodes": 3,
+        "max_activation": 0.2217250160546891,
+        "max_state_delta": 3.5402191127242855e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2501,
+        "active_nodes": 3,
+        "max_activation": 0.22172676252672585,
+        "max_state_delta": 2.957944269313395e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2601,
+        "active_nodes": 3,
+        "max_activation": 0.22172854274054943,
+        "max_state_delta": 2.474406663316442e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2701,
+        "active_nodes": 3,
+        "max_activation": 0.2217303083048175,
+        "max_state_delta": 2.072180005988078e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2801,
+        "active_nodes": 3,
+        "max_activation": 0.22173202437610842,
+        "max_state_delta": 1.7370683760842276e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2901,
+        "active_nodes": 3,
+        "max_activation": 0.22173366678068412,
+        "max_state_delta": 1.4574730659161483e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3001,
+        "active_nodes": 3,
+        "max_activation": 0.2217352196554172,
+        "max_state_delta": 1.223890958787499e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3101,
+        "active_nodes": 3,
+        "max_activation": 0.22173667353047113,
+        "max_state_delta": 1.0285155339906371e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3201,
+        "active_nodes": 3,
+        "max_activation": 0.22173802378367638,
+        "max_state_delta": 8.649182864362004e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3301,
+        "active_nodes": 3,
+        "max_activation": 0.221739269404621,
+        "max_state_delta": 7.277933982557938e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3401,
+        "active_nodes": 3,
+        "max_activation": 0.22174041201460454,
+        "max_state_delta": 6.127523893145748e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3501,
+        "active_nodes": 3,
+        "max_activation": 0.2217414550963055,
+        "max_state_delta": 5.1615837638741e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3601,
+        "active_nodes": 3,
+        "max_activation": 0.22174240339408285,
+        "max_state_delta": 4.3499186939965906e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3701,
+        "active_nodes": 3,
+        "max_activation": 0.2217432624521449,
+        "max_state_delta": 3.667417589753308e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3801,
+        "active_nodes": 3,
+        "max_activation": 0.22174403826333303,
+        "max_state_delta": 3.093164925582759e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3901,
+        "active_nodes": 3,
+        "max_activation": 0.22174473700604955,
+        "max_state_delta": 2.6349352623411537e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4001,
+        "active_nodes": 3,
+        "max_activation": 0.22174536485089674,
+        "max_state_delta": 2.2681832308191208e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4101,
+        "active_nodes": 3,
+        "max_activation": 0.2217459278220422,
+        "max_state_delta": 1.9537335381458742e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4201,
+        "active_nodes": 3,
+        "max_activation": 0.22174643170116443,
+        "max_state_delta": 1.6839209637797836e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4301,
+        "active_nodes": 3,
+        "max_activation": 0.22174688196422554,
+        "max_state_delta": 1.4522382754678098e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4401,
+        "active_nodes": 3,
+        "max_activation": 0.22174728374326444,
+        "max_state_delta": 1.253155303138076e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4501,
+        "active_nodes": 3,
+        "max_activation": 0.22174764180700837,
+        "max_state_delta": 1.0819673247619566e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4601,
+        "active_nodes": 3,
+        "max_activation": 0.22174796055541096,
+        "max_state_delta": 9.346679014088366e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4701,
+        "active_nodes": 3,
+        "max_activation": 0.22174824402427312,
+        "max_state_delta": 8.078419475032739e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4801,
+        "active_nodes": 3,
+        "max_activation": 0.2217484958969655,
+        "max_state_delta": 6.985758110866769e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4901,
+        "active_nodes": 3,
+        "max_activation": 0.22174871952094588,
+        "max_state_delta": 6.0438145321750625e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 5000,
+        "active_nodes": 3,
+        "max_activation": 0.22174891599172034,
+        "max_state_delta": 4.996160714310083e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      }
+    ]
+  },
+  {
+    "source_snapshot": "v10-state-clustered_branching-prototype.npz",
+    "seed": 42001,
+    "no_further_input": true,
+    "plasticity_continues": false,
+    "ticks": 5000,
+    "begin_count": 3,
+    "end_count": 3,
+    "quiet_ticks": 0,
+    "longest": 5000,
+    "active_end": true,
+    "ever_nodes": 3,
+    "dominant_switches": 0,
+    "final_delta": 1.942890293094024e-16,
+    "raw_begin_end_active_overlap": 3,
+    "final_active_nodes": [
+      {
+        "id": 326,
+        "text": "A moving shadow indicates a changing relation between light and objects.",
+        "activation": 0.1838322357036657
+      },
+      {
+        "id": 433,
+        "text": "A distance sensor reports the position of a nearby obstacle.",
+        "activation": 0.1925373757714194
+      },
+      {
+        "id": 449,
+        "text": "A distance reading varies slightly while an object remains still.",
+        "activation": 0.22162649537390788
+      }
+    ],
+    "weight_change_mean_abs": 0.0,
+    "changed_neighbor_fraction": 0.0,
+    "trace": [
+      {
+        "t": 1,
+        "active_nodes": 3,
+        "max_activation": 0.22165037071293942,
+        "max_state_delta": 0.004078479408650165,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 101,
+        "active_nodes": 3,
+        "max_activation": 0.22163606829088237,
+        "max_state_delta": 1.3657208679934696e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 201,
+        "active_nodes": 3,
+        "max_activation": 0.22163099899089153,
+        "max_state_delta": 7.8895523829281e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 301,
+        "active_nodes": 3,
+        "max_activation": 0.22162874025107268,
+        "max_state_delta": 4.529166264810591e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 401,
+        "active_nodes": 3,
+        "max_activation": 0.2216276368424165,
+        "max_state_delta": 2.5974741080236896e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 501,
+        "active_nodes": 3,
+        "max_activation": 0.2216270826194955,
+        "max_state_delta": 1.4888980767735482e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 601,
+        "active_nodes": 3,
+        "max_activation": 0.2216268001135906,
+        "max_state_delta": 8.531292511326782e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 701,
+        "active_nodes": 3,
+        "max_activation": 0.2216266546467471,
+        "max_state_delta": 4.886883232801953e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 801,
+        "active_nodes": 3,
+        "max_activation": 0.22162657913832395,
+        "max_state_delta": 2.798608111920231e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 901,
+        "active_nodes": 3,
+        "max_activation": 0.221626539672799,
+        "max_state_delta": 1.602386534571565e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1001,
+        "active_nodes": 3,
+        "max_activation": 0.22162651891933377,
+        "max_state_delta": 9.173305573484392e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1101,
+        "active_nodes": 3,
+        "max_activation": 0.22162650794572697,
+        "max_state_delta": 5.250884949070667e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1201,
+        "active_nodes": 3,
+        "max_activation": 0.22162650211434287,
+        "max_state_delta": 3.005375726061743e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1301,
+        "active_nodes": 3,
+        "max_activation": 0.22162649900146802,
+        "max_state_delta": 1.72002051490594e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1401,
+        "active_nodes": 3,
+        "max_activation": 0.22162649733290057,
+        "max_state_delta": 9.843373893758667e-10,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1501,
+        "active_nodes": 3,
+        "max_activation": 0.22162649643514223,
+        "max_state_delta": 5.632940780486706e-10,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1601,
+        "active_nodes": 3,
+        "max_activation": 0.22162649595045106,
+        "max_state_delta": 3.2233787861102314e-10,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1701,
+        "active_nodes": 3,
+        "max_activation": 0.22162649568795006,
+        "max_state_delta": 1.844487063085154e-10,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1801,
+        "active_nodes": 3,
+        "max_activation": 0.22162649554537617,
+        "max_state_delta": 1.0554326856926366e-10,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1901,
+        "active_nodes": 3,
+        "max_activation": 0.22162649546773616,
+        "max_state_delta": 6.039180266981248e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2001,
+        "active_nodes": 3,
+        "max_activation": 0.22162649542535487,
+        "max_state_delta": 3.455567776367019e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2101,
+        "active_nodes": 3,
+        "max_activation": 0.22162649540216917,
+        "max_state_delta": 1.9772267156881185e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2201,
+        "active_nodes": 3,
+        "max_activation": 0.2216264953894593,
+        "max_state_delta": 1.1313269765445e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2301,
+        "active_nodes": 3,
+        "max_activation": 0.22162649538247894,
+        "max_state_delta": 6.473183100652591e-12,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2401,
+        "active_nodes": 3,
+        "max_activation": 0.22162649537863865,
+        "max_state_delta": 3.703787276876369e-12,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2501,
+        "active_nodes": 3,
+        "max_activation": 0.22162649537652263,
+        "max_state_delta": 2.119193709404499e-12,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2601,
+        "active_nodes": 3,
+        "max_activation": 0.22162649537535492,
+        "max_state_delta": 1.2125300763443647e-12,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2701,
+        "active_nodes": 3,
+        "max_activation": 0.22162649537470974,
+        "max_state_delta": 6.937644903004525e-13,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2801,
+        "active_nodes": 3,
+        "max_activation": 0.22162649537435264,
+        "max_state_delta": 3.969463646669169e-13,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2901,
+        "active_nodes": 3,
+        "max_activation": 0.22162649537415482,
+        "max_state_delta": 2.2709611968707577e-13,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3001,
+        "active_nodes": 3,
+        "max_activation": 0.22162649537404522,
+        "max_state_delta": 1.2995160503237457e-13,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3101,
+        "active_nodes": 3,
+        "max_activation": 0.2216264953739844,
+        "max_state_delta": 7.438494264988549e-14,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3201,
+        "active_nodes": 3,
+        "max_activation": 0.2216264953739505,
+        "max_state_delta": 4.2549297418759124e-14,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3301,
+        "active_nodes": 3,
+        "max_activation": 0.22162649537393167,
+        "max_state_delta": 2.4300006451483114e-14,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3401,
+        "active_nodes": 3,
+        "max_activation": 0.2216264953739211,
+        "max_state_delta": 1.3891665595622271e-14,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3501,
+        "active_nodes": 3,
+        "max_activation": 0.22162649537391524,
+        "max_state_delta": 7.979727989493313e-15,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3601,
+        "active_nodes": 3,
+        "max_activation": 0.22162649537391207,
+        "max_state_delta": 4.551914400963142e-15,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3701,
+        "active_nodes": 3,
+        "max_activation": 0.22162649537391022,
+        "max_state_delta": 2.609024107869118e-15,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3801,
+        "active_nodes": 3,
+        "max_activation": 0.22162649537390927,
+        "max_state_delta": 1.4988010832439613e-15,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3901,
+        "active_nodes": 3,
+        "max_activation": 0.2216264953739086,
+        "max_state_delta": 8.465450562766819e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4001,
+        "active_nodes": 3,
+        "max_activation": 0.22162649537390822,
+        "max_state_delta": 4.85722573273506e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4101,
+        "active_nodes": 3,
+        "max_activation": 0.2216264953739081,
+        "max_state_delta": 3.0531133177191805e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4201,
+        "active_nodes": 3,
+        "max_activation": 0.22162649537390797,
+        "max_state_delta": 1.3877787807814457e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4301,
+        "active_nodes": 3,
+        "max_activation": 0.22162649537390802,
+        "max_state_delta": 6.938893903907228e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4401,
+        "active_nodes": 3,
+        "max_activation": 0.22162649537390797,
+        "max_state_delta": 5.551115123125783e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4501,
+        "active_nodes": 3,
+        "max_activation": 0.22162649537390797,
+        "max_state_delta": 8.326672684688674e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4601,
+        "active_nodes": 3,
+        "max_activation": 0.22162649537390797,
+        "max_state_delta": 5.551115123125783e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4701,
+        "active_nodes": 3,
+        "max_activation": 0.22162649537390797,
+        "max_state_delta": 8.326672684688674e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4801,
+        "active_nodes": 3,
+        "max_activation": 0.22162649537390788,
+        "max_state_delta": 1.3877787807814457e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4901,
+        "active_nodes": 3,
+        "max_activation": 0.22162649537390802,
+        "max_state_delta": 1.1102230246251565e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 5000,
+        "active_nodes": 3,
+        "max_activation": 0.22162649537390788,
+        "max_state_delta": 1.942890293094024e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      }
+    ]
+  },
+  {
+    "source_snapshot": "v10-state-thermal_first_passage-prototype.npz",
+    "seed": 42001,
+    "no_further_input": true,
+    "plasticity_continues": true,
+    "ticks": 5000,
+    "begin_count": 11,
+    "end_count": 12,
+    "quiet_ticks": 0,
+    "longest": 5000,
+    "active_end": true,
+    "ever_nodes": 12,
+    "dominant_switches": 0,
+    "final_delta": 6.16882489493098e-07,
+    "raw_begin_end_active_overlap": 11,
+    "final_active_nodes": [
+      {
+        "id": 132,
+        "text": "Attention changes which features of a complex scene are noticed.",
+        "activation": 0.1812494399130328
+      },
+      {
+        "id": 143,
+        "text": "A visual illusion can reveal differences between perception and physical measurements.",
+        "activation": 0.19511507937553016
+      },
+      {
+        "id": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "activation": 0.20813141095116727
+      },
+      {
+        "id": 197,
+        "text": "A slowly drifting measurement stays close to its recent readings.",
+        "activation": 0.19422767866961144
+      },
+      {
+        "id": 227,
+        "text": "Increasing a small stimulus crosses a threshold and changes the observed response.",
+        "activation": 0.18180469154044135
+      },
+      {
+        "id": 318,
+        "text": "Attention can shift between objects in a scene.",
+        "activation": 0.1937216699552499
+      },
+      {
+        "id": 322,
+        "text": "A visual illusion can differ from the physical measurements of a scene.",
+        "activation": 0.1804721883503566
+      },
+      {
+        "id": 325,
+        "text": "A distant sign becomes clearer after focusing a camera.",
+        "activation": 0.2043734656162431
+      },
+      {
+        "id": 326,
+        "text": "A moving shadow indicates a changing relation between light and objects.",
+        "activation": 0.19516071206452842
+      },
+      {
+        "id": 432,
+        "text": "A sensor measures an aspect of the physical environment.",
+        "activation": 0.1829325434057006
+      },
+      {
+        "id": 433,
+        "text": "A distance sensor reports the position of a nearby obstacle.",
+        "activation": 0.21809204260182724
+      },
+      {
+        "id": 449,
+        "text": "A distance reading varies slightly while an object remains still.",
+        "activation": 0.24989756468267094
+      }
+    ],
+    "weight_change_mean_abs": 0.02186969420230819,
+    "changed_neighbor_fraction": 0.07283715012722647,
+    "trace": [
+      {
+        "t": 1,
+        "active_nodes": 11,
+        "max_activation": 0.25121413114180025,
+        "max_state_delta": 5.995634244738979e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 101,
+        "active_nodes": 11,
+        "max_activation": 0.25108686699717025,
+        "max_state_delta": 9.206645585763118e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 201,
+        "active_nodes": 11,
+        "max_activation": 0.2509304429767678,
+        "max_state_delta": 0.005448171512477451,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 301,
+        "active_nodes": 12,
+        "max_activation": 0.25076511400469964,
+        "max_state_delta": 0.0017763270139467824,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 401,
+        "active_nodes": 12,
+        "max_activation": 0.2506525748299453,
+        "max_state_delta": 7.094397311058209e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 501,
+        "active_nodes": 12,
+        "max_activation": 0.2505642588406215,
+        "max_state_delta": 5.427625076631637e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 601,
+        "active_nodes": 12,
+        "max_activation": 0.25044280691299414,
+        "max_state_delta": 1.1957919360316982e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 701,
+        "active_nodes": 12,
+        "max_activation": 0.25041566178485314,
+        "max_state_delta": 0.004352395227861988,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 801,
+        "active_nodes": 12,
+        "max_activation": 0.2503543398877065,
+        "max_state_delta": 2.7673402749894827e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 901,
+        "active_nodes": 12,
+        "max_activation": 0.2503102227434755,
+        "max_state_delta": 2.612986508762627e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1001,
+        "active_nodes": 12,
+        "max_activation": 0.2502819214119409,
+        "max_state_delta": 2.4518317030264303e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1101,
+        "active_nodes": 12,
+        "max_activation": 0.2502624251436014,
+        "max_state_delta": 1.613154280058482e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1201,
+        "active_nodes": 12,
+        "max_activation": 0.25024742684516843,
+        "max_state_delta": 1.311922425639711e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1301,
+        "active_nodes": 12,
+        "max_activation": 0.25023621371632576,
+        "max_state_delta": 1.1275757770268235e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1401,
+        "active_nodes": 12,
+        "max_activation": 0.2502279827657643,
+        "max_state_delta": 9.920004067562327e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1501,
+        "active_nodes": 12,
+        "max_activation": 0.25020477387433077,
+        "max_state_delta": 3.8390635238898935e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1601,
+        "active_nodes": 12,
+        "max_activation": 0.250202775192667,
+        "max_state_delta": 8.602591297333928e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1701,
+        "active_nodes": 12,
+        "max_activation": 0.25015911945339864,
+        "max_state_delta": 9.923714916815207e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1801,
+        "active_nodes": 12,
+        "max_activation": 0.25014990695999995,
+        "max_state_delta": 7.129443924572265e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1901,
+        "active_nodes": 12,
+        "max_activation": 0.25014348714337636,
+        "max_state_delta": 5.299817263590412e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2001,
+        "active_nodes": 12,
+        "max_activation": 0.2501388265487857,
+        "max_state_delta": 4.0640920790230295e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2101,
+        "active_nodes": 12,
+        "max_activation": 0.250135453172106,
+        "max_state_delta": 3.1853495381373165e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2201,
+        "active_nodes": 12,
+        "max_activation": 0.25013260030587586,
+        "max_state_delta": 2.5973422034392124e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2301,
+        "active_nodes": 12,
+        "max_activation": 0.25012965451515234,
+        "max_state_delta": 2.070588965952247e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2401,
+        "active_nodes": 12,
+        "max_activation": 0.25012769404861,
+        "max_state_delta": 1.675774754170134e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2501,
+        "active_nodes": 12,
+        "max_activation": 0.25012625807632494,
+        "max_state_delta": 1.3637458298326743e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2601,
+        "active_nodes": 12,
+        "max_activation": 0.25012520040806485,
+        "max_state_delta": 1.1142320495982627e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2701,
+        "active_nodes": 12,
+        "max_activation": 0.2501244259144262,
+        "max_state_delta": 9.131694493763609e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2801,
+        "active_nodes": 12,
+        "max_activation": 0.25010625610760423,
+        "max_state_delta": 7.239738721576128e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2901,
+        "active_nodes": 12,
+        "max_activation": 0.2501048807952549,
+        "max_state_delta": 6.098613530430841e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3001,
+        "active_nodes": 12,
+        "max_activation": 0.25010327161532053,
+        "max_state_delta": 5.040039980502842e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3101,
+        "active_nodes": 12,
+        "max_activation": 0.2501020900228248,
+        "max_state_delta": 4.170520478546935e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3201,
+        "active_nodes": 12,
+        "max_activation": 0.2501011893903369,
+        "max_state_delta": 3.4566985455952715e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3301,
+        "active_nodes": 12,
+        "max_activation": 0.2499894424012267,
+        "max_state_delta": 1.2247034164525328e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3401,
+        "active_nodes": 12,
+        "max_activation": 0.2499876566964876,
+        "max_state_delta": 6.366988757847136e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3501,
+        "active_nodes": 12,
+        "max_activation": 0.249973639424236,
+        "max_state_delta": 4.447994317494097e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3601,
+        "active_nodes": 12,
+        "max_activation": 0.24996265682854854,
+        "max_state_delta": 3.3862836300718735e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3701,
+        "active_nodes": 12,
+        "max_activation": 0.24995371370735037,
+        "max_state_delta": 2.7023262863523634e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3801,
+        "active_nodes": 12,
+        "max_activation": 0.2499462835844651,
+        "max_state_delta": 2.20841812727246e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3901,
+        "active_nodes": 12,
+        "max_activation": 0.24994004470192174,
+        "max_state_delta": 1.8263833991422063e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4001,
+        "active_nodes": 12,
+        "max_activation": 0.24993477359441257,
+        "max_state_delta": 1.5198924296494498e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4101,
+        "active_nodes": 12,
+        "max_activation": 0.2499303019186991,
+        "max_state_delta": 0.0016111754211527302,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4201,
+        "active_nodes": 12,
+        "max_activation": 0.249901915798224,
+        "max_state_delta": 1.0777389366500856e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4301,
+        "active_nodes": 12,
+        "max_activation": 0.2498964559301423,
+        "max_state_delta": 9.016874467221436e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4401,
+        "active_nodes": 12,
+        "max_activation": 0.24989192892599557,
+        "max_state_delta": 7.573544117817077e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4501,
+        "active_nodes": 12,
+        "max_activation": 0.24988812573741292,
+        "max_state_delta": 6.371760211537625e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4601,
+        "active_nodes": 12,
+        "max_activation": 0.24988491251047526,
+        "max_state_delta": 5.367624639207591e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4701,
+        "active_nodes": 12,
+        "max_activation": 0.24988218690684377,
+        "max_state_delta": 4.5267202325449674e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4801,
+        "active_nodes": 12,
+        "max_activation": 0.24990008491624535,
+        "max_state_delta": 6.322014599997872e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4901,
+        "active_nodes": 12,
+        "max_activation": 0.24989807448542767,
+        "max_state_delta": 1.0202630435773852e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 5000,
+        "active_nodes": 12,
+        "max_activation": 0.24989756468267094,
+        "max_state_delta": 6.16882489493098e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      }
+    ]
+  },
+  {
+    "source_snapshot": "v10-state-thermal_first_passage-prototype.npz",
+    "seed": 42001,
+    "no_further_input": true,
+    "plasticity_continues": false,
+    "ticks": 5000,
+    "begin_count": 11,
+    "end_count": 11,
+    "quiet_ticks": 0,
+    "longest": 5000,
+    "active_end": true,
+    "ever_nodes": 11,
+    "dominant_switches": 0,
+    "final_delta": 2.7755575615628914e-17,
+    "raw_begin_end_active_overlap": 11,
+    "final_active_nodes": [
+      {
+        "id": 132,
+        "text": "Attention changes which features of a complex scene are noticed.",
+        "activation": 0.18182405272836105
+      },
+      {
+        "id": 143,
+        "text": "A visual illusion can reveal differences between perception and physical measurements.",
+        "activation": 0.19584168313749026
+      },
+      {
+        "id": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "activation": 0.20731604637963713
+      },
+      {
+        "id": 197,
+        "text": "A slowly drifting measurement stays close to its recent readings.",
+        "activation": 0.19437540841350656
+      },
+      {
+        "id": 227,
+        "text": "Increasing a small stimulus crosses a threshold and changes the observed response.",
+        "activation": 0.18161208901210393
+      },
+      {
+        "id": 318,
+        "text": "Attention can shift between objects in a scene.",
+        "activation": 0.19477750744811406
+      },
+      {
+        "id": 322,
+        "text": "A visual illusion can differ from the physical measurements of a scene.",
+        "activation": 0.18503006383650203
+      },
+      {
+        "id": 325,
+        "text": "A distant sign becomes clearer after focusing a camera.",
+        "activation": 0.20621079414822688
+      },
+      {
+        "id": 326,
+        "text": "A moving shadow indicates a changing relation between light and objects.",
+        "activation": 0.19743828487856585
+      },
+      {
+        "id": 433,
+        "text": "A distance sensor reports the position of a nearby obstacle.",
+        "activation": 0.21902261264300033
+      },
+      {
+        "id": 449,
+        "text": "A distance reading varies slightly while an object remains still.",
+        "activation": 0.25120760376127993
+      }
+    ],
+    "weight_change_mean_abs": 0.0,
+    "changed_neighbor_fraction": 0.0,
+    "trace": [
+      {
+        "t": 1,
+        "active_nodes": 11,
+        "max_activation": 0.25121413114180025,
+        "max_state_delta": 5.995634244738979e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 101,
+        "active_nodes": 11,
+        "max_activation": 0.25121394943895786,
+        "max_state_delta": 1.3083966924898327e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 201,
+        "active_nodes": 11,
+        "max_activation": 0.2512105169735534,
+        "max_state_delta": 5.548404376359839e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 301,
+        "active_nodes": 11,
+        "max_activation": 0.25120899531631274,
+        "max_state_delta": 2.932040845810002e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 401,
+        "active_nodes": 11,
+        "max_activation": 0.25120828677471857,
+        "max_state_delta": 1.6819189620209674e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 501,
+        "active_nodes": 11,
+        "max_activation": 0.25120794553364434,
+        "max_state_delta": 9.636761938436322e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 601,
+        "active_nodes": 11,
+        "max_activation": 0.2512077773513009,
+        "max_state_delta": 5.517988560521658e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 701,
+        "active_nodes": 11,
+        "max_activation": 0.25120769301988194,
+        "max_state_delta": 3.1583540643920216e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 801,
+        "active_nodes": 11,
+        "max_activation": 0.25120765014374147,
+        "max_state_delta": 1.8072887325581988e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 901,
+        "active_nodes": 11,
+        "max_activation": 0.25120762808764924,
+        "max_state_delta": 1.0339855055496727e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1001,
+        "active_nodes": 11,
+        "max_activation": 0.2512076166251812,
+        "max_state_delta": 5.914843226317856e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1101,
+        "active_nodes": 11,
+        "max_activation": 0.251207610613938,
+        "max_state_delta": 3.383208588281228e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1201,
+        "active_nodes": 11,
+        "max_activation": 0.25120760743580506,
+        "max_state_delta": 1.9350030744380575e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1301,
+        "active_nodes": 11,
+        "max_activation": 0.2512076057432604,
+        "max_state_delta": 1.1066481897525904e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1401,
+        "active_nodes": 11,
+        "max_activation": 0.25120760483597143,
+        "max_state_delta": 6.32875446493486e-10,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1501,
+        "active_nodes": 11,
+        "max_activation": 0.2512076043467592,
+        "max_state_delta": 3.619194666182324e-10,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1601,
+        "active_nodes": 11,
+        "max_activation": 0.2512076040815854,
+        "max_state_delta": 2.0696359903649153e-10,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1701,
+        "active_nodes": 11,
+        "max_activation": 0.25120760393717184,
+        "max_state_delta": 1.1834955238043676e-10,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1801,
+        "active_nodes": 11,
+        "max_activation": 0.2512076038581929,
+        "max_state_delta": 6.767553184516828e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1901,
+        "active_nodes": 11,
+        "max_activation": 0.2512076038148369,
+        "max_state_delta": 3.869822517987842e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2001,
+        "active_nodes": 11,
+        "max_activation": 0.25120760379095614,
+        "max_state_delta": 2.2128174292923575e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2101,
+        "active_nodes": 11,
+        "max_activation": 0.251207603777763,
+        "max_state_delta": 1.2653045278199215e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2201,
+        "active_nodes": 11,
+        "max_activation": 0.25120760377045476,
+        "max_state_delta": 7.235129162452836e-12,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2301,
+        "active_nodes": 11,
+        "max_activation": 0.2512076037663967,
+        "max_state_delta": 4.137065690024144e-12,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2401,
+        "active_nodes": 11,
+        "max_activation": 0.25120760376413825,
+        "max_state_delta": 2.3655799541444367e-12,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2501,
+        "active_nodes": 11,
+        "max_activation": 0.25120760376287926,
+        "max_state_delta": 1.352598588688636e-12,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2601,
+        "active_nodes": 11,
+        "max_activation": 0.251207603762176,
+        "max_state_delta": 7.734091145294997e-13,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2701,
+        "active_nodes": 11,
+        "max_activation": 0.25120760376178275,
+        "max_state_delta": 4.4228509743504674e-13,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2801,
+        "active_nodes": 11,
+        "max_activation": 0.25120760376156237,
+        "max_state_delta": 2.5282553828276377e-13,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2901,
+        "active_nodes": 11,
+        "max_activation": 0.2512076037614388,
+        "max_state_delta": 1.4459267116961882e-13,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3001,
+        "active_nodes": 11,
+        "max_activation": 0.2512076037613693,
+        "max_state_delta": 8.266998197115072e-14,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3101,
+        "active_nodes": 11,
+        "max_activation": 0.25120760376133033,
+        "max_state_delta": 4.7226111909992596e-14,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3201,
+        "active_nodes": 11,
+        "max_activation": 0.25120760376130846,
+        "max_state_delta": 2.7033930649622562e-14,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3301,
+        "active_nodes": 11,
+        "max_activation": 0.2512076037612961,
+        "max_state_delta": 1.544597783009749e-14,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3401,
+        "active_nodes": 11,
+        "max_activation": 0.2512076037612891,
+        "max_state_delta": 8.854028621385623e-15,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3501,
+        "active_nodes": 11,
+        "max_activation": 0.25120760376128537,
+        "max_state_delta": 5.079270337660091e-15,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3601,
+        "active_nodes": 11,
+        "max_activation": 0.251207603761283,
+        "max_state_delta": 2.8449465006019636e-15,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3701,
+        "active_nodes": 11,
+        "max_activation": 0.2512076037612817,
+        "max_state_delta": 1.7069679003611782e-15,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3801,
+        "active_nodes": 11,
+        "max_activation": 0.25120760376128076,
+        "max_state_delta": 9.43689570931383e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3901,
+        "active_nodes": 11,
+        "max_activation": 0.2512076037612804,
+        "max_state_delta": 5.967448757360216e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4001,
+        "active_nodes": 11,
+        "max_activation": 0.2512076037612804,
+        "max_state_delta": 3.0531133177191805e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4101,
+        "active_nodes": 11,
+        "max_activation": 0.25120760376128015,
+        "max_state_delta": 1.6653345369377348e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4201,
+        "active_nodes": 11,
+        "max_activation": 0.25120760376128015,
+        "max_state_delta": 1.249000902703301e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4301,
+        "active_nodes": 11,
+        "max_activation": 0.25120760376128004,
+        "max_state_delta": 1.1102230246251565e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4401,
+        "active_nodes": 11,
+        "max_activation": 0.25120760376128,
+        "max_state_delta": 8.326672684688674e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4501,
+        "active_nodes": 11,
+        "max_activation": 0.25120760376127993,
+        "max_state_delta": 1.1102230246251565e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4601,
+        "active_nodes": 11,
+        "max_activation": 0.25120760376127993,
+        "max_state_delta": 1.1102230246251565e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4701,
+        "active_nodes": 11,
+        "max_activation": 0.25120760376127993,
+        "max_state_delta": 1.3877787807814457e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4801,
+        "active_nodes": 11,
+        "max_activation": 0.25120760376127993,
+        "max_state_delta": 2.7755575615628914e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4901,
+        "active_nodes": 11,
+        "max_activation": 0.25120760376127993,
+        "max_state_delta": 1.3877787807814457e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 5000,
+        "active_nodes": 11,
+        "max_activation": 0.25120760376127993,
+        "max_state_delta": 2.7755575615628914e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      }
+    ]
+  },
+  {
+    "source_snapshot": "v10-state-bernoulli_tick-episodic.npz",
+    "seed": 42001,
+    "no_further_input": true,
+    "plasticity_continues": true,
+    "ticks": 5000,
+    "begin_count": 10,
+    "end_count": 9,
+    "quiet_ticks": 0,
+    "longest": 5000,
+    "active_end": true,
+    "ever_nodes": 10,
+    "dominant_switches": 0,
+    "final_delta": 1.0105537684435006e-08,
+    "raw_begin_end_active_overlap": 9,
+    "final_active_nodes": [
+      {
+        "id": 132,
+        "text": "Attention changes which features of a complex scene are noticed.",
+        "activation": 0.18506375441312928
+      },
+      {
+        "id": 143,
+        "text": "A visual illusion can reveal differences between perception and physical measurements.",
+        "activation": 0.20316341508650168
+      },
+      {
+        "id": 197,
+        "text": "A slowly drifting measurement stays close to its recent readings.",
+        "activation": 0.18173489784089206
+      },
+      {
+        "id": 318,
+        "text": "Attention can shift between objects in a scene.",
+        "activation": 0.21290609750488712
+      },
+      {
+        "id": 322,
+        "text": "A visual illusion can differ from the physical measurements of a scene.",
+        "activation": 0.21394253994102666
+      },
+      {
+        "id": 325,
+        "text": "A distant sign becomes clearer after focusing a camera.",
+        "activation": 0.22364058600851452
+      },
+      {
+        "id": 326,
+        "text": "A moving shadow indicates a changing relation between light and objects.",
+        "activation": 0.23055545217209417
+      },
+      {
+        "id": 433,
+        "text": "A distance sensor reports the position of a nearby obstacle.",
+        "activation": 0.2371353864777121
+      },
+      {
+        "id": 449,
+        "text": "A distance reading varies slightly while an object remains still.",
+        "activation": 0.25726272687275176
+      }
+    ],
+    "weight_change_mean_abs": 0.020922618152475897,
+    "changed_neighbor_fraction": 0.08110687022900763,
+    "trace": [
+      {
+        "t": 1,
+        "active_nodes": 10,
+        "max_activation": 0.25848310032041744,
+        "max_state_delta": 0.006028502569000026,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 101,
+        "active_nodes": 10,
+        "max_activation": 0.25823030279650216,
+        "max_state_delta": 0.00045942723460112855,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 201,
+        "active_nodes": 10,
+        "max_activation": 0.2580881867983263,
+        "max_state_delta": 0.0001437072691105601,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 301,
+        "active_nodes": 10,
+        "max_activation": 0.25804523239495125,
+        "max_state_delta": 0.005206233706010213,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 401,
+        "active_nodes": 10,
+        "max_activation": 0.25785313126017556,
+        "max_state_delta": 0.00630182943861711,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 501,
+        "active_nodes": 10,
+        "max_activation": 0.25772959595994843,
+        "max_state_delta": 8.840579012944078e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 601,
+        "active_nodes": 9,
+        "max_activation": 0.257623315388799,
+        "max_state_delta": 0.002910563991910517,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 701,
+        "active_nodes": 9,
+        "max_activation": 0.25754995380784396,
+        "max_state_delta": 9.022342835181274e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 801,
+        "active_nodes": 9,
+        "max_activation": 0.2575049755296961,
+        "max_state_delta": 3.656337834390122e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 901,
+        "active_nodes": 9,
+        "max_activation": 0.25744043822647833,
+        "max_state_delta": 3.0024682186186036e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1001,
+        "active_nodes": 9,
+        "max_activation": 0.25739034615998757,
+        "max_state_delta": 1.3912086589754069e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1101,
+        "active_nodes": 9,
+        "max_activation": 0.25736155391777477,
+        "max_state_delta": 2.108887013477223e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1201,
+        "active_nodes": 9,
+        "max_activation": 0.25734387423958666,
+        "max_state_delta": 5.0821957434804554e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1301,
+        "active_nodes": 9,
+        "max_activation": 0.25732449474271213,
+        "max_state_delta": 1.4650437665242322e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1401,
+        "active_nodes": 9,
+        "max_activation": 0.25731042084667766,
+        "max_state_delta": 1.2295398080230946e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1501,
+        "active_nodes": 9,
+        "max_activation": 0.2572993548813522,
+        "max_state_delta": 1.0316825276995845e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1601,
+        "active_nodes": 9,
+        "max_activation": 0.2572907055906326,
+        "max_state_delta": 8.656845634641419e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1701,
+        "active_nodes": 9,
+        "max_activation": 0.25728398197827557,
+        "max_state_delta": 7.48715240750375e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1801,
+        "active_nodes": 9,
+        "max_activation": 0.2572787831354665,
+        "max_state_delta": 6.554595091690096e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1901,
+        "active_nodes": 9,
+        "max_activation": 0.25727478506638496,
+        "max_state_delta": 5.740644122426142e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2001,
+        "active_nodes": 9,
+        "max_activation": 0.25727172776632884,
+        "max_state_delta": 5.029992354854684e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2101,
+        "active_nodes": 9,
+        "max_activation": 0.25726940378680374,
+        "max_state_delta": 4.409328104720833e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2201,
+        "active_nodes": 9,
+        "max_activation": 0.2572676484732135,
+        "max_state_delta": 3.867065272722403e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2301,
+        "active_nodes": 9,
+        "max_activation": 0.25726633178029973,
+        "max_state_delta": 3.3931176282586684e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2401,
+        "active_nodes": 9,
+        "max_activation": 0.25726535149053203,
+        "max_state_delta": 2.978705503919876e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2501,
+        "active_nodes": 9,
+        "max_activation": 0.2572646276443883,
+        "max_state_delta": 2.616188061882463e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2601,
+        "active_nodes": 9,
+        "max_activation": 0.25726409799883454,
+        "max_state_delta": 2.2989168672882254e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2701,
+        "active_nodes": 9,
+        "max_activation": 0.2572637143470325,
+        "max_state_delta": 2.0211077726706161e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2801,
+        "active_nodes": 9,
+        "max_activation": 0.2572634395522806,
+        "max_state_delta": 1.7777288106868294e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2901,
+        "active_nodes": 9,
+        "max_activation": 0.2572632451695024,
+        "max_state_delta": 1.564402193621195e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3001,
+        "active_nodes": 9,
+        "max_activation": 0.25726310954674875,
+        "max_state_delta": 1.377318758627455e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3101,
+        "active_nodes": 9,
+        "max_activation": 0.25726301631652954,
+        "max_state_delta": 1.2131633901624195e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3201,
+        "active_nodes": 9,
+        "max_activation": 0.2572629532020506,
+        "max_state_delta": 1.069050094837376e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3301,
+        "active_nodes": 9,
+        "max_activation": 0.2572629110766029,
+        "max_state_delta": 9.424655443568408e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3401,
+        "active_nodes": 9,
+        "max_activation": 0.25726288322554525,
+        "max_state_delta": 8.312200451554563e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3501,
+        "active_nodes": 9,
+        "max_activation": 0.2572628647697407,
+        "max_state_delta": 7.334049713370039e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3601,
+        "active_nodes": 9,
+        "max_activation": 0.25726285221713113,
+        "max_state_delta": 6.473558471220553e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3701,
+        "active_nodes": 9,
+        "max_activation": 0.2572628431156128,
+        "max_state_delta": 5.7162033550994806e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3801,
+        "active_nodes": 9,
+        "max_activation": 0.257262835785678,
+        "max_state_delta": 5.04930483535837e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3901,
+        "active_nodes": 9,
+        "max_activation": 0.25726282911561754,
+        "max_state_delta": 4.4617867497875885e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4001,
+        "active_nodes": 9,
+        "max_activation": 0.257262822405594,
+        "max_state_delta": 3.9439677537722595e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4101,
+        "active_nodes": 9,
+        "max_activation": 0.25726281524972494,
+        "max_state_delta": 3.487380570432741e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4201,
+        "active_nodes": 9,
+        "max_activation": 0.2572628074476026,
+        "max_state_delta": 3.0846152562769014e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4301,
+        "active_nodes": 9,
+        "max_activation": 0.2572627989384963,
+        "max_state_delta": 2.7291832557785334e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4401,
+        "active_nodes": 9,
+        "max_activation": 0.25726278975294614,
+        "max_state_delta": 2.4153993471998092e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4501,
+        "active_nodes": 9,
+        "max_activation": 0.2572627799776125,
+        "max_state_delta": 2.1382792508850557e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4601,
+        "active_nodes": 9,
+        "max_activation": 0.2572627697301607,
+        "max_state_delta": 1.893450597700852e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4701,
+        "active_nodes": 9,
+        "max_activation": 0.25726275914169255,
+        "max_state_delta": 1.6770756353090555e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4801,
+        "active_nodes": 9,
+        "max_activation": 0.257262748344799,
+        "max_state_delta": 1.4857839014670304e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4901,
+        "active_nodes": 9,
+        "max_activation": 0.2572627374657575,
+        "max_state_delta": 1.316613706947578e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 5000,
+        "active_nodes": 9,
+        "max_activation": 0.25726272687275176,
+        "max_state_delta": 1.0105537684435006e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      }
+    ]
+  },
+  {
+    "source_snapshot": "v10-state-bernoulli_tick-episodic.npz",
+    "seed": 42001,
+    "no_further_input": true,
+    "plasticity_continues": false,
+    "ticks": 5000,
+    "begin_count": 10,
+    "end_count": 10,
+    "quiet_ticks": 0,
+    "longest": 5000,
+    "active_end": true,
+    "ever_nodes": 10,
+    "dominant_switches": 0,
+    "final_delta": 1.3877787807814457e-16,
+    "raw_begin_end_active_overlap": 10,
+    "final_active_nodes": [
+      {
+        "id": 132,
+        "text": "Attention changes which features of a complex scene are noticed.",
+        "activation": 0.18542902768532996
+      },
+      {
+        "id": 143,
+        "text": "A visual illusion can reveal differences between perception and physical measurements.",
+        "activation": 0.20345396209419697
+      },
+      {
+        "id": 197,
+        "text": "A slowly drifting measurement stays close to its recent readings.",
+        "activation": 0.18182671143919554
+      },
+      {
+        "id": 318,
+        "text": "Attention can shift between objects in a scene.",
+        "activation": 0.2135307582906147
+      },
+      {
+        "id": 322,
+        "text": "A visual illusion can differ from the physical measurements of a scene.",
+        "activation": 0.2148682741274584
+      },
+      {
+        "id": 325,
+        "text": "A distant sign becomes clearer after focusing a camera.",
+        "activation": 0.22434720964024116
+      },
+      {
+        "id": 326,
+        "text": "A moving shadow indicates a changing relation between light and objects.",
+        "activation": 0.2332525577290435
+      },
+      {
+        "id": 432,
+        "text": "A sensor measures an aspect of the physical environment.",
+        "activation": 0.18036240341054197
+      },
+      {
+        "id": 433,
+        "text": "A distance sensor reports the position of a nearby obstacle.",
+        "activation": 0.23832639458146682
+      },
+      {
+        "id": 449,
+        "text": "A distance reading varies slightly while an object remains still.",
+        "activation": 0.25840392372328364
+      }
+    ],
+    "weight_change_mean_abs": 0.0,
+    "changed_neighbor_fraction": 0.0,
+    "trace": [
+      {
+        "t": 1,
+        "active_nodes": 10,
+        "max_activation": 0.25848310032041744,
+        "max_state_delta": 0.006028502569000026,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 101,
+        "active_nodes": 10,
+        "max_activation": 0.2584121133713349,
+        "max_state_delta": 1.9842756338456224e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 201,
+        "active_nodes": 10,
+        "max_activation": 0.25840760180333233,
+        "max_state_delta": 8.154960908363096e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 301,
+        "active_nodes": 10,
+        "max_activation": 0.25840569428560256,
+        "max_state_delta": 3.3581654523828774e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 401,
+        "active_nodes": 10,
+        "max_activation": 0.25840480973958263,
+        "max_state_delta": 1.7178069108142457e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 501,
+        "active_nodes": 10,
+        "max_activation": 0.258404378169437,
+        "max_state_delta": 9.389482553273654e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 601,
+        "active_nodes": 10,
+        "max_activation": 0.25840416075334205,
+        "max_state_delta": 5.1330745966249314e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 701,
+        "active_nodes": 10,
+        "max_activation": 0.25840404885859763,
+        "max_state_delta": 2.8064903248581352e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 801,
+        "active_nodes": 10,
+        "max_activation": 0.25840399039503964,
+        "max_state_delta": 1.5345681295131364e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 901,
+        "active_nodes": 10,
+        "max_activation": 0.2584039595033153,
+        "max_state_delta": 8.39143195902059e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1001,
+        "active_nodes": 10,
+        "max_activation": 0.25840394303740466,
+        "max_state_delta": 4.751473228759018e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1101,
+        "active_nodes": 10,
+        "max_activation": 0.25840393419933677,
+        "max_state_delta": 2.7168448740733098e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1201,
+        "active_nodes": 10,
+        "max_activation": 0.2584039294284083,
+        "max_state_delta": 1.5534545594331206e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1301,
+        "active_nodes": 10,
+        "max_activation": 0.25840392684078334,
+        "max_state_delta": 8.882278801358723e-10,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1401,
+        "active_nodes": 10,
+        "max_activation": 0.25840392543174306,
+        "max_state_delta": 5.078567150151869e-10,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1501,
+        "active_nodes": 10,
+        "max_activation": 0.2584039246618921,
+        "max_state_delta": 2.9036859028330753e-10,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1601,
+        "active_nodes": 10,
+        "max_activation": 0.2584039242400601,
+        "max_state_delta": 1.6601622854217624e-10,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1701,
+        "active_nodes": 10,
+        "max_activation": 0.25840392400834766,
+        "max_state_delta": 9.49173378783641e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1801,
+        "active_nodes": 10,
+        "max_activation": 0.2584039238807931,
+        "max_state_delta": 5.426696592092384e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1901,
+        "active_nodes": 10,
+        "max_activation": 0.2584039238104433,
+        "max_state_delta": 3.1025654267935465e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2001,
+        "active_nodes": 10,
+        "max_activation": 0.25840392377157867,
+        "max_state_delta": 1.7737977753284895e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2101,
+        "active_nodes": 10,
+        "max_activation": 0.2584039237500762,
+        "max_state_delta": 1.0141040784894528e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2201,
+        "active_nodes": 10,
+        "max_activation": 0.25840392373816345,
+        "max_state_delta": 5.797709534682838e-12,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2301,
+        "active_nodes": 10,
+        "max_activation": 0.25840392373155585,
+        "max_state_delta": 3.314640228957444e-12,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2401,
+        "active_nodes": 10,
+        "max_activation": 0.25840392372788673,
+        "max_state_delta": 1.8949841695814484e-12,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2501,
+        "active_nodes": 10,
+        "max_activation": 0.2584039237258474,
+        "max_state_delta": 1.0833695052170356e-12,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2601,
+        "active_nodes": 10,
+        "max_activation": 0.25840392372471277,
+        "max_state_delta": 6.194073032261826e-13,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2701,
+        "active_nodes": 10,
+        "max_activation": 0.2584039237240809,
+        "max_state_delta": 3.5406400034077024e-13,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2801,
+        "active_nodes": 10,
+        "max_activation": 0.25840392372372883,
+        "max_state_delta": 2.0247692411601292e-13,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2901,
+        "active_nodes": 10,
+        "max_activation": 0.25840392372353244,
+        "max_state_delta": 1.157685058927882e-13,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3001,
+        "active_nodes": 10,
+        "max_activation": 0.25840392372342286,
+        "max_state_delta": 6.615541447985152e-14,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3101,
+        "active_nodes": 10,
+        "max_activation": 0.25840392372336163,
+        "max_state_delta": 3.7844727351910024e-14,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3201,
+        "active_nodes": 10,
+        "max_activation": 0.25840392372332743,
+        "max_state_delta": 2.167710455580618e-14,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3301,
+        "active_nodes": 10,
+        "max_activation": 0.2584039237233083,
+        "max_state_delta": 1.239286451237831e-14,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3401,
+        "active_nodes": 10,
+        "max_activation": 0.2584039237232977,
+        "max_state_delta": 7.049916206369744e-15,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3501,
+        "active_nodes": 10,
+        "max_activation": 0.25840392372329163,
+        "max_state_delta": 4.0245584642661925e-15,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3601,
+        "active_nodes": 10,
+        "max_activation": 0.25840392372328813,
+        "max_state_delta": 2.345346139520643e-15,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3701,
+        "active_nodes": 10,
+        "max_activation": 0.25840392372328636,
+        "max_state_delta": 1.3461454173580023e-15,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3801,
+        "active_nodes": 10,
+        "max_activation": 0.25840392372328524,
+        "max_state_delta": 7.355227538141662e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3901,
+        "active_nodes": 10,
+        "max_activation": 0.2584039237232846,
+        "max_state_delta": 4.579669976578771e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4001,
+        "active_nodes": 10,
+        "max_activation": 0.25840392372328413,
+        "max_state_delta": 2.498001805406602e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4101,
+        "active_nodes": 10,
+        "max_activation": 0.2584039237232841,
+        "max_state_delta": 1.249000902703301e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4201,
+        "active_nodes": 10,
+        "max_activation": 0.25840392372328397,
+        "max_state_delta": 8.326672684688674e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4301,
+        "active_nodes": 10,
+        "max_activation": 0.25840392372328397,
+        "max_state_delta": 5.551115123125783e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4401,
+        "active_nodes": 10,
+        "max_activation": 0.2584039237232838,
+        "max_state_delta": 1.1102230246251565e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4501,
+        "active_nodes": 10,
+        "max_activation": 0.25840392372328364,
+        "max_state_delta": 1.3877787807814457e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4601,
+        "active_nodes": 10,
+        "max_activation": 0.25840392372328364,
+        "max_state_delta": 1.1102230246251565e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4701,
+        "active_nodes": 10,
+        "max_activation": 0.2584039237232837,
+        "max_state_delta": 1.942890293094024e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4801,
+        "active_nodes": 10,
+        "max_activation": 0.25840392372328364,
+        "max_state_delta": 1.1102230246251565e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4901,
+        "active_nodes": 10,
+        "max_activation": 0.25840392372328364,
+        "max_state_delta": 1.1102230246251565e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 5000,
+        "active_nodes": 10,
+        "max_activation": 0.25840392372328364,
+        "max_state_delta": 1.3877787807814457e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      }
+    ]
+  },
+  {
+    "source_snapshot": "v10-state-clustered_branching-episodic.npz",
+    "seed": 42001,
+    "no_further_input": true,
+    "plasticity_continues": true,
+    "ticks": 5000,
+    "begin_count": 3,
+    "end_count": 3,
+    "quiet_ticks": 0,
+    "longest": 5000,
+    "active_end": true,
+    "ever_nodes": 3,
+    "dominant_switches": 0,
+    "final_delta": 7.527510913207802e-09,
+    "raw_begin_end_active_overlap": 3,
+    "final_active_nodes": [
+      {
+        "id": 326,
+        "text": "A moving shadow indicates a changing relation between light and objects.",
+        "activation": 0.19685007690671097
+      },
+      {
+        "id": 433,
+        "text": "A distance sensor reports the position of a nearby obstacle.",
+        "activation": 0.19097906497452385
+      },
+      {
+        "id": 449,
+        "text": "A distance reading varies slightly while an object remains still.",
+        "activation": 0.21876170995462332
+      }
+    ],
+    "weight_change_mean_abs": 0.015976662722783985,
+    "changed_neighbor_fraction": 0.0938295165394402,
+    "trace": [
+      {
+        "t": 1,
+        "active_nodes": 3,
+        "max_activation": 0.21895375691175106,
+        "max_state_delta": 0.006850281476540654,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 101,
+        "active_nodes": 3,
+        "max_activation": 0.2190156641674413,
+        "max_state_delta": 9.835045007842991e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 201,
+        "active_nodes": 3,
+        "max_activation": 0.2190981017609841,
+        "max_state_delta": 0.0011265263360916364,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 301,
+        "active_nodes": 3,
+        "max_activation": 0.21906192722698203,
+        "max_state_delta": 1.0824265810380207e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 401,
+        "active_nodes": 3,
+        "max_activation": 0.21897621647428206,
+        "max_state_delta": 0.0001682977747762271,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 501,
+        "active_nodes": 3,
+        "max_activation": 0.21889840571297964,
+        "max_state_delta": 0.00020059509589277769,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 601,
+        "active_nodes": 3,
+        "max_activation": 0.21878586417586676,
+        "max_state_delta": 2.5426520953872322e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 701,
+        "active_nodes": 3,
+        "max_activation": 0.21872153181851808,
+        "max_state_delta": 0.000702192885595837,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 801,
+        "active_nodes": 3,
+        "max_activation": 0.21875026831886704,
+        "max_state_delta": 1.269747084099715e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 901,
+        "active_nodes": 3,
+        "max_activation": 0.21870827196628415,
+        "max_state_delta": 2.935766563624126e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1001,
+        "active_nodes": 3,
+        "max_activation": 0.21868367677727488,
+        "max_state_delta": 7.596319821029374e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1101,
+        "active_nodes": 3,
+        "max_activation": 0.2186832935593474,
+        "max_state_delta": 5.9406264851097346e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1201,
+        "active_nodes": 3,
+        "max_activation": 0.21867008150212136,
+        "max_state_delta": 0.0025153746493203136,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1301,
+        "active_nodes": 3,
+        "max_activation": 0.21868013964897584,
+        "max_state_delta": 3.7261090653356588e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1401,
+        "active_nodes": 3,
+        "max_activation": 0.21867384056814354,
+        "max_state_delta": 2.970044694280971e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1501,
+        "active_nodes": 3,
+        "max_activation": 0.21865589682628828,
+        "max_state_delta": 3.136589187974215e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1601,
+        "active_nodes": 3,
+        "max_activation": 0.21865138877631943,
+        "max_state_delta": 0.00032770834220096495,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1701,
+        "active_nodes": 3,
+        "max_activation": 0.2186469132133832,
+        "max_state_delta": 2.6392594575513906e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1801,
+        "active_nodes": 3,
+        "max_activation": 0.2186452299666624,
+        "max_state_delta": 2.060722844102192e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1901,
+        "active_nodes": 3,
+        "max_activation": 0.2186444961338246,
+        "max_state_delta": 1.6485579428376917e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2001,
+        "active_nodes": 3,
+        "max_activation": 0.21871468420827656,
+        "max_state_delta": 1.3569974160160259e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2101,
+        "active_nodes": 3,
+        "max_activation": 0.21871694076286097,
+        "max_state_delta": 1.8120536278420918e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2201,
+        "active_nodes": 3,
+        "max_activation": 0.21872722312905224,
+        "max_state_delta": 0.0009240764952162667,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2301,
+        "active_nodes": 3,
+        "max_activation": 0.21872059322195503,
+        "max_state_delta": 1.1004700383177024e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2401,
+        "active_nodes": 3,
+        "max_activation": 0.21872646679433944,
+        "max_state_delta": 8.671498218648654e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2501,
+        "active_nodes": 3,
+        "max_activation": 0.21872408862921286,
+        "max_state_delta": 1.717707411132835e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2601,
+        "active_nodes": 3,
+        "max_activation": 0.21873080852784,
+        "max_state_delta": 5.902771678251151e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2701,
+        "active_nodes": 3,
+        "max_activation": 0.21873439077084722,
+        "max_state_delta": 4.297562296307067e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2801,
+        "active_nodes": 3,
+        "max_activation": 0.21873763513737987,
+        "max_state_delta": 3.3793579903851345e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2901,
+        "active_nodes": 3,
+        "max_activation": 0.21874055014420024,
+        "max_state_delta": 2.658598024507519e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3001,
+        "active_nodes": 3,
+        "max_activation": 0.21874315685397755,
+        "max_state_delta": 2.0920212381869696e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3101,
+        "active_nodes": 3,
+        "max_activation": 0.21874548076390082,
+        "max_state_delta": 1.6463249455367368e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3201,
+        "active_nodes": 3,
+        "max_activation": 0.21874754810969857,
+        "max_state_delta": 1.3359831020631763e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3301,
+        "active_nodes": 3,
+        "max_activation": 0.21874938424664864,
+        "max_state_delta": 1.1269489878090733e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3401,
+        "active_nodes": 3,
+        "max_activation": 0.21875101295378316,
+        "max_state_delta": 9.552255657990782e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3501,
+        "active_nodes": 3,
+        "max_activation": 0.21875245616590722,
+        "max_state_delta": 8.124582547008874e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3601,
+        "active_nodes": 3,
+        "max_activation": 0.218753733911056,
+        "max_state_delta": 6.928604385364467e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3701,
+        "active_nodes": 3,
+        "max_activation": 0.2187548643497286,
+        "max_state_delta": 5.921563809435648e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3801,
+        "active_nodes": 3,
+        "max_activation": 0.21875586386530183,
+        "max_state_delta": 5.07043419750719e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3901,
+        "active_nodes": 3,
+        "max_activation": 0.21875674717954424,
+        "max_state_delta": 4.348965551570494e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4001,
+        "active_nodes": 3,
+        "max_activation": 0.2187575274789817,
+        "max_state_delta": 3.73591354727032e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4101,
+        "active_nodes": 3,
+        "max_activation": 0.21875821654388983,
+        "max_state_delta": 3.213883582181554e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4201,
+        "active_nodes": 3,
+        "max_activation": 0.2187588248750112,
+        "max_state_delta": 2.7685205135352664e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4301,
+        "active_nodes": 3,
+        "max_activation": 0.21875936181503153,
+        "max_state_delta": 2.3879100169432732e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4401,
+        "active_nodes": 3,
+        "max_activation": 0.21875983566307644,
+        "max_state_delta": 2.0621200538806228e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4501,
+        "active_nodes": 3,
+        "max_activation": 0.21876025378127642,
+        "max_state_delta": 1.782841257264023e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4601,
+        "active_nodes": 3,
+        "max_activation": 0.21876062269300603,
+        "max_state_delta": 1.5431004023180872e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4701,
+        "active_nodes": 3,
+        "max_activation": 0.21876094817274577,
+        "max_state_delta": 1.3370297091697125e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4801,
+        "active_nodes": 3,
+        "max_activation": 0.21876123532777864,
+        "max_state_delta": 1.1596795697343953e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4901,
+        "active_nodes": 3,
+        "max_activation": 0.2187614886720781,
+        "max_state_delta": 1.0068656498829487e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 5000,
+        "active_nodes": 3,
+        "max_activation": 0.21876170995462332,
+        "max_state_delta": 7.527510913207802e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      }
+    ]
+  },
+  {
+    "source_snapshot": "v10-state-clustered_branching-episodic.npz",
+    "seed": 42001,
+    "no_further_input": true,
+    "plasticity_continues": false,
+    "ticks": 5000,
+    "begin_count": 3,
+    "end_count": 3,
+    "quiet_ticks": 0,
+    "longest": 5000,
+    "active_end": true,
+    "ever_nodes": 3,
+    "dominant_switches": 0,
+    "final_delta": 1.3877787807814457e-17,
+    "raw_begin_end_active_overlap": 3,
+    "final_active_nodes": [
+      {
+        "id": 326,
+        "text": "A moving shadow indicates a changing relation between light and objects.",
+        "activation": 0.1896123799766576
+      },
+      {
+        "id": 433,
+        "text": "A distance sensor reports the position of a nearby obstacle.",
+        "activation": 0.1909776388686102
+      },
+      {
+        "id": 449,
+        "text": "A distance reading varies slightly while an object remains still.",
+        "activation": 0.21893752984452686
+      }
+    ],
+    "weight_change_mean_abs": 0.0,
+    "changed_neighbor_fraction": 0.0,
+    "trace": [
+      {
+        "t": 1,
+        "active_nodes": 3,
+        "max_activation": 0.21895375691175106,
+        "max_state_delta": 0.006850281476540654,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 101,
+        "active_nodes": 3,
+        "max_activation": 0.21894458312983384,
+        "max_state_delta": 2.4165948538101834e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 201,
+        "active_nodes": 3,
+        "max_activation": 0.21894115648215545,
+        "max_state_delta": 1.2917198009693154e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 301,
+        "active_nodes": 3,
+        "max_activation": 0.218939413381605,
+        "max_state_delta": 7.378860790024921e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 401,
+        "active_nodes": 3,
+        "max_activation": 0.21893851579404702,
+        "max_state_delta": 4.227807556406171e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 501,
+        "active_nodes": 3,
+        "max_activation": 0.21893804930282548,
+        "max_state_delta": 2.4214690612367473e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 601,
+        "active_nodes": 3,
+        "max_activation": 0.21893780511202163,
+        "max_state_delta": 1.386527201108212e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 701,
+        "active_nodes": 3,
+        "max_activation": 0.2189376764752066,
+        "max_state_delta": 7.937685235492875e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 801,
+        "active_nodes": 3,
+        "max_activation": 0.21893760832081063,
+        "max_state_delta": 4.5435629300594194e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 901,
+        "active_nodes": 3,
+        "max_activation": 0.21893757202279013,
+        "max_state_delta": 2.6004701100812433e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1001,
+        "active_nodes": 3,
+        "max_activation": 0.21893755259996156,
+        "max_state_delta": 1.4882341511923691e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1101,
+        "active_nodes": 3,
+        "max_activation": 0.2189375421629567,
+        "max_state_delta": 8.5165416247035e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1201,
+        "active_nodes": 3,
+        "max_activation": 0.2189375365332869,
+        "max_state_delta": 4.873424788720548e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1301,
+        "active_nodes": 3,
+        "max_activation": 0.2189375334863633,
+        "max_state_delta": 2.7886181558356427e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1401,
+        "active_nodes": 3,
+        "max_activation": 0.21893753183227507,
+        "max_state_delta": 1.5956265198013853e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1501,
+        "active_nodes": 3,
+        "max_activation": 0.21893753093186735,
+        "max_state_delta": 9.129849098954423e-10,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1601,
+        "active_nodes": 3,
+        "max_activation": 0.21893753044052375,
+        "max_state_delta": 5.223820681576896e-10,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1701,
+        "active_nodes": 3,
+        "max_activation": 0.21893753017180687,
+        "max_state_delta": 2.988868735842587e-10,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1801,
+        "active_nodes": 3,
+        "max_activation": 0.21893753002454866,
+        "max_state_delta": 1.7100960925109376e-10,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1901,
+        "active_nodes": 3,
+        "max_activation": 0.2189375299437022,
+        "max_state_delta": 9.784313637073438e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2001,
+        "active_nodes": 3,
+        "max_activation": 0.2189375298992417,
+        "max_state_delta": 5.5980539648281535e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2101,
+        "active_nodes": 3,
+        "max_activation": 0.21893752987475312,
+        "max_state_delta": 3.2028851792986757e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2201,
+        "active_nodes": 3,
+        "max_activation": 0.21893752986124576,
+        "max_state_delta": 1.8325008177555446e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2301,
+        "active_nodes": 3,
+        "max_activation": 0.2189375298537852,
+        "max_state_delta": 1.0484391133047666e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2401,
+        "active_nodes": 3,
+        "max_activation": 0.21893752984965945,
+        "max_state_delta": 5.9984794908984895e-12,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2501,
+        "active_nodes": 3,
+        "max_activation": 0.21893752984737516,
+        "max_state_delta": 3.4319352915090917e-12,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2601,
+        "active_nodes": 3,
+        "max_activation": 0.21893752984610912,
+        "max_state_delta": 1.963526563564244e-12,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2701,
+        "active_nodes": 3,
+        "max_activation": 0.21893752984540657,
+        "max_state_delta": 1.1233930452547725e-12,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2801,
+        "active_nodes": 3,
+        "max_activation": 0.21893752984501647,
+        "max_state_delta": 6.427497423189266e-13,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2901,
+        "active_nodes": 3,
+        "max_activation": 0.2189375298447996,
+        "max_state_delta": 3.677613769070831e-13,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3001,
+        "active_nodes": 3,
+        "max_activation": 0.2189375298446788,
+        "max_state_delta": 2.1035950759085154e-13,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3101,
+        "active_nodes": 3,
+        "max_activation": 0.21893752984461162,
+        "max_state_delta": 1.2036205365717478e-13,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3201,
+        "active_nodes": 3,
+        "max_activation": 0.2189375298445741,
+        "max_state_delta": 6.88338275267597e-14,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3301,
+        "active_nodes": 3,
+        "max_activation": 0.21893752984455325,
+        "max_state_delta": 3.941291737419306e-14,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3401,
+        "active_nodes": 3,
+        "max_activation": 0.21893752984454176,
+        "max_state_delta": 2.2551405187698492e-14,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3501,
+        "active_nodes": 3,
+        "max_activation": 0.2189375298445352,
+        "max_state_delta": 1.292022044907526e-14,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3601,
+        "active_nodes": 3,
+        "max_activation": 0.21893752984453152,
+        "max_state_delta": 7.424616477180734e-15,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3701,
+        "active_nodes": 3,
+        "max_activation": 0.21893752984452944,
+        "max_state_delta": 4.232725281383409e-15,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3801,
+        "active_nodes": 3,
+        "max_activation": 0.2189375298445283,
+        "max_state_delta": 2.400857290751901e-15,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3901,
+        "active_nodes": 3,
+        "max_activation": 0.2189375298445276,
+        "max_state_delta": 1.3183898417423734e-15,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4001,
+        "active_nodes": 3,
+        "max_activation": 0.2189375298445272,
+        "max_state_delta": 8.049116928532385e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4101,
+        "active_nodes": 3,
+        "max_activation": 0.2189375298445271,
+        "max_state_delta": 4.3021142204224816e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4201,
+        "active_nodes": 3,
+        "max_activation": 0.21893752984452688,
+        "max_state_delta": 2.636779683484747e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4301,
+        "active_nodes": 3,
+        "max_activation": 0.21893752984452688,
+        "max_state_delta": 1.5265566588595902e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4401,
+        "active_nodes": 3,
+        "max_activation": 0.21893752984452694,
+        "max_state_delta": 1.249000902703301e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4501,
+        "active_nodes": 3,
+        "max_activation": 0.21893752984452686,
+        "max_state_delta": 8.326672684688674e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4601,
+        "active_nodes": 3,
+        "max_activation": 0.2189375298445269,
+        "max_state_delta": 5.551115123125783e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4701,
+        "active_nodes": 3,
+        "max_activation": 0.21893752984452686,
+        "max_state_delta": 2.7755575615628914e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4801,
+        "active_nodes": 3,
+        "max_activation": 0.21893752984452686,
+        "max_state_delta": 5.551115123125783e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4901,
+        "active_nodes": 3,
+        "max_activation": 0.21893752984452686,
+        "max_state_delta": 2.7755575615628914e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 5000,
+        "active_nodes": 3,
+        "max_activation": 0.21893752984452686,
+        "max_state_delta": 1.3877787807814457e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      }
+    ]
+  },
+  {
+    "source_snapshot": "v10-state-thermal_first_passage-episodic.npz",
+    "seed": 42001,
+    "no_further_input": true,
+    "plasticity_continues": true,
+    "ticks": 5000,
+    "begin_count": 8,
+    "end_count": 8,
+    "quiet_ticks": 0,
+    "longest": 5000,
+    "active_end": true,
+    "ever_nodes": 8,
+    "dominant_switches": 0,
+    "final_delta": 3.6140159025144225e-08,
+    "raw_begin_end_active_overlap": 8,
+    "final_active_nodes": [
+      {
+        "id": 143,
+        "text": "A visual illusion can reveal differences between perception and physical measurements.",
+        "activation": 0.19058806790761953
+      },
+      {
+        "id": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "activation": 0.20020531425503024
+      },
+      {
+        "id": 197,
+        "text": "A slowly drifting measurement stays close to its recent readings.",
+        "activation": 0.19541903437234145
+      },
+      {
+        "id": 318,
+        "text": "Attention can shift between objects in a scene.",
+        "activation": 0.1985030439442694
+      },
+      {
+        "id": 325,
+        "text": "A distant sign becomes clearer after focusing a camera.",
+        "activation": 0.19138256516717664
+      },
+      {
+        "id": 326,
+        "text": "A moving shadow indicates a changing relation between light and objects.",
+        "activation": 0.21123717622761892
+      },
+      {
+        "id": 433,
+        "text": "A distance sensor reports the position of a nearby obstacle.",
+        "activation": 0.21963703411735008
+      },
+      {
+        "id": 449,
+        "text": "A distance reading varies slightly while an object remains still.",
+        "activation": 0.24937090656121386
+      }
+    ],
+    "weight_change_mean_abs": 0.02382506272990019,
+    "changed_neighbor_fraction": 0.08110687022900763,
+    "trace": [
+      {
+        "t": 1,
+        "active_nodes": 8,
+        "max_activation": 0.25025358566427475,
+        "max_state_delta": 0.0018333023767063972,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 101,
+        "active_nodes": 8,
+        "max_activation": 0.2502048835969364,
+        "max_state_delta": 3.256747733554506e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 201,
+        "active_nodes": 8,
+        "max_activation": 0.25012192268672107,
+        "max_state_delta": 0.004057759463354758,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 301,
+        "active_nodes": 8,
+        "max_activation": 0.2500002586544242,
+        "max_state_delta": 7.012818609930527e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 401,
+        "active_nodes": 8,
+        "max_activation": 0.2499192924176698,
+        "max_state_delta": 7.293826650142665e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 501,
+        "active_nodes": 8,
+        "max_activation": 0.24986486705774993,
+        "max_state_delta": 0.0009387678040022988,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 601,
+        "active_nodes": 8,
+        "max_activation": 0.24974605187507226,
+        "max_state_delta": 9.272110930960697e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 701,
+        "active_nodes": 8,
+        "max_activation": 0.24970864857719663,
+        "max_state_delta": 4.014247456218811e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 801,
+        "active_nodes": 8,
+        "max_activation": 0.24967390121703648,
+        "max_state_delta": 3.356461271739053e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 901,
+        "active_nodes": 8,
+        "max_activation": 0.24962846478035672,
+        "max_state_delta": 2.8178538530598818e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1001,
+        "active_nodes": 8,
+        "max_activation": 0.24959917238298016,
+        "max_state_delta": 2.299694805543706e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1101,
+        "active_nodes": 8,
+        "max_activation": 0.24959560188385552,
+        "max_state_delta": 3.261122869826355e-05,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1201,
+        "active_nodes": 8,
+        "max_activation": 0.2495631454551044,
+        "max_state_delta": 2.4883984940382575e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1301,
+        "active_nodes": 8,
+        "max_activation": 0.249547565142059,
+        "max_state_delta": 1.8682232530847775e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1401,
+        "active_nodes": 8,
+        "max_activation": 0.2494857218224209,
+        "max_state_delta": 6.30065005865349e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1501,
+        "active_nodes": 8,
+        "max_activation": 0.24944209408957443,
+        "max_state_delta": 6.338066769695505e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1601,
+        "active_nodes": 8,
+        "max_activation": 0.2494333422720907,
+        "max_state_delta": 8.305709100597802e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1701,
+        "active_nodes": 8,
+        "max_activation": 0.2494169837092494,
+        "max_state_delta": 3.859088457146276e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1801,
+        "active_nodes": 8,
+        "max_activation": 0.24940849587081504,
+        "max_state_delta": 2.9749345565668883e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1901,
+        "active_nodes": 8,
+        "max_activation": 0.24940196548268698,
+        "max_state_delta": 2.3222248670129453e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2001,
+        "active_nodes": 8,
+        "max_activation": 0.24939695914601315,
+        "max_state_delta": 0.004549675201284076,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2101,
+        "active_nodes": 8,
+        "max_activation": 0.24939516329365008,
+        "max_state_delta": 3.0670235586782724e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2201,
+        "active_nodes": 8,
+        "max_activation": 0.24939082099139237,
+        "max_state_delta": 2.2792557658746215e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2301,
+        "active_nodes": 8,
+        "max_activation": 0.24938767070233833,
+        "max_state_delta": 1.8217193036018653e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2401,
+        "active_nodes": 8,
+        "max_activation": 0.24938523026857592,
+        "max_state_delta": 1.495803883495156e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2501,
+        "active_nodes": 8,
+        "max_activation": 0.249383331856236,
+        "max_state_delta": 1.279535534817744e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2601,
+        "active_nodes": 8,
+        "max_activation": 0.24938185377001634,
+        "max_state_delta": 1.0973112275630692e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2701,
+        "active_nodes": 8,
+        "max_activation": 0.24938070368943588,
+        "max_state_delta": 9.430957014743002e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2801,
+        "active_nodes": 8,
+        "max_activation": 0.2493768613471734,
+        "max_state_delta": 1.7022053838550155e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2901,
+        "active_nodes": 8,
+        "max_activation": 0.249374795235936,
+        "max_state_delta": 1.193074342084599e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3001,
+        "active_nodes": 8,
+        "max_activation": 0.24937333960269262,
+        "max_state_delta": 8.596662239984676e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3101,
+        "active_nodes": 8,
+        "max_activation": 0.24937212805644335,
+        "max_state_delta": 6.517243968801045e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3201,
+        "active_nodes": 8,
+        "max_activation": 0.24937110116837702,
+        "max_state_delta": 5.121419720116593e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3301,
+        "active_nodes": 8,
+        "max_activation": 0.24937329703927355,
+        "max_state_delta": 4.3341908401162144e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3401,
+        "active_nodes": 8,
+        "max_activation": 0.24937316552453034,
+        "max_state_delta": 3.420965010263177e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3501,
+        "active_nodes": 8,
+        "max_activation": 0.24937300341003282,
+        "max_state_delta": 2.9746080096662575e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3601,
+        "active_nodes": 8,
+        "max_activation": 0.24937281794930424,
+        "max_state_delta": 2.587656053078258e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3701,
+        "active_nodes": 8,
+        "max_activation": 0.24937262648314693,
+        "max_state_delta": 2.25212799784269e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3801,
+        "active_nodes": 8,
+        "max_activation": 0.24937243736558745,
+        "max_state_delta": 1.9611032729335842e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3901,
+        "active_nodes": 8,
+        "max_activation": 0.2493722549099426,
+        "max_state_delta": 1.708534375366444e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4001,
+        "active_nodes": 8,
+        "max_activation": 0.2493720814203887,
+        "max_state_delta": 1.4891973779129763e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4101,
+        "active_nodes": 8,
+        "max_activation": 0.24937191809387627,
+        "max_state_delta": 1.2985956628769335e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4201,
+        "active_nodes": 8,
+        "max_activation": 0.2493717654684911,
+        "max_state_delta": 1.1328613555225409e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4301,
+        "active_nodes": 8,
+        "max_activation": 0.2493716236681598,
+        "max_state_delta": 9.886658846464114e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4401,
+        "active_nodes": 8,
+        "max_activation": 0.24937149254721117,
+        "max_state_delta": 8.63142075521739e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4501,
+        "active_nodes": 8,
+        "max_activation": 0.24937137178184335,
+        "max_state_delta": 7.538174046778368e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4601,
+        "active_nodes": 8,
+        "max_activation": 0.2493712609313942,
+        "max_state_delta": 6.585571987391403e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4701,
+        "active_nodes": 8,
+        "max_activation": 0.24937115948121635,
+        "max_state_delta": 5.7551639971037405e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4801,
+        "active_nodes": 8,
+        "max_activation": 0.24937106687356062,
+        "max_state_delta": 5.0309859660202516e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4901,
+        "active_nodes": 8,
+        "max_activation": 0.24937098253017465,
+        "max_state_delta": 4.3992118406444014e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 5000,
+        "active_nodes": 8,
+        "max_activation": 0.24937090656121386,
+        "max_state_delta": 3.6140159025144225e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      }
+    ]
+  },
+  {
+    "source_snapshot": "v10-state-thermal_first_passage-episodic.npz",
+    "seed": 42001,
+    "no_further_input": true,
+    "plasticity_continues": false,
+    "ticks": 5000,
+    "begin_count": 8,
+    "end_count": 8,
+    "quiet_ticks": 0,
+    "longest": 5000,
+    "active_end": true,
+    "ever_nodes": 8,
+    "dominant_switches": 0,
+    "final_delta": 5.551115123125783e-17,
+    "raw_begin_end_active_overlap": 8,
+    "final_active_nodes": [
+      {
+        "id": 143,
+        "text": "A visual illusion can reveal differences between perception and physical measurements.",
+        "activation": 0.1906042886326913
+      },
+      {
+        "id": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "activation": 0.19785176204533658
+      },
+      {
+        "id": 197,
+        "text": "A slowly drifting measurement stays close to its recent readings.",
+        "activation": 0.1948658349655147
+      },
+      {
+        "id": 318,
+        "text": "Attention can shift between objects in a scene.",
+        "activation": 0.19928142977614777
+      },
+      {
+        "id": 325,
+        "text": "A distant sign becomes clearer after focusing a camera.",
+        "activation": 0.1927148891222191
+      },
+      {
+        "id": 326,
+        "text": "A moving shadow indicates a changing relation between light and objects.",
+        "activation": 0.21398048388574867
+      },
+      {
+        "id": 433,
+        "text": "A distance sensor reports the position of a nearby obstacle.",
+        "activation": 0.2213523428566859
+      },
+      {
+        "id": 449,
+        "text": "A distance reading varies slightly while an object remains still.",
+        "activation": 0.25023591332592016
+      }
+    ],
+    "weight_change_mean_abs": 0.0,
+    "changed_neighbor_fraction": 0.0,
+    "trace": [
+      {
+        "t": 1,
+        "active_nodes": 8,
+        "max_activation": 0.25025358566427475,
+        "max_state_delta": 0.0018333023767063972,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 101,
+        "active_nodes": 8,
+        "max_activation": 0.25024375459868337,
+        "max_state_delta": 1.7993117676640136e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 201,
+        "active_nodes": 8,
+        "max_activation": 0.2502395781570194,
+        "max_state_delta": 1.0316204661492412e-06,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 301,
+        "active_nodes": 8,
+        "max_activation": 0.2502377205068868,
+        "max_state_delta": 5.906992839865843e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 401,
+        "active_nodes": 8,
+        "max_activation": 0.25023683024931564,
+        "max_state_delta": 3.3800294488295357e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 501,
+        "active_nodes": 8,
+        "max_activation": 0.25023638616367105,
+        "max_state_delta": 1.9333656288422763e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 601,
+        "active_nodes": 8,
+        "max_activation": 0.2502361598377166,
+        "max_state_delta": 1.1056336313153281e-07,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 701,
+        "active_nodes": 8,
+        "max_activation": 0.2502360429302231,
+        "max_state_delta": 6.321878547044246e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 801,
+        "active_nodes": 8,
+        "max_activation": 0.25023598195126634,
+        "max_state_delta": 3.614416234365425e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 901,
+        "active_nodes": 8,
+        "max_activation": 0.2502359498930885,
+        "max_state_delta": 2.0663283098465435e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1001,
+        "active_nodes": 8,
+        "max_activation": 0.25023593292350316,
+        "max_state_delta": 1.1812384653753227e-08,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1101,
+        "active_nodes": 8,
+        "max_activation": 0.2502359238850478,
+        "max_state_delta": 6.752404371757059e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1201,
+        "active_nodes": 8,
+        "max_activation": 0.25023591904333076,
+        "max_state_delta": 3.859809444284323e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1301,
+        "active_nodes": 8,
+        "max_activation": 0.2502359164359079,
+        "max_state_delta": 2.2062908583420082e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1401,
+        "active_nodes": 8,
+        "max_activation": 0.2502359150247683,
+        "max_state_delta": 1.2611053729072452e-09,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1501,
+        "active_nodes": 8,
+        "max_activation": 0.25023591425754543,
+        "max_state_delta": 7.208307978290307e-10,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1601,
+        "active_nodes": 8,
+        "max_activation": 0.25023591383863875,
+        "max_state_delta": 4.1201207723329247e-10,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1701,
+        "active_nodes": 8,
+        "max_activation": 0.2502359136090167,
+        "max_state_delta": 2.354953038130603e-10,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1801,
+        "active_nodes": 8,
+        "max_activation": 0.25023591348269714,
+        "max_state_delta": 1.346018574377439e-10,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 1901,
+        "active_nodes": 8,
+        "max_activation": 0.2502359134129771,
+        "max_state_delta": 7.69337510364565e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2001,
+        "active_nodes": 8,
+        "max_activation": 0.2502359133743808,
+        "max_state_delta": 4.397239516951146e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2101,
+        "active_nodes": 8,
+        "max_activation": 0.2502359133529558,
+        "max_state_delta": 2.513293739792033e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2201,
+        "active_nodes": 8,
+        "max_activation": 0.2502359133410331,
+        "max_state_delta": 1.4364884282080936e-11,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2301,
+        "active_nodes": 8,
+        "max_activation": 0.2502359133343837,
+        "max_state_delta": 8.21030743392015e-12,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2401,
+        "active_nodes": 8,
+        "max_activation": 0.25023591333066747,
+        "max_state_delta": 4.692662924909996e-12,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2501,
+        "active_nodes": 8,
+        "max_activation": 0.25023591332858697,
+        "max_state_delta": 2.6821322940406844e-12,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2601,
+        "active_nodes": 8,
+        "max_activation": 0.25023591332742023,
+        "max_state_delta": 1.5329681968268005e-12,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2701,
+        "active_nodes": 8,
+        "max_activation": 0.2502359133267648,
+        "max_state_delta": 8.761602554585579e-13,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2801,
+        "active_nodes": 8,
+        "max_activation": 0.2502359133263964,
+        "max_state_delta": 5.00752217469369e-13,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 2901,
+        "active_nodes": 8,
+        "max_activation": 0.25023591332618894,
+        "max_state_delta": 2.86243251323981e-13,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3001,
+        "active_nodes": 8,
+        "max_activation": 0.25023591332607203,
+        "max_state_delta": 1.63577484890709e-13,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3101,
+        "active_nodes": 8,
+        "max_activation": 0.2502359133260059,
+        "max_state_delta": 9.3494656461246e-14,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3201,
+        "active_nodes": 8,
+        "max_activation": 0.25023591332596873,
+        "max_state_delta": 5.340172748447003e-14,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3301,
+        "active_nodes": 8,
+        "max_activation": 0.25023591332594775,
+        "max_state_delta": 3.054501096499962e-14,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3401,
+        "active_nodes": 8,
+        "max_activation": 0.25023591332593575,
+        "max_state_delta": 1.74721348500384e-14,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3501,
+        "active_nodes": 8,
+        "max_activation": 0.250235913325929,
+        "max_state_delta": 9.978129433818594e-15,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3601,
+        "active_nodes": 8,
+        "max_activation": 0.25023591332592515,
+        "max_state_delta": 5.703770789011742e-15,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3701,
+        "active_nodes": 8,
+        "max_activation": 0.2502359133259229,
+        "max_state_delta": 3.247402347028583e-15,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3801,
+        "active_nodes": 8,
+        "max_activation": 0.2502359133259216,
+        "max_state_delta": 1.8457457784393227e-15,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 3901,
+        "active_nodes": 8,
+        "max_activation": 0.25023591332592093,
+        "max_state_delta": 1.0824674490095276e-15,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4001,
+        "active_nodes": 8,
+        "max_activation": 0.2502359133259204,
+        "max_state_delta": 6.245004513516506e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4101,
+        "active_nodes": 8,
+        "max_activation": 0.2502359133259204,
+        "max_state_delta": 3.469446951953614e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4201,
+        "active_nodes": 8,
+        "max_activation": 0.2502359133259201,
+        "max_state_delta": 2.0816681711721685e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4301,
+        "active_nodes": 8,
+        "max_activation": 0.2502359133259201,
+        "max_state_delta": 1.249000902703301e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4401,
+        "active_nodes": 8,
+        "max_activation": 0.25023591332592016,
+        "max_state_delta": 8.326672684688674e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4501,
+        "active_nodes": 8,
+        "max_activation": 0.25023591332592016,
+        "max_state_delta": 1.1102230246251565e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4601,
+        "active_nodes": 8,
+        "max_activation": 0.25023591332592016,
+        "max_state_delta": 1.1102230246251565e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4701,
+        "active_nodes": 8,
+        "max_activation": 0.25023591332592016,
+        "max_state_delta": 1.1102230246251565e-16,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4801,
+        "active_nodes": 8,
+        "max_activation": 0.25023591332592016,
+        "max_state_delta": 8.326672684688674e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 4901,
+        "active_nodes": 8,
+        "max_activation": 0.25023591332592016,
+        "max_state_delta": 5.551115123125783e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      },
+      {
+        "t": 5000,
+        "active_nodes": 8,
+        "max_activation": 0.25023591332592016,
+        "max_state_delta": 5.551115123125783e-17,
+        "dominant": 449,
+        "dominant_text": "A distance reading varies slightly while an object remains still."
+      }
+    ]
+  }
+]

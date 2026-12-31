@@ -1,0 +1,176 @@
+[stochastic_processes]
+A random event can occur at an unpredictable time despite a stable average rate. | Arrival times are measured over a long observation window.
+Independent trials do not inherit the outcome of the previous trial. | A coin toss sequence can contain several consecutive equal outcomes.
+A fluctuating signal may have positive correlation between nearby samples. | A slowly drifting measurement stays close to its recent readings.
+A first passage time records when a trajectory reaches a boundary. | A moving particle crosses a marked line for the first time.
+A pulse train can contain long quiet intervals between dense clusters. | A detector records several events in rapid succession and then remains silent.
+Noise amplitude describes the size of fluctuations. | Two signals can have equal variance but different temporal patterns.
+An average can conceal variability among individual trials. | Repeating an experiment reveals a distribution rather than a single value.
+A random walk changes position through a sequence of random steps. | A simulated walker sometimes returns to its starting neighborhood.
+A probability distribution assigns likelihood to possible outcomes. | A histogram summarizes the frequencies of measured intervals.
+A reproducible random seed permits a numerical experiment to be repeated. | A second calculation uses the same sequence of simulated disturbances.
+[dynamical_systems]
+A system's next state can depend on its current state and incoming information. | A simulator updates a state vector at each discrete step.
+Feedback can amplify or reduce an existing deviation. | A regulator increases its corrective signal as the measured error grows.
+An equilibrium is a state that remains unchanged under fixed dynamics. | A pendulum resting at its lowest position stays still.
+An attractor can draw neighboring trajectories toward a common state. | Different initial positions approach the same stable configuration.
+A transient response occurs before a system settles. | A disturbance briefly changes a measured quantity before recovery.
+Damping dissipates activity over time. | A swinging object gradually loses amplitude.
+A slow variable retains a trace of earlier activity. | A reservoir empties gradually after an incoming flow stops.
+A nonlinear response need not be proportional to its input. | Increasing a small stimulus crosses a threshold and changes the observed response.
+Coupled components can influence each other's evolution. | Two connected oscillators exchange motion through a spring.
+A phase portrait visualizes trajectories through a state space. | A diagram places velocity on one axis and position on another.
+[statistics]
+A comparison group helps isolate the effect of a changed variable. | Two simulations use identical parameters except for one intervention.
+A held-out test set is not used to select model parameters. | Data from a final experiment remain unseen during calibration.
+A confidence interval represents uncertainty under stated statistical assumptions. | Repeated samples produce intervals with different endpoints.
+A paired comparison links corresponding observations across conditions. | The same initial random seed is used in two experimental settings.
+A median is the middle value of an ordered sample. | A single unusually large observation can affect the mean more strongly than the median.
+An outlier requires investigation rather than automatic deletion. | A rare observation is checked against the original record.
+A censored observation has an incompletely observed endpoint. | An activity episode is still running when the simulation finishes.
+A correlation measures association rather than establishing causation. | Two measured quantities change together without a known mechanism of influence.
+A sampling distribution characterizes variability of an estimator. | Bootstrap resampling repeatedly draws observations from a recorded sample.
+A sensitivity analysis checks how findings change under alternative assumptions. | The calculation is repeated using several plausible threshold values.
+[information_processing]
+A representation can compress details while retaining a useful structure. | A short vector summarizes patterns in a longer document.
+An encoding maps observations into a form suitable for computation. | A text encoder converts phrases into numerical coordinates.
+A similarity score compares the relationship between representations. | Related descriptions occupy nearby regions of an embedding space.
+A lookup table maps a known identity to its stored value. | An index retrieves a record by its identifier.
+A cache reduces the need to repeat an expensive calculation. | A previously computed result is reused for a matching request.
+A checksum can detect accidental changes to stored bytes. | A file is compared with its previously recorded hash.
+An input stream arrives as a sequence of observations. | A sensor supplies measurements at successive moments.
+An output buffer temporarily holds data before transfer. | A program groups several records into a single write.
+A model may combine evidence from different sources. | A classifier compares an image description with contextual text.
+A versioned record retains an earlier state for inspection. | A document preserves its original entry alongside a later revision.
+[memory_research]
+A stored episode can include both content and context. | A journal entry records what happened and when it occurred.
+Recall can bring a related event into awareness. | A familiar sound reminds someone of an earlier place.
+Recently used information may remain easier to retrieve. | A learner remembers a phrase rehearsed a few minutes earlier.
+Repetition can strengthen an association without creating a new fact. | Two concepts become more readily linked after repeated practice.
+Interference can make retrieval more difficult. | Several similar names compete during a recall task.
+Forgetting can reduce accessibility while leaving a stored record intact. | An old note remains in an archive although it is seldom opened.
+A new observation can be integrated with an existing concept. | A learner updates a category after seeing another example.
+A prototype represents common features of a collection of examples. | Several observations contribute to a generalized description.
+A contextual cue may reactivate a previously inactive record. | The smell of rain brings an earlier walk to mind.
+A recollection can be uncertain and should not replace the original evidence. | An archive preserves a photograph even when a later description differs.
+[language]
+A synonym can express a similar meaning using another word. | A writer replaces a term while preserving the general idea.
+Context changes the interpretation of an ambiguous phrase. | The word bank refers to different objects in a financial text and a river description.
+A sentence combines words into a meaningful relation. | A short clause tells the reader who performed an action.
+A metaphor associates an unfamiliar situation with a familiar image. | A writer compares knowledge to a branching tree.
+A question may refer to an object introduced earlier. | A pronoun depends on a preceding sentence for its reference.
+A summary keeps central points while omitting details. | A reader condenses several paragraphs into a brief outline.
+A definition explains how a term is used. | A dictionary entry distinguishes several possible meanings.
+A contradiction occurs when statements cannot both be accepted in the same sense. | A report describes a door as both open and closed at the same moment.
+A translation conveys meaning across languages. | The same instruction is written in two different scripts.
+A dialogue can establish context across multiple turns. | A later response refers to a choice discussed earlier.
+[perception]
+Visual contrast helps separate a shape from its background. | A dark symbol stands out on light paper.
+An object partly hidden behind another can still be recognized. | Only the top of a cup is visible above a box.
+Depth cues help observers judge distances. | Nearby surfaces move more rapidly across a view than remote scenery.
+Attention can shift between objects in a scene. | A reader glances from a diagram to a written label.
+Repeated stimuli may become less noticeable. | A continuous background hum is no longer attended to after a while.
+A visual illusion can differ from the physical measurements of a scene. | Two equal lines appear unequal because of surrounding shapes.
+A blurry image lacks fine spatial detail. | A distant sign becomes clearer after focusing a camera.
+A moving shadow indicates a changing relation between light and objects. | The shadow of a tree shifts across a pavement.
+Multiple sensory channels can describe the same event. | A falling object is both seen and heard.
+Perceptual evidence can be incomplete. | A person hears a sound without seeing its source.
+[mathematics]
+A vector has components that can represent a direction. | A point is described by coordinates along several axes.
+A dot product measures a relation between two vectors. | Normalized vectors give a cosine similarity through their dot product.
+A matrix can represent a linear transformation. | A calculation rotates or rescales a collection of points.
+An eigenvector retains its direction under a suitable linear transformation. | A vector is multiplied by a matrix and scaled along the same line.
+A derivative describes a local rate of change. | The slope of a position curve gives its instantaneous velocity.
+An integral can accumulate a changing quantity across an interval. | The area under a speed curve represents distance traveled.
+A function maps inputs to outputs. | A numerical rule assigns one measured response to each input.
+A graph contains nodes linked by edges. | Several paths connect different locations in a network.
+A norm describes the magnitude of a vector. | A unit vector is rescaled to have length one.
+An optimization problem searches for values that improve a criterion. | A parameter is adjusted to minimize an observed error.
+[thermodynamics]
+Thermal motion produces microscopic fluctuations. | Small particles move irregularly in a surrounding fluid.
+Heat flows naturally from warmer to cooler regions. | A hot cup cools in contact with room air.
+Temperature reflects a statistical property of microscopic motion. | A thermometer records the thermal condition of a sample.
+Insulation reduces the rate of heat transfer. | A covered container stays warm longer than an uncovered one.
+A phase transition changes the physical state of a material. | Ice melts into liquid water as energy is supplied.
+Energy can be transferred between mechanical and thermal forms. | Friction warms surfaces as motion slows.
+A gas expands when allowed to occupy a larger volume. | Air spreads through an opened chamber.
+Evaporation carries energy away from a liquid surface. | Water gradually disappears from an exposed dish.
+A thermal gradient is a spatial temperature difference. | One end of a metal rod is warmer than the other.
+A steady state may involve a continuous flow of energy. | A heated room maintains a nearly constant temperature while losing heat outside.
+[chemistry]
+A chemical reaction rearranges atoms into different molecules. | Two starting substances form products with different properties.
+A catalyst can change the rate of a reaction. | A substance assists a reaction without being consumed overall.
+An acid and a base can react to form different chemical species. | A pH indicator changes color during a controlled experiment.
+A solution contains dissolved substances in a solvent. | Salt disperses throughout a glass of water.
+Concentration describes the amount of a substance in a specified volume. | Dilution reduces the amount of solute per unit volume.
+A reversible reaction can approach an equilibrium composition. | Forward and reverse processes continue at balanced rates.
+Molecular structure influences material properties. | Different arrangements of atoms produce different behavior.
+Surface area can influence the rate of a process. | Finely divided material presents more interface to its surroundings.
+A chemical bond connects atoms through interactions. | A molecular model shows atoms joined in a definite arrangement.
+A precipitate is a solid that forms in a solution. | A previously clear liquid contains visible suspended particles.
+[acoustics]
+Sound waves involve disturbances that travel through a medium. | A speaker causes the surrounding air pressure to vary.
+Frequency relates to the rate of periodic oscillation. | A higher tone has more cycles in the same interval.
+Amplitude describes the size of an oscillation. | A vibrating string moves farther from rest when plucked strongly.
+Reflection of sound can create an echo. | A distant wall returns a sharp clap after a delay.
+Absorbent materials reduce reflected sound energy. | A fabric curtain softens reverberation in a room.
+Interference occurs when waves overlap. | Two sound signals can reinforce or partly cancel each other.
+Resonance occurs when a system responds strongly near a characteristic frequency. | A vibrating object responds to a matching periodic excitation.
+A microphone converts acoustic changes into an electrical signal. | A recorded waveform captures a spoken phrase.
+A spectrum separates contributions at different frequencies. | A graph displays the frequency components of a musical note.
+A quiet interval separates two acoustic events. | A recording shows little activity between distant bell sounds.
+[computer_systems]
+A process can maintain a private working state. | A running application stores intermediate variables in memory.
+A checkpoint records enough state to support resumption. | A simulation restarts from a previously saved snapshot.
+Concurrent tasks may communicate through a queue. | One worker produces records that another worker consumes.
+An event loop processes incoming events as they become available. | A program waits for an input before handling it.
+A database transaction groups related changes together. | A failed transaction leaves the earlier consistent state intact.
+A timestamp records the order or timing of events. | Two measurements are labeled with their acquisition times.
+A scheduler allocates time to different tasks. | A program divides computation across available processors.
+A sparse structure stores only selected nonzero entries. | A large graph maintains a list of neighboring nodes.
+A deterministic computation can reproduce the same result from identical state. | Restoring a simulation also restores its random generator position.
+A log preserves selected events for later analysis. | An engineer inspects a trace to locate the stage where an error occurred.
+[robotics]
+A sensor measures an aspect of the physical environment. | A distance sensor reports the position of a nearby obstacle.
+A controller uses observations to adjust movement. | A mobile machine changes direction when its path is obstructed.
+A trajectory describes a sequence of positions through time. | A robot moves between two waypoints along a planned path.
+A joint allows relative motion between connected components. | A rotating hinge changes the angle between two rigid links.
+A coordinate transformation relates measurements in different frames. | A camera position is expressed relative to a stationary platform.
+An actuator converts a control signal into physical motion. | A motor turns a wheel after receiving an electrical command.
+A calibration identifies the relationship between measured and expected values. | Known points are used to check the accuracy of a camera.
+A planning system can revise a path when conditions change. | A moving obstacle causes a robot to choose a different route.
+An observation can be noisy or incomplete. | A distance reading varies slightly while an object remains still.
+A control loop repeats measurement and adjustment. | A machine compares its current pose with a desired pose.
+[visual_design]
+A silhouette helps define the recognizable shape of a character. | A figure is identifiable even when fine detail is hidden by shadow.
+A material shader describes how a surface interacts with light. | Metallic and rough surfaces reflect light differently.
+Texture coordinates map two-dimensional images onto geometry. | A painted pattern follows the curved surface of an object.
+A mesh consists of connected vertices and faces. | A digital sculpt changes the geometry around a cheek.
+A facial expression can be modified through local shape changes. | Moving the corners of a mouth changes its apparent mood.
+A separate rigid component can be moved without deforming a flexible body. | A mechanical cover is attached to a moving joint.
+A camera's focal length affects framing and perspective choices. | A portrait is photographed using a longer lens at a chosen distance.
+A highlight can reveal the curvature of a surface. | A curved polished object reflects a bright light source.
+A baked texture can preserve surface information on simpler geometry. | A low-detail model displays a surface pattern captured from a detailed version.
+A reference image can guide proportions without being part of the rendered model. | An artist compares a sculpt with an orthographic drawing.
+[ecological_networks]
+An ecosystem contains interacting organisms and physical surroundings. | Plants, insects and soil conditions influence a garden.
+Pollinators transfer pollen between flowers. | An insect visits several blossoms while collecting nectar.
+A food web describes feeding relationships among organisms. | Plants and animals are connected by several chains of consumption.
+Seasonal conditions affect the timing of biological activity. | Trees produce new leaves at different times of the year.
+A population can vary over time. | An observer records the number of birds visiting a field each morning.
+A stream transports water through a landscape. | Flow increases after a period of heavy rain.
+A canopy changes the light reaching vegetation below. | A shaded forest floor receives scattered sunlight.
+Decomposition returns material to the environment. | Fallen leaves gradually break down on the soil.
+Habitats differ in resources and shelter. | Some birds use dense shrubs while others occupy open spaces.
+Environmental feedback can influence the behavior of organisms. | A plant bends toward a brighter part of a window.
+[everyday_experiences]
+A person opens an old notebook and finds a forgotten drawing. | A sketch recalls a moment from a previous project.
+A cup of tea cools beside a keyboard. | Steam disappears as the drink approaches room temperature.
+A window reflects both the room and the outside sky. | A faint reflection overlaps the view of a garden.
+A pencil rolls across a sloped table and stops at an edge. | A small obstruction interrupts a smooth movement.
+A sequence of messages arrives unevenly throughout an afternoon. | Several notifications appear together after a long silence.
+A lamp turns on in a dark room. | Furniture becomes visible as the surroundings brighten.
+A hand turns a page while reading a book. | A new paragraph connects with an idea from the previous page.
+Two friends resume a conversation after an interruption. | A familiar phrase restores the earlier topic.
+A child builds an arrangement using differently colored blocks. | A pattern emerges from repeated placements of objects.
+A traveler photographs a familiar street after rainfall. | Water on the pavement reflects the lights of nearby buildings.
