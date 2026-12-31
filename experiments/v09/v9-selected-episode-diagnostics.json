@@ -1,0 +1,1502 @@
+[
+  {
+    "start": 839,
+    "end": 931,
+    "duration": 93,
+    "peak": 7,
+    "unique_nodes": 9,
+    "sequence": [
+      {
+        "t": 839,
+        "node": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "active": 1
+      },
+      {
+        "t": 855,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 2
+      },
+      {
+        "t": 858,
+        "node": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "active": 2
+      },
+      {
+        "t": 889,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 4
+      },
+      {
+        "t": 928,
+        "node": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "active": 2
+      }
+    ],
+    "cohort": "natural",
+    "source": "bernoulli_tick",
+    "mode": "random_only",
+    "seed": 32018,
+    "original_duration": 93,
+    "recomputed_matches": true,
+    "events_after_onset_inside_episode": [
+      849,
+      858,
+      868,
+      877,
+      905
+    ],
+    "event_count_after_onset": 5,
+    "counterfactual_no_new_input_consecutive_ticks": 24,
+    "counterfactual_censored_601": false,
+    "counterfactual_peak_nodes": 2
+  },
+  {
+    "start": 406,
+    "end": 570,
+    "duration": 165,
+    "peak": 25,
+    "unique_nodes": 47,
+    "sequence": [
+      {
+        "t": 406,
+        "node": 128,
+        "text": "A process can preserve state by writing a checkpoint to disk.",
+        "active": 3
+      },
+      {
+        "t": 420,
+        "node": 149,
+        "text": "A control experiment helps distinguish the effect of one changed condition.",
+        "active": 1
+      },
+      {
+        "t": 422,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 3
+      },
+      {
+        "t": 443,
+        "node": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "active": 5
+      },
+      {
+        "t": 461,
+        "node": 101,
+        "text": "Fog reduces visibility by scattering light near the ground.",
+        "active": 11
+      },
+      {
+        "t": 507,
+        "node": 45,
+        "text": "A textured coating scatters reflected light and reduces gloss.",
+        "active": 9
+      },
+      {
+        "t": 513,
+        "node": 0,
+        "text": "A convex lens refracts light to form a real image near its focal plane.",
+        "active": 19
+      },
+      {
+        "t": 515,
+        "node": 173,
+        "text": "A camera captures an image of a physical scene.",
+        "active": 13
+      },
+      {
+        "t": 524,
+        "node": 132,
+        "text": "Attention changes which features of a complex scene are noticed.",
+        "active": 2
+      },
+      {
+        "t": 525,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 1
+      },
+      {
+        "t": 540,
+        "node": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "active": 5
+      }
+    ],
+    "cohort": "natural",
+    "source": "bernoulli_tick",
+    "mode": "simultaneous",
+    "seed": 32015,
+    "original_duration": 165,
+    "recomputed_matches": true,
+    "events_after_onset_inside_episode": [
+      461,
+      487,
+      513
+    ],
+    "event_count_after_onset": 3,
+    "counterfactual_no_new_input_consecutive_ticks": 58,
+    "counterfactual_censored_601": false,
+    "counterfactual_peak_nodes": 5
+  },
+  {
+    "start": 2023,
+    "end": 2103,
+    "duration": 81,
+    "peak": 8,
+    "unique_nodes": 10,
+    "sequence": [
+      {
+        "t": 2023,
+        "node": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "active": 1
+      },
+      {
+        "t": 2048,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 2
+      },
+      {
+        "t": 2062,
+        "node": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "active": 1
+      },
+      {
+        "t": 2067,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 3
+      },
+      {
+        "t": 2096,
+        "node": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "active": 2
+      }
+    ],
+    "cohort": "natural",
+    "source": "poisson_continuous",
+    "mode": "random_only",
+    "seed": 32019,
+    "original_duration": 81,
+    "recomputed_matches": true,
+    "events_after_onset_inside_episode": [
+      2062
+    ],
+    "event_count_after_onset": 1,
+    "counterfactual_no_new_input_consecutive_ticks": 48,
+    "counterfactual_censored_601": false,
+    "counterfactual_peak_nodes": 2
+  },
+  {
+    "start": 483,
+    "end": 665,
+    "duration": 183,
+    "peak": 30,
+    "unique_nodes": 95,
+    "sequence": [
+      {
+        "t": 483,
+        "node": 114,
+        "text": "A wheel bearing reduces resistance to rotation.",
+        "active": 10
+      },
+      {
+        "t": 490,
+        "node": 163,
+        "text": "An electric motor converts electrical energy into mechanical motion.",
+        "active": 16
+      },
+      {
+        "t": 495,
+        "node": 97,
+        "text": "Cloud droplets form when water vapor condenses onto small particles.",
+        "active": 19
+      },
+      {
+        "t": 502,
+        "node": 45,
+        "text": "A textured coating scatters reflected light and reduces gloss.",
+        "active": 14
+      },
+      {
+        "t": 503,
+        "node": 16,
+        "text": "Tree canopies cast moving shade across a courtyard in the afternoon.",
+        "active": 26
+      },
+      {
+        "t": 508,
+        "node": 18,
+        "text": "A reflective pond beside a walkway creates a calm view of the sky.",
+        "active": 22
+      },
+      {
+        "t": 511,
+        "node": 101,
+        "text": "Fog reduces visibility by scattering light near the ground.",
+        "active": 19
+      },
+      {
+        "t": 524,
+        "node": 45,
+        "text": "A textured coating scatters reflected light and reduces gloss.",
+        "active": 18
+      },
+      {
+        "t": 530,
+        "node": 173,
+        "text": "A camera captures an image of a physical scene.",
+        "active": 30
+      },
+      {
+        "t": 539,
+        "node": 13,
+        "text": "A level-of-detail mesh replaces dense geometry when viewed from far away.",
+        "active": 9
+      },
+      {
+        "t": 544,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 1
+      },
+      {
+        "t": 560,
+        "node": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "active": 4
+      },
+      {
+        "t": 567,
+        "node": 156,
+        "text": "A battery stores energy through chemical processes.",
+        "active": 21
+      },
+      {
+        "t": 573,
+        "node": 111,
+        "text": "A spring stores energy as it is compressed or stretched.",
+        "active": 11
+      },
+      {
+        "t": 574,
+        "node": 112,
+        "text": "A flywheel stores rotational energy.",
+        "active": 25
+      },
+      {
+        "t": 576,
+        "node": 163,
+        "text": "An electric motor converts electrical energy into mechanical motion.",
+        "active": 25
+      },
+      {
+        "t": 580,
+        "node": 156,
+        "text": "A battery stores energy through chemical processes.",
+        "active": 29
+      },
+      {
+        "t": 581,
+        "node": 111,
+        "text": "A spring stores energy as it is compressed or stretched.",
+        "active": 28
+      },
+      {
+        "t": 586,
+        "node": 158,
+        "text": "A generator converts mechanical energy into electrical energy.",
+        "active": 24
+      },
+      {
+        "t": 594,
+        "node": 163,
+        "text": "An electric motor converts electrical energy into mechanical motion.",
+        "active": 21
+      },
+      {
+        "t": 606,
+        "node": 0,
+        "text": "A convex lens refracts light to form a real image near its focal plane.",
+        "active": 14
+      },
+      {
+        "t": 618,
+        "node": 11,
+        "text": "A material's roughness controls whether reflected highlights appear sharp or diffuse.",
+        "active": 16
+      },
+      {
+        "t": 628,
+        "node": 13,
+        "text": "A level-of-detail mesh replaces dense geometry when viewed from far away.",
+        "active": 21
+      },
+      {
+        "t": 637,
+        "node": 141,
+        "text": "A new context can change how a familiar object is understood.",
+        "active": 2
+      },
+      {
+        "t": 638,
+        "node": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "active": 2
+      },
+      {
+        "t": 656,
+        "node": 31,
+        "text": "A notebook records questions that are not yet answered.",
+        "active": 7
+      },
+      {
+        "t": 657,
+        "node": 141,
+        "text": "A new context can change how a familiar object is understood.",
+        "active": 5
+      },
+      {
+        "t": 659,
+        "node": 13,
+        "text": "A level-of-detail mesh replaces dense geometry when viewed from far away.",
+        "active": 3
+      }
+    ],
+    "cohort": "natural",
+    "source": "poisson_continuous",
+    "mode": "simultaneous",
+    "seed": 32007,
+    "original_duration": 183,
+    "recomputed_matches": true,
+    "events_after_onset_inside_episode": [
+      495,
+      502,
+      503,
+      530,
+      567,
+      574,
+      580,
+      606,
+      628,
+      656,
+      656
+    ],
+    "event_count_after_onset": 11,
+    "counterfactual_no_new_input_consecutive_ticks": 32,
+    "counterfactual_censored_601": false,
+    "counterfactual_peak_nodes": 16
+  },
+  {
+    "start": 1255,
+    "end": 1365,
+    "duration": 111,
+    "peak": 19,
+    "unique_nodes": 20,
+    "sequence": [
+      {
+        "t": 1255,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 1
+      },
+      {
+        "t": 1263,
+        "node": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "active": 8
+      },
+      {
+        "t": 1288,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 5
+      },
+      {
+        "t": 1299,
+        "node": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "active": 3
+      },
+      {
+        "t": 1350,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 2
+      }
+    ],
+    "cohort": "natural",
+    "source": "thermal_first_passage",
+    "mode": "random_only",
+    "seed": 32003,
+    "original_duration": 111,
+    "recomputed_matches": true,
+    "events_after_onset_inside_episode": [
+      1263,
+      1299,
+      1307,
+      1309,
+      1328
+    ],
+    "event_count_after_onset": 5,
+    "counterfactual_no_new_input_consecutive_ticks": 43,
+    "counterfactual_censored_601": false,
+    "counterfactual_peak_nodes": 8
+  },
+  {
+    "start": 1161,
+    "end": 1320,
+    "duration": 160,
+    "peak": 28,
+    "unique_nodes": 66,
+    "sequence": [
+      {
+        "t": 1161,
+        "node": 16,
+        "text": "Tree canopies cast moving shade across a courtyard in the afternoon.",
+        "active": 8
+      },
+      {
+        "t": 1162,
+        "node": 104,
+        "text": "A cold front marks a transition between different air masses.",
+        "active": 10
+      },
+      {
+        "t": 1166,
+        "node": 18,
+        "text": "A reflective pond beside a walkway creates a calm view of the sky.",
+        "active": 11
+      },
+      {
+        "t": 1172,
+        "node": 101,
+        "text": "Fog reduces visibility by scattering light near the ground.",
+        "active": 13
+      },
+      {
+        "t": 1192,
+        "node": 45,
+        "text": "A textured coating scatters reflected light and reduces gloss.",
+        "active": 17
+      },
+      {
+        "t": 1194,
+        "node": 18,
+        "text": "A reflective pond beside a walkway creates a calm view of the sky.",
+        "active": 28
+      },
+      {
+        "t": 1206,
+        "node": 0,
+        "text": "A convex lens refracts light to form a real image near its focal plane.",
+        "active": 21
+      },
+      {
+        "t": 1213,
+        "node": 156,
+        "text": "A battery stores energy through chemical processes.",
+        "active": 10
+      },
+      {
+        "t": 1222,
+        "node": 111,
+        "text": "A spring stores energy as it is compressed or stretched.",
+        "active": 6
+      },
+      {
+        "t": 1231,
+        "node": 156,
+        "text": "A battery stores energy through chemical processes.",
+        "active": 19
+      },
+      {
+        "t": 1238,
+        "node": 20,
+        "text": "A glass pavilion lets visitors see the surrounding forest.",
+        "active": 10
+      },
+      {
+        "t": 1244,
+        "node": 18,
+        "text": "A reflective pond beside a walkway creates a calm view of the sky.",
+        "active": 6
+      },
+      {
+        "t": 1245,
+        "node": 45,
+        "text": "A textured coating scatters reflected light and reduces gloss.",
+        "active": 7
+      },
+      {
+        "t": 1276,
+        "node": 156,
+        "text": "A battery stores energy through chemical processes.",
+        "active": 8
+      },
+      {
+        "t": 1285,
+        "node": 111,
+        "text": "A spring stores energy as it is compressed or stretched.",
+        "active": 8
+      },
+      {
+        "t": 1297,
+        "node": 163,
+        "text": "An electric motor converts electrical energy into mechanical motion.",
+        "active": 4
+      },
+      {
+        "t": 1299,
+        "node": 156,
+        "text": "A battery stores energy through chemical processes.",
+        "active": 15
+      },
+      {
+        "t": 1302,
+        "node": 158,
+        "text": "A generator converts mechanical energy into electrical energy.",
+        "active": 15
+      },
+      {
+        "t": 1315,
+        "node": 163,
+        "text": "An electric motor converts electrical energy into mechanical motion.",
+        "active": 6
+      }
+    ],
+    "cohort": "natural",
+    "source": "thermal_first_passage",
+    "mode": "simultaneous",
+    "seed": 32005,
+    "original_duration": 160,
+    "recomputed_matches": true,
+    "events_after_onset_inside_episode": [
+      1194,
+      1206,
+      1213,
+      1231,
+      1238,
+      1276,
+      1299
+    ],
+    "event_count_after_onset": 7,
+    "counterfactual_no_new_input_consecutive_ticks": 47,
+    "counterfactual_censored_601": false,
+    "counterfactual_peak_nodes": 18
+  },
+  {
+    "start": 1559,
+    "end": 1628,
+    "duration": 70,
+    "peak": 5,
+    "unique_nodes": 6,
+    "sequence": [
+      {
+        "t": 1559,
+        "node": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "active": 1
+      },
+      {
+        "t": 1567,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 4
+      },
+      {
+        "t": 1591,
+        "node": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "active": 2
+      },
+      {
+        "t": 1616,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 2
+      }
+    ],
+    "cohort": "natural",
+    "source": "clustered_branching",
+    "mode": "random_only",
+    "seed": 32030,
+    "original_duration": 70,
+    "recomputed_matches": true,
+    "events_after_onset_inside_episode": [
+      1591,
+      1592
+    ],
+    "event_count_after_onset": 2,
+    "counterfactual_no_new_input_consecutive_ticks": 45,
+    "counterfactual_censored_601": false,
+    "counterfactual_peak_nodes": 5
+  },
+  {
+    "start": 1355,
+    "end": 1532,
+    "duration": 178,
+    "peak": 38,
+    "unique_nodes": 99,
+    "sequence": [
+      {
+        "t": 1355,
+        "node": 137,
+        "text": "A sudden noise can interrupt attention to another activity.",
+        "active": 13
+      },
+      {
+        "t": 1357,
+        "node": 156,
+        "text": "A battery stores energy through chemical processes.",
+        "active": 13
+      },
+      {
+        "t": 1359,
+        "node": 101,
+        "text": "Fog reduces visibility by scattering light near the ground.",
+        "active": 13
+      },
+      {
+        "t": 1362,
+        "node": 54,
+        "text": "Plant leaves use sunlight to produce chemical energy through photosynthesis.",
+        "active": 8
+      },
+      {
+        "t": 1365,
+        "node": 156,
+        "text": "A battery stores energy through chemical processes.",
+        "active": 10
+      },
+      {
+        "t": 1369,
+        "node": 111,
+        "text": "A spring stores energy as it is compressed or stretched.",
+        "active": 8
+      },
+      {
+        "t": 1371,
+        "node": 16,
+        "text": "Tree canopies cast moving shade across a courtyard in the afternoon.",
+        "active": 27
+      },
+      {
+        "t": 1372,
+        "node": 20,
+        "text": "A glass pavilion lets visitors see the surrounding forest.",
+        "active": 23
+      },
+      {
+        "t": 1376,
+        "node": 47,
+        "text": "Transparent glass transmits visible light but some light is reflected.",
+        "active": 18
+      },
+      {
+        "t": 1378,
+        "node": 101,
+        "text": "Fog reduces visibility by scattering light near the ground.",
+        "active": 30
+      },
+      {
+        "t": 1379,
+        "node": 137,
+        "text": "A sudden noise can interrupt attention to another activity.",
+        "active": 30
+      },
+      {
+        "t": 1385,
+        "node": 31,
+        "text": "A notebook records questions that are not yet answered.",
+        "active": 6
+      },
+      {
+        "t": 1391,
+        "node": 81,
+        "text": "A rest indicates a period of silence in musical notation.",
+        "active": 6
+      },
+      {
+        "t": 1393,
+        "node": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "active": 6
+      },
+      {
+        "t": 1410,
+        "node": 20,
+        "text": "A glass pavilion lets visitors see the surrounding forest.",
+        "active": 13
+      },
+      {
+        "t": 1412,
+        "node": 18,
+        "text": "A reflective pond beside a walkway creates a calm view of the sky.",
+        "active": 6
+      },
+      {
+        "t": 1416,
+        "node": 49,
+        "text": "A forest canopy regulates the light reaching plants on the ground.",
+        "active": 27
+      },
+      {
+        "t": 1421,
+        "node": 0,
+        "text": "A convex lens refracts light to form a real image near its focal plane.",
+        "active": 27
+      },
+      {
+        "t": 1427,
+        "node": 18,
+        "text": "A reflective pond beside a walkway creates a calm view of the sky.",
+        "active": 32
+      },
+      {
+        "t": 1434,
+        "node": 101,
+        "text": "Fog reduces visibility by scattering light near the ground.",
+        "active": 28
+      },
+      {
+        "t": 1435,
+        "node": 4,
+        "text": "Light scattering in mist makes distant mountains appear hazy.",
+        "active": 38
+      },
+      {
+        "t": 1436,
+        "node": 101,
+        "text": "Fog reduces visibility by scattering light near the ground.",
+        "active": 34
+      },
+      {
+        "t": 1437,
+        "node": 21,
+        "text": "An atrium admits daylight to several floors of a building.",
+        "active": 33
+      },
+      {
+        "t": 1441,
+        "node": 101,
+        "text": "Fog reduces visibility by scattering light near the ground.",
+        "active": 25
+      },
+      {
+        "t": 1443,
+        "node": 47,
+        "text": "Transparent glass transmits visible light but some light is reflected.",
+        "active": 12
+      },
+      {
+        "t": 1446,
+        "node": 137,
+        "text": "A sudden noise can interrupt attention to another activity.",
+        "active": 2
+      },
+      {
+        "t": 1448,
+        "node": 132,
+        "text": "Attention changes which features of a complex scene are noticed.",
+        "active": 4
+      },
+      {
+        "t": 1449,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 4
+      },
+      {
+        "t": 1451,
+        "node": 137,
+        "text": "A sudden noise can interrupt attention to another activity.",
+        "active": 20
+      },
+      {
+        "t": 1453,
+        "node": 101,
+        "text": "Fog reduces visibility by scattering light near the ground.",
+        "active": 14
+      },
+      {
+        "t": 1455,
+        "node": 21,
+        "text": "An atrium admits daylight to several floors of a building.",
+        "active": 12
+      },
+      {
+        "t": 1459,
+        "node": 20,
+        "text": "A glass pavilion lets visitors see the surrounding forest.",
+        "active": 21
+      },
+      {
+        "t": 1461,
+        "node": 16,
+        "text": "Tree canopies cast moving shade across a courtyard in the afternoon.",
+        "active": 18
+      },
+      {
+        "t": 1467,
+        "node": 13,
+        "text": "A level-of-detail mesh replaces dense geometry when viewed from far away.",
+        "active": 12
+      },
+      {
+        "t": 1468,
+        "node": 156,
+        "text": "A battery stores energy through chemical processes.",
+        "active": 6
+      },
+      {
+        "t": 1477,
+        "node": 111,
+        "text": "A spring stores energy as it is compressed or stretched.",
+        "active": 5
+      },
+      {
+        "t": 1480,
+        "node": 141,
+        "text": "A new context can change how a familiar object is understood.",
+        "active": 4
+      },
+      {
+        "t": 1485,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 2
+      },
+      {
+        "t": 1496,
+        "node": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "active": 5
+      },
+      {
+        "t": 1515,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 5
+      }
+    ],
+    "cohort": "natural",
+    "source": "clustered_branching",
+    "mode": "simultaneous",
+    "seed": 32008,
+    "original_duration": 178,
+    "recomputed_matches": true,
+    "events_after_onset_inside_episode": [
+      1357,
+      1358,
+      1359,
+      1371,
+      1371,
+      1373,
+      1378,
+      1385,
+      1410,
+      1416,
+      1427,
+      1434,
+      1435,
+      1435,
+      1437,
+      1441,
+      1443,
+      1451,
+      1453,
+      1455,
+      1459,
+      1461,
+      1462,
+      1468,
+      1480
+    ],
+    "event_count_after_onset": 25,
+    "counterfactual_no_new_input_consecutive_ticks": 10,
+    "counterfactual_censored_601": false,
+    "counterfactual_peak_nodes": 13
+  },
+  {
+    "start": 401,
+    "end": 564,
+    "duration": 164,
+    "peak": 25,
+    "unique_nodes": 47,
+    "sequence": [
+      {
+        "t": 401,
+        "node": 128,
+        "text": "A process can preserve state by writing a checkpoint to disk.",
+        "active": 3
+      },
+      {
+        "t": 415,
+        "node": 149,
+        "text": "A control experiment helps distinguish the effect of one changed condition.",
+        "active": 1
+      },
+      {
+        "t": 417,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 3
+      },
+      {
+        "t": 438,
+        "node": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "active": 5
+      },
+      {
+        "t": 455,
+        "node": 101,
+        "text": "Fog reduces visibility by scattering light near the ground.",
+        "active": 11
+      },
+      {
+        "t": 501,
+        "node": 45,
+        "text": "A textured coating scatters reflected light and reduces gloss.",
+        "active": 9
+      },
+      {
+        "t": 506,
+        "node": 0,
+        "text": "A convex lens refracts light to form a real image near its focal plane.",
+        "active": 20
+      },
+      {
+        "t": 509,
+        "node": 173,
+        "text": "A camera captures an image of a physical scene.",
+        "active": 13
+      },
+      {
+        "t": 517,
+        "node": 132,
+        "text": "Attention changes which features of a complex scene are noticed.",
+        "active": 1
+      },
+      {
+        "t": 518,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 1
+      },
+      {
+        "t": 533,
+        "node": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "active": 5
+      }
+    ],
+    "cohort": "matched_budget",
+    "source": "bernoulli_tick",
+    "mode": "simultaneous",
+    "seed": 32015,
+    "original_duration": 164,
+    "recomputed_matches": true,
+    "events_after_onset_inside_episode": [
+      455,
+      481,
+      506
+    ],
+    "event_count_after_onset": 3,
+    "counterfactual_no_new_input_consecutive_ticks": 58,
+    "counterfactual_censored_601": false,
+    "counterfactual_peak_nodes": 5
+  },
+  {
+    "start": 1370,
+    "end": 1498,
+    "duration": 129,
+    "peak": 18,
+    "unique_nodes": 31,
+    "sequence": [
+      {
+        "t": 1370,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 1
+      },
+      {
+        "t": 1397,
+        "node": 20,
+        "text": "A glass pavilion lets visitors see the surrounding forest.",
+        "active": 9
+      },
+      {
+        "t": 1401,
+        "node": 18,
+        "text": "A reflective pond beside a walkway creates a calm view of the sky.",
+        "active": 11
+      },
+      {
+        "t": 1408,
+        "node": 101,
+        "text": "Fog reduces visibility by scattering light near the ground.",
+        "active": 15
+      },
+      {
+        "t": 1426,
+        "node": 45,
+        "text": "A textured coating scatters reflected light and reduces gloss.",
+        "active": 17
+      },
+      {
+        "t": 1440,
+        "node": 128,
+        "text": "A process can preserve state by writing a checkpoint to disk.",
+        "active": 3
+      },
+      {
+        "t": 1455,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 4
+      },
+      {
+        "t": 1475,
+        "node": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "active": 5
+      }
+    ],
+    "cohort": "matched_budget",
+    "source": "poisson_continuous",
+    "mode": "simultaneous",
+    "seed": 32001,
+    "original_duration": 129,
+    "recomputed_matches": true,
+    "events_after_onset_inside_episode": [
+      1397,
+      1440
+    ],
+    "event_count_after_onset": 2,
+    "counterfactual_no_new_input_consecutive_ticks": 39,
+    "counterfactual_censored_601": false,
+    "counterfactual_peak_nodes": 4
+  },
+  {
+    "start": 1156,
+    "end": 1315,
+    "duration": 160,
+    "peak": 28,
+    "unique_nodes": 66,
+    "sequence": [
+      {
+        "t": 1156,
+        "node": 16,
+        "text": "Tree canopies cast moving shade across a courtyard in the afternoon.",
+        "active": 8
+      },
+      {
+        "t": 1157,
+        "node": 104,
+        "text": "A cold front marks a transition between different air masses.",
+        "active": 10
+      },
+      {
+        "t": 1161,
+        "node": 18,
+        "text": "A reflective pond beside a walkway creates a calm view of the sky.",
+        "active": 11
+      },
+      {
+        "t": 1168,
+        "node": 101,
+        "text": "Fog reduces visibility by scattering light near the ground.",
+        "active": 13
+      },
+      {
+        "t": 1187,
+        "node": 45,
+        "text": "A textured coating scatters reflected light and reduces gloss.",
+        "active": 17
+      },
+      {
+        "t": 1189,
+        "node": 18,
+        "text": "A reflective pond beside a walkway creates a calm view of the sky.",
+        "active": 28
+      },
+      {
+        "t": 1201,
+        "node": 0,
+        "text": "A convex lens refracts light to form a real image near its focal plane.",
+        "active": 21
+      },
+      {
+        "t": 1208,
+        "node": 156,
+        "text": "A battery stores energy through chemical processes.",
+        "active": 10
+      },
+      {
+        "t": 1217,
+        "node": 111,
+        "text": "A spring stores energy as it is compressed or stretched.",
+        "active": 6
+      },
+      {
+        "t": 1226,
+        "node": 156,
+        "text": "A battery stores energy through chemical processes.",
+        "active": 19
+      },
+      {
+        "t": 1233,
+        "node": 20,
+        "text": "A glass pavilion lets visitors see the surrounding forest.",
+        "active": 10
+      },
+      {
+        "t": 1239,
+        "node": 18,
+        "text": "A reflective pond beside a walkway creates a calm view of the sky.",
+        "active": 6
+      },
+      {
+        "t": 1240,
+        "node": 45,
+        "text": "A textured coating scatters reflected light and reduces gloss.",
+        "active": 7
+      },
+      {
+        "t": 1271,
+        "node": 156,
+        "text": "A battery stores energy through chemical processes.",
+        "active": 8
+      },
+      {
+        "t": 1280,
+        "node": 111,
+        "text": "A spring stores energy as it is compressed or stretched.",
+        "active": 8
+      },
+      {
+        "t": 1292,
+        "node": 163,
+        "text": "An electric motor converts electrical energy into mechanical motion.",
+        "active": 4
+      },
+      {
+        "t": 1294,
+        "node": 156,
+        "text": "A battery stores energy through chemical processes.",
+        "active": 15
+      },
+      {
+        "t": 1297,
+        "node": 158,
+        "text": "A generator converts mechanical energy into electrical energy.",
+        "active": 15
+      },
+      {
+        "t": 1310,
+        "node": 163,
+        "text": "An electric motor converts electrical energy into mechanical motion.",
+        "active": 6
+      }
+    ],
+    "cohort": "matched_budget",
+    "source": "thermal_first_passage",
+    "mode": "simultaneous",
+    "seed": 32005,
+    "original_duration": 160,
+    "recomputed_matches": true,
+    "events_after_onset_inside_episode": [
+      1189,
+      1201,
+      1208,
+      1226,
+      1233,
+      1271,
+      1294
+    ],
+    "event_count_after_onset": 7,
+    "counterfactual_no_new_input_consecutive_ticks": 47,
+    "counterfactual_censored_601": false,
+    "counterfactual_peak_nodes": 18
+  },
+  {
+    "start": 1691,
+    "end": 1897,
+    "duration": 207,
+    "peak": 36,
+    "unique_nodes": 99,
+    "sequence": [
+      {
+        "t": 1691,
+        "node": 137,
+        "text": "A sudden noise can interrupt attention to another activity.",
+        "active": 13
+      },
+      {
+        "t": 1693,
+        "node": 156,
+        "text": "A battery stores energy through chemical processes.",
+        "active": 14
+      },
+      {
+        "t": 1705,
+        "node": 111,
+        "text": "A spring stores energy as it is compressed or stretched.",
+        "active": 7
+      },
+      {
+        "t": 1710,
+        "node": 97,
+        "text": "Cloud droplets form when water vapor condenses onto small particles.",
+        "active": 23
+      },
+      {
+        "t": 1711,
+        "node": 20,
+        "text": "A glass pavilion lets visitors see the surrounding forest.",
+        "active": 30
+      },
+      {
+        "t": 1716,
+        "node": 47,
+        "text": "Transparent glass transmits visible light but some light is reflected.",
+        "active": 20
+      },
+      {
+        "t": 1719,
+        "node": 137,
+        "text": "A sudden noise can interrupt attention to another activity.",
+        "active": 31
+      },
+      {
+        "t": 1728,
+        "node": 31,
+        "text": "A notebook records questions that are not yet answered.",
+        "active": 6
+      },
+      {
+        "t": 1736,
+        "node": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "active": 9
+      },
+      {
+        "t": 1759,
+        "node": 20,
+        "text": "A glass pavilion lets visitors see the surrounding forest.",
+        "active": 12
+      },
+      {
+        "t": 1761,
+        "node": 18,
+        "text": "A reflective pond beside a walkway creates a calm view of the sky.",
+        "active": 7
+      },
+      {
+        "t": 1767,
+        "node": 49,
+        "text": "A forest canopy regulates the light reaching plants on the ground.",
+        "active": 30
+      },
+      {
+        "t": 1772,
+        "node": 0,
+        "text": "A convex lens refracts light to form a real image near its focal plane.",
+        "active": 29
+      },
+      {
+        "t": 1779,
+        "node": 101,
+        "text": "Fog reduces visibility by scattering light near the ground.",
+        "active": 26
+      },
+      {
+        "t": 1781,
+        "node": 18,
+        "text": "A reflective pond beside a walkway creates a calm view of the sky.",
+        "active": 32
+      },
+      {
+        "t": 1788,
+        "node": 101,
+        "text": "Fog reduces visibility by scattering light near the ground.",
+        "active": 24
+      },
+      {
+        "t": 1790,
+        "node": 18,
+        "text": "A reflective pond beside a walkway creates a calm view of the sky.",
+        "active": 36
+      },
+      {
+        "t": 1791,
+        "node": 97,
+        "text": "Cloud droplets form when water vapor condenses onto small particles.",
+        "active": 34
+      },
+      {
+        "t": 1793,
+        "node": 21,
+        "text": "An atrium admits daylight to several floors of a building.",
+        "active": 31
+      },
+      {
+        "t": 1797,
+        "node": 101,
+        "text": "Fog reduces visibility by scattering light near the ground.",
+        "active": 21
+      },
+      {
+        "t": 1800,
+        "node": 47,
+        "text": "Transparent glass transmits visible light but some light is reflected.",
+        "active": 10
+      },
+      {
+        "t": 1801,
+        "node": 137,
+        "text": "A sudden noise can interrupt attention to another activity.",
+        "active": 5
+      },
+      {
+        "t": 1804,
+        "node": 132,
+        "text": "Attention changes which features of a complex scene are noticed.",
+        "active": 7
+      },
+      {
+        "t": 1805,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 7
+      },
+      {
+        "t": 1810,
+        "node": 137,
+        "text": "A sudden noise can interrupt attention to another activity.",
+        "active": 24
+      },
+      {
+        "t": 1811,
+        "node": 72,
+        "text": "A musical rhythm organizes sounds and silences over time.",
+        "active": 24
+      },
+      {
+        "t": 1813,
+        "node": 81,
+        "text": "A rest indicates a period of silence in musical notation.",
+        "active": 14
+      },
+      {
+        "t": 1815,
+        "node": 21,
+        "text": "An atrium admits daylight to several floors of a building.",
+        "active": 9
+      },
+      {
+        "t": 1820,
+        "node": 20,
+        "text": "A glass pavilion lets visitors see the surrounding forest.",
+        "active": 23
+      },
+      {
+        "t": 1822,
+        "node": 16,
+        "text": "Tree canopies cast moving shade across a courtyard in the afternoon.",
+        "active": 21
+      },
+      {
+        "t": 1828,
+        "node": 18,
+        "text": "A reflective pond beside a walkway creates a calm view of the sky.",
+        "active": 15
+      },
+      {
+        "t": 1832,
+        "node": 156,
+        "text": "A battery stores energy through chemical processes.",
+        "active": 11
+      },
+      {
+        "t": 1842,
+        "node": 111,
+        "text": "A spring stores energy as it is compressed or stretched.",
+        "active": 4
+      },
+      {
+        "t": 1847,
+        "node": 141,
+        "text": "A new context can change how a familiar object is understood.",
+        "active": 2
+      },
+      {
+        "t": 1852,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 3
+      },
+      {
+        "t": 1867,
+        "node": 148,
+        "text": "A repeated measurement can reveal variation in an instrument.",
+        "active": 5
+      },
+      {
+        "t": 1879,
+        "node": 134,
+        "text": "Repetition can make a stimulus feel familiar.",
+        "active": 5
+      }
+    ],
+    "cohort": "matched_budget",
+    "source": "clustered_branching",
+    "mode": "simultaneous",
+    "seed": 32008,
+    "original_duration": 207,
+    "recomputed_matches": true,
+    "events_after_onset_inside_episode": [
+      1693,
+      1694,
+      1696,
+      1710,
+      1711,
+      1713,
+      1719,
+      1728,
+      1759,
+      1767,
+      1781,
+      1789,
+      1790,
+      1791,
+      1793,
+      1798,
+      1800,
+      1810,
+      1813,
+      1815,
+      1820,
+      1823,
+      1824,
+      1832,
+      1847
+    ],
+    "event_count_after_onset": 25,
+    "counterfactual_no_new_input_consecutive_ticks": 11,
+    "counterfactual_censored_601": false,
+    "counterfactual_peak_nodes": 13
+  }
+]

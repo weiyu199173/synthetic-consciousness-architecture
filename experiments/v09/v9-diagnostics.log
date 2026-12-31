@@ -1,0 +1,12 @@
+bernoulli_tick random_only 93 5 24 True
+bernoulli_tick simultaneous 165 3 58 True
+poisson_continuous random_only 81 1 48 True
+poisson_continuous simultaneous 183 11 32 True
+thermal_first_passage random_only 111 5 43 True
+thermal_first_passage simultaneous 160 7 47 True
+clustered_branching random_only 70 2 45 True
+clustered_branching simultaneous 178 25 10 True
+MATCHED bernoulli_tick 164 3 58 True
+MATCHED poisson_continuous 129 2 39 True
+MATCHED thermal_first_passage 160 7 47 True
+MATCHED clustered_branching 207 25 11 True

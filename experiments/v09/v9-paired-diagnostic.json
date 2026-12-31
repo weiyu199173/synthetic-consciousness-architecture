@@ -1,0 +1,10 @@
+{
+  "matched_budget_cluster_minus_bernoulli_quiet_mean_pp": 17.19375,
+  "paired_bootstrap_95_interval_pp": [
+    15.013515625000002,
+    19.253229166666664
+  ],
+  "seed_count": 32,
+  "bootstrap_resamples": 10000,
+  "posthoc": true
+}
