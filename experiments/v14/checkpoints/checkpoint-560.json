@@ -1,0 +1,31 @@
+{
+  "completed_actual_decisions": 560,
+  "raw_prefix_sha256": "3970e3d5fe2a2930706d514ae900a4105966619c600e75ecbad7357e5c7739f2",
+  "gzip_sha256": "d8c8dafa9930158df2375fbabb45c82fa8a1bd4a255c80521972f3ce19e529d8",
+  "complete_scene_blocks": 20,
+  "complete_scene_ids": [
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E19",
+    "E21",
+    "E23",
+    "E24"
+  ],
+  "frozen_input_manifest": "082e7b76bddbb70000dd216d421dc3f24d366a92a53dfe30b9f1b3589e5e4061",
+  "all_prompt_cache_n_zero": true,
+  "status": "Partial execution evidence checkpoint; no scoring or selection yet."
+}
