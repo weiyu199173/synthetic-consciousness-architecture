@@ -1,0 +1,810 @@
+{
+  "actual_input_tokens_total": 170628,
+  "actual_model_calls": 672,
+  "arms": {
+    "D": {
+      "all": {
+        "invalid": 0,
+        "mean_normalized": 0.6079613095238096,
+        "n": 96,
+        "optimal": 48,
+        "oracle": 546,
+        "reward": 336
+      },
+      "ambiguous": {
+        "invalid": 0,
+        "mean_normalized": 0.6142526455026455,
+        "n": 72,
+        "optimal": 36,
+        "oracle": 414,
+        "reward": 258
+      },
+      "control": {
+        "invalid": 0,
+        "mean_normalized": 0.5890873015873016,
+        "n": 24,
+        "optimal": 12,
+        "oracle": 132,
+        "reward": 78
+      }
+    },
+    "H": {
+      "all": {
+        "invalid": 0,
+        "mean_normalized": 0.6079613095238096,
+        "n": 96,
+        "optimal": 48,
+        "oracle": 546,
+        "reward": 336
+      },
+      "ambiguous": {
+        "invalid": 0,
+        "mean_normalized": 0.6142526455026455,
+        "n": 72,
+        "optimal": 36,
+        "oracle": 414,
+        "reward": 258
+      },
+      "control": {
+        "invalid": 0,
+        "mean_normalized": 0.5890873015873016,
+        "n": 24,
+        "optimal": 12,
+        "oracle": 132,
+        "reward": 78
+      }
+    },
+    "N": {
+      "all": {
+        "invalid": 0,
+        "mean_normalized": 0.6079613095238096,
+        "n": 96,
+        "optimal": 48,
+        "oracle": 546,
+        "reward": 336
+      },
+      "ambiguous": {
+        "invalid": 0,
+        "mean_normalized": 0.6142526455026455,
+        "n": 72,
+        "optimal": 36,
+        "oracle": 414,
+        "reward": 258
+      },
+      "control": {
+        "invalid": 0,
+        "mean_normalized": 0.5890873015873016,
+        "n": 24,
+        "optimal": 12,
+        "oracle": 132,
+        "reward": 78
+      }
+    },
+    "Q": {
+      "all": {
+        "invalid": 0,
+        "mean_normalized": 0.6079613095238096,
+        "n": 96,
+        "optimal": 48,
+        "oracle": 546,
+        "reward": 336
+      },
+      "ambiguous": {
+        "invalid": 0,
+        "mean_normalized": 0.6142526455026455,
+        "n": 72,
+        "optimal": 36,
+        "oracle": 414,
+        "reward": 258
+      },
+      "control": {
+        "invalid": 0,
+        "mean_normalized": 0.5890873015873016,
+        "n": 24,
+        "optimal": 12,
+        "oracle": 132,
+        "reward": 78
+      }
+    },
+    "S": {
+      "all": {
+        "invalid": 0,
+        "mean_normalized": 0.6079613095238096,
+        "n": 96,
+        "optimal": 48,
+        "oracle": 546,
+        "reward": 336
+      },
+      "ambiguous": {
+        "invalid": 0,
+        "mean_normalized": 0.6142526455026455,
+        "n": 72,
+        "optimal": 36,
+        "oracle": 414,
+        "reward": 258
+      },
+      "control": {
+        "invalid": 0,
+        "mean_normalized": 0.5890873015873016,
+        "n": 24,
+        "optimal": 12,
+        "oracle": 132,
+        "reward": 78
+      }
+    },
+    "X": {
+      "all": {
+        "invalid": 0,
+        "mean_normalized": 0.6079613095238096,
+        "n": 96,
+        "optimal": 48,
+        "oracle": 546,
+        "reward": 336
+      },
+      "ambiguous": {
+        "invalid": 0,
+        "mean_normalized": 0.6142526455026455,
+        "n": 72,
+        "optimal": 36,
+        "oracle": 414,
+        "reward": 258
+      },
+      "control": {
+        "invalid": 0,
+        "mean_normalized": 0.5890873015873016,
+        "n": 24,
+        "optimal": 12,
+        "oracle": 132,
+        "reward": 78
+      }
+    },
+    "Z": {
+      "all": {
+        "invalid": 0,
+        "mean_normalized": 0.6079613095238096,
+        "n": 96,
+        "optimal": 48,
+        "oracle": 546,
+        "reward": 336
+      },
+      "ambiguous": {
+        "invalid": 0,
+        "mean_normalized": 0.6142526455026456,
+        "n": 72,
+        "optimal": 36,
+        "oracle": 414,
+        "reward": 258
+      },
+      "control": {
+        "invalid": 0,
+        "mean_normalized": 0.5890873015873016,
+        "n": 24,
+        "optimal": 12,
+        "oracle": 132,
+        "reward": 78
+      }
+    }
+  },
+  "complete_independent_scene_blocks": 24,
+  "complete_scene_ids": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E18",
+    "E19",
+    "E20",
+    "E21",
+    "E22",
+    "E23",
+    "E24"
+  ],
+  "expected_total_calls": 672,
+  "limitations": "One fixed local 0.5B LLM, greedy grammar-constrained A/B, one-step task; only complete blocks; no adaptation-step measurement or consciousness claim.",
+  "max_actual_input_tokens": 264,
+  "paired": {
+    "D-H:all": {
+      "bootstrap_percentile95": [
+        0.0,
+        0.0
+      ],
+      "independent_scene_blocks": 24,
+      "mean_scene_normalized_reward_delta": 0.0,
+      "paired_cases": 96,
+      "route_action_changes": 0,
+      "scene_deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "D-H:ambiguous": {
+      "bootstrap_percentile95": [
+        0.0,
+        0.0
+      ],
+      "independent_scene_blocks": 18,
+      "mean_scene_normalized_reward_delta": 0.0,
+      "paired_cases": 72,
+      "route_action_changes": 0,
+      "scene_deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "D-H:control": {
+      "bootstrap_percentile95": [
+        0.0,
+        0.0
+      ],
+      "independent_scene_blocks": 6,
+      "mean_scene_normalized_reward_delta": 0.0,
+      "paired_cases": 24,
+      "route_action_changes": 0,
+      "scene_deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "D-N:all": {
+      "bootstrap_percentile95": [
+        0.0,
+        0.0
+      ],
+      "independent_scene_blocks": 24,
+      "mean_scene_normalized_reward_delta": 0.0,
+      "paired_cases": 96,
+      "route_action_changes": 0,
+      "scene_deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "D-N:ambiguous": {
+      "bootstrap_percentile95": [
+        0.0,
+        0.0
+      ],
+      "independent_scene_blocks": 18,
+      "mean_scene_normalized_reward_delta": 0.0,
+      "paired_cases": 72,
+      "route_action_changes": 0,
+      "scene_deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "D-N:control": {
+      "bootstrap_percentile95": [
+        0.0,
+        0.0
+      ],
+      "independent_scene_blocks": 6,
+      "mean_scene_normalized_reward_delta": 0.0,
+      "paired_cases": 24,
+      "route_action_changes": 0,
+      "scene_deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "D-S:all": {
+      "bootstrap_percentile95": [
+        0.0,
+        0.0
+      ],
+      "independent_scene_blocks": 24,
+      "mean_scene_normalized_reward_delta": 0.0,
+      "paired_cases": 96,
+      "route_action_changes": 0,
+      "scene_deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "D-S:ambiguous": {
+      "bootstrap_percentile95": [
+        0.0,
+        0.0
+      ],
+      "independent_scene_blocks": 18,
+      "mean_scene_normalized_reward_delta": 0.0,
+      "paired_cases": 72,
+      "route_action_changes": 0,
+      "scene_deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "D-S:control": {
+      "bootstrap_percentile95": [
+        0.0,
+        0.0
+      ],
+      "independent_scene_blocks": 6,
+      "mean_scene_normalized_reward_delta": 0.0,
+      "paired_cases": 24,
+      "route_action_changes": 0,
+      "scene_deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "D-X:all": {
+      "bootstrap_percentile95": [
+        0.0,
+        0.0
+      ],
+      "independent_scene_blocks": 24,
+      "mean_scene_normalized_reward_delta": 0.0,
+      "paired_cases": 96,
+      "route_action_changes": 0,
+      "scene_deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "D-X:ambiguous": {
+      "bootstrap_percentile95": [
+        0.0,
+        0.0
+      ],
+      "independent_scene_blocks": 18,
+      "mean_scene_normalized_reward_delta": 0.0,
+      "paired_cases": 72,
+      "route_action_changes": 0,
+      "scene_deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "D-X:control": {
+      "bootstrap_percentile95": [
+        0.0,
+        0.0
+      ],
+      "independent_scene_blocks": 6,
+      "mean_scene_normalized_reward_delta": 0.0,
+      "paired_cases": 24,
+      "route_action_changes": 0,
+      "scene_deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "D-Z:all": {
+      "bootstrap_percentile95": [
+        0.0,
+        0.0
+      ],
+      "independent_scene_blocks": 24,
+      "mean_scene_normalized_reward_delta": 0.0,
+      "paired_cases": 96,
+      "route_action_changes": 0,
+      "scene_deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "D-Z:ambiguous": {
+      "bootstrap_percentile95": [
+        0.0,
+        0.0
+      ],
+      "independent_scene_blocks": 18,
+      "mean_scene_normalized_reward_delta": 0.0,
+      "paired_cases": 72,
+      "route_action_changes": 0,
+      "scene_deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "D-Z:control": {
+      "bootstrap_percentile95": [
+        0.0,
+        0.0
+      ],
+      "independent_scene_blocks": 6,
+      "mean_scene_normalized_reward_delta": 0.0,
+      "paired_cases": 24,
+      "route_action_changes": 0,
+      "scene_deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "N-Q:all": {
+      "bootstrap_percentile95": [
+        0.0,
+        0.0
+      ],
+      "independent_scene_blocks": 24,
+      "mean_scene_normalized_reward_delta": 0.0,
+      "paired_cases": 96,
+      "route_action_changes": 0,
+      "scene_deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "N-Q:ambiguous": {
+      "bootstrap_percentile95": [
+        0.0,
+        0.0
+      ],
+      "independent_scene_blocks": 18,
+      "mean_scene_normalized_reward_delta": 0.0,
+      "paired_cases": 72,
+      "route_action_changes": 0,
+      "scene_deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "N-Q:control": {
+      "bootstrap_percentile95": [
+        0.0,
+        0.0
+      ],
+      "independent_scene_blocks": 6,
+      "mean_scene_normalized_reward_delta": 0.0,
+      "paired_cases": 24,
+      "route_action_changes": 0,
+      "scene_deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "S-Z:all": {
+      "bootstrap_percentile95": [
+        0.0,
+        0.0
+      ],
+      "independent_scene_blocks": 24,
+      "mean_scene_normalized_reward_delta": 0.0,
+      "paired_cases": 96,
+      "route_action_changes": 0,
+      "scene_deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "S-Z:ambiguous": {
+      "bootstrap_percentile95": [
+        0.0,
+        0.0
+      ],
+      "independent_scene_blocks": 18,
+      "mean_scene_normalized_reward_delta": 0.0,
+      "paired_cases": 72,
+      "route_action_changes": 0,
+      "scene_deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "S-Z:control": {
+      "bootstrap_percentile95": [
+        0.0,
+        0.0
+      ],
+      "independent_scene_blocks": 6,
+      "mean_scene_normalized_reward_delta": 0.0,
+      "paired_cases": 24,
+      "route_action_changes": 0,
+      "scene_deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "partial_excluded_from_paired_statistics": 0,
+  "total_elapsed_seconds": 1574.369362
+}

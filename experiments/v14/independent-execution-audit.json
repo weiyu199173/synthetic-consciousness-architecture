@@ -1,0 +1,62 @@
+{
+  "actual_feedback_appended_to_unchanged_prefix": 672,
+  "actual_responses": 672,
+  "audit": {
+    "actual_complete_responses": 672,
+    "exact_prompt_echo": 672,
+    "no_truncation": 672,
+    "zero_cached_prefix_tokens": 672
+  },
+  "different_prompt_count": 208,
+  "feedback_records_sha256": "247fc6377a2a08378fcacbcf74bcfa7c11296c06806a1a260f9acc29af27c8a8",
+  "groups_with_different_actual_decisions": 0,
+  "groups_with_identical_actual_decisions": 133,
+  "mirror_equivariance": {
+    "D": {
+      "action_A_count": 96,
+      "action_B_count": 0,
+      "equivariant": 0,
+      "matched_label_mirror_pairs": 48
+    },
+    "H": {
+      "action_A_count": 96,
+      "action_B_count": 0,
+      "equivariant": 0,
+      "matched_label_mirror_pairs": 48
+    },
+    "N": {
+      "action_A_count": 96,
+      "action_B_count": 0,
+      "equivariant": 0,
+      "matched_label_mirror_pairs": 48
+    },
+    "Q": {
+      "action_A_count": 96,
+      "action_B_count": 0,
+      "equivariant": 0,
+      "matched_label_mirror_pairs": 48
+    },
+    "S": {
+      "action_A_count": 96,
+      "action_B_count": 0,
+      "equivariant": 0,
+      "matched_label_mirror_pairs": 48
+    },
+    "X": {
+      "action_A_count": 96,
+      "action_B_count": 0,
+      "equivariant": 0,
+      "matched_label_mirror_pairs": 48
+    },
+    "Z": {
+      "action_A_count": 96,
+      "action_B_count": 0,
+      "equivariant": 0,
+      "matched_label_mirror_pairs": 48
+    }
+  },
+  "post_feedback_state_count": 672,
+  "post_feedback_states_sha256": "1ac2a803ac073d89276e64e1c5e00c8ec8728eca538801105d507df5ab626d1a",
+  "repeated_exact_prompt_groups": 133,
+  "scope": "Not an adaptation trial; post-feedback state persistence is verified independently, no second action generated, no action modified."
+}

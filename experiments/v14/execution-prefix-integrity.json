@@ -1,0 +1,68 @@
+{
+  "expected_and_actual_unique_completed_packets": 672,
+  "exact_frozen_packet_order": true,
+  "raw_output_sha256": "50781045a3f89406258b87807698f1b93c8f54457bc197d71a01045c48bebf01",
+  "checkpoints": [
+    {
+      "name": "actions-028.jsonl.gz",
+      "prefix_lines": 28,
+      "sha256": "a48d1acaa66796d754cdfc8e9b36754b9e629eeaf1aad1ec89861120a055fa0b",
+      "exact_original_prefix": true
+    },
+    {
+      "name": "actions-112.jsonl.gz",
+      "prefix_lines": 112,
+      "sha256": "58f8a23e338ab29f03bb89af5e0621fe1e9cbe150b091ac47f09ab30d267c2dd",
+      "exact_original_prefix": true
+    },
+    {
+      "name": "actions-224.jsonl.gz",
+      "prefix_lines": 224,
+      "sha256": "5f6873c58592648dbe009e0d120b8a086752fc2f6a274cd18e8282e6ce3748bd",
+      "exact_original_prefix": true
+    },
+    {
+      "name": "actions-336.jsonl.gz",
+      "prefix_lines": 336,
+      "sha256": "0cda9663baea605d8630100f893cfa542fd202c23a43ca5b4a18fb554ca39b95",
+      "exact_original_prefix": true
+    },
+    {
+      "name": "actions-448.jsonl.gz",
+      "prefix_lines": 448,
+      "sha256": "ab73212d8143ea115f7a5daf0d72e4d63c3f6baca94741443c175b60a0be9abe",
+      "exact_original_prefix": true
+    },
+    {
+      "name": "actions-560.jsonl.gz",
+      "prefix_lines": 560,
+      "sha256": "3970e3d5fe2a2930706d514ae900a4105966619c600e75ecbad7357e5c7739f2",
+      "exact_original_prefix": true
+    },
+    {
+      "name": "resume-prefix-381.jsonl.gz",
+      "prefix_lines": 381,
+      "sha256": "5fba85abb9135ae649213fd5735d45c15773a3e0c519a7c339cdfb83c62ea43f",
+      "exact_original_prefix": true
+    }
+  ],
+  "actual_process_startup_logs": {
+    "runtime-server-part1.log": {
+      "bytes": 360050,
+      "sha256": "0057f631561f5f055cd0769ece6b2de8386589c0aa2effaab113412fcf243bfe",
+      "verified_loaded_model": true,
+      "verified_threads_2": true,
+      "verified_single_slot": true,
+      "server_release_markers": 381
+    },
+    "runtime-server-part2.log": {
+      "bytes": 274070,
+      "sha256": "47905321a4152bead4e253b4fbaef02ee8d7528882326c4d590de190c8204cd8",
+      "verified_loaded_model": true,
+      "verified_threads_2": true,
+      "verified_single_slot": true,
+      "server_release_markers": 291
+    }
+  },
+  "notes": "First process soft timeout exit 124; restart continued missing packet IDs. An in-flight attempt without saved response is not counted or scored."
+}
