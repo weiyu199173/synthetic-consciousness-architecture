@@ -1,0 +1,24 @@
+{
+  "primary_raw_A": 672,
+  "primary_top2_order": {
+    "AB": 672
+  },
+  "primary_first_A_logprob": {
+    "min": -0.027597889304161072,
+    "mean": -0.012145067236685594,
+    "max": -0.0045425198040902615
+  },
+  "primary_no_logit_bias": 672,
+  "primary_seed_values": [
+    2027010114
+  ],
+  "primary_temperatures": [
+    0.0
+  ],
+  "gold_calls": 56,
+  "gold_cache_zero": 56,
+  "gold_exact_prompt_echo": 56,
+  "gold_not_truncated": 56,
+  "paired_identical_actions": 28,
+  "gold_raw_B": 2
+}
