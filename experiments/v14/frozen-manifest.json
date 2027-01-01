@@ -1,0 +1,18 @@
+{
+  "condition_count": 672,
+  "control_scenes": 6,
+  "files": {
+    "V14-RUN-SPEC.md": "a6c607c2ae3de42dd381aa060c77a18e15e51e289d79ce5607d6061503a7af2a",
+    "encoder-versions.json": "e37ab0302cd5fdf9d3b110f9a89fdf11dddd27670eac1aa76174b9712b21c258",
+    "mechanical-checks.json": "72f5b70e31050ebae08e82dcab3059ff59b123500fb2650785efa6b9f13dee02",
+    "packet-key-and-score.json": "5e9b80ab7ad3c65ab2deff3ddd0eea81fbdd600d2bfddcf420cfed1dd0dc6571",
+    "packets.json": "d81e77890f1f88270a3692922036badf491bf4f2fee249ce799d3fdcaf113e0a",
+    "state-audit.json": "09bddbdeb7a30bbe461bcdc1b1577d7256c4ad846468da31ae81fbc543860ed3",
+    "v14.py": "e53b99438bd1b14e0c5a622a2c64bb8bdb459f24f9f1cf3092eec78061634b00",
+    "vectors-and-states.npz": "848eb79e864d385692a9ce4efefa5260daa705e54ab86c213b253c1f666e6d8f",
+    "worlds-and-history.json": "b936f6bd238ccc8987fdad2e353c31b8634b0cbe31cb383f7af820a4e431322c"
+  },
+  "independent_scenes": 24,
+  "note": "FROZEN BEFORE ANY LANGUAGE MODEL DECISIONS. No result-based case selection.",
+  "seed": 2027010114
+}

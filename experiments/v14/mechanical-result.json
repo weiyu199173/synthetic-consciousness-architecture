@@ -1,0 +1,214 @@
+{
+  "actual_history_record_coverage": {
+    "D": {
+      "counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 60,
+        "5": 16,
+        "6": 20
+      },
+      "mean_actual_history_records": 4.583333333333333
+    },
+    "H": {
+      "counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 60,
+        "5": 16,
+        "6": 20
+      },
+      "mean_actual_history_records": 4.583333333333333
+    },
+    "N": {
+      "counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 60,
+        "5": 16,
+        "6": 20
+      },
+      "mean_actual_history_records": 4.583333333333333
+    },
+    "Q": {
+      "counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 60,
+        "5": 16,
+        "6": 20
+      },
+      "mean_actual_history_records": 4.583333333333333
+    },
+    "S": {
+      "counts": {
+        "0": 43,
+        "1": 14,
+        "2": 8,
+        "3": 14,
+        "4": 6,
+        "5": 6,
+        "6": 5
+      },
+      "mean_actual_history_records": 1.625
+    },
+    "X": {
+      "counts": {
+        "0": 60,
+        "1": 16,
+        "2": 20,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "mean_actual_history_records": 0.5833333333333334
+    },
+    "Z": {
+      "counts": {
+        "0": 43,
+        "1": 14,
+        "2": 8,
+        "3": 14,
+        "4": 6,
+        "5": 6,
+        "6": 5
+      },
+      "mean_actual_history_records": 1.625
+    }
+  },
+  "all_6_unique_source_records": true,
+  "equal_energy_N_Q_range": [
+    0.05999999865889549,
+    0.05999999865889549
+  ],
+  "evidence_set_comparisons": {
+    "D-H": {
+      "comparisons": 96,
+      "different_sets": 70,
+      "histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 26,
+        "5": 44,
+        "6": 26
+      },
+      "mean_overlap": 5.0
+    },
+    "D-N": {
+      "comparisons": 96,
+      "different_sets": 4,
+      "histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 4,
+        "6": 92
+      },
+      "mean_overlap": 5.958333333333333
+    },
+    "D-S": {
+      "comparisons": 96,
+      "different_sets": 90,
+      "histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 47,
+        "3": 20,
+        "4": 15,
+        "5": 8,
+        "6": 6
+      },
+      "mean_overlap": 3.0208333333333335
+    },
+    "D-X": {
+      "comparisons": 96,
+      "different_sets": 96,
+      "histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 96,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "mean_overlap": 2.0
+    },
+    "D-Z": {
+      "comparisons": 96,
+      "different_sets": 90,
+      "histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 47,
+        "3": 20,
+        "4": 15,
+        "5": 8,
+        "6": 6
+      },
+      "mean_overlap": 3.0208333333333335
+    },
+    "H-S": {
+      "comparisons": 96,
+      "different_sets": 91,
+      "histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 58,
+        "3": 16,
+        "4": 11,
+        "5": 6,
+        "6": 5
+      },
+      "mean_overlap": 2.7916666666666665
+    },
+    "N-Q": {
+      "comparisons": 96,
+      "different_sets": 7,
+      "histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 7,
+        "6": 89
+      },
+      "mean_overlap": 5.927083333333333
+    },
+    "S-Z": {
+      "comparisons": 96,
+      "different_sets": 0,
+      "histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 96
+      },
+      "mean_overlap": 6.0
+    }
+  },
+  "independent_scenes": 24,
+  "mean_D_N_cosine": 0.9981989326576391,
+  "mean_D_X_cosine": 0.8884866088628769,
+  "packets": 672,
+  "paired_cases": 96,
+  "same_M_q_per_history_and_condition": true,
+  "state_dimension": 384
+}

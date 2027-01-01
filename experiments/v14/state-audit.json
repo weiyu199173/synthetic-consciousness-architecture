@@ -1,0 +1,1634 @@
+{
+  "E01_m0_h0": {
+    "D_N_cosine": 0.9982463121414185,
+    "D_Q_cosine": 0.9981973767280579,
+    "D_X_cosine": 0.8776817321777344,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928939342498779,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R09",
+      "R14",
+      "R06",
+      "R12",
+      "R02",
+      "R04"
+    ]
+  },
+  "E01_m0_h1": {
+    "D_N_cosine": 0.9981890916824341,
+    "D_Q_cosine": 0.9982061982154846,
+    "D_X_cosine": 0.8776817321777344,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.992797315120697,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R13",
+      "R17",
+      "R16",
+      "R08",
+      "R10",
+      "R15"
+    ]
+  },
+  "E01_m1_h0": {
+    "D_N_cosine": 0.9982447624206543,
+    "D_Q_cosine": 0.9981961846351624,
+    "D_X_cosine": 0.8810999393463135,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928886890411377,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R09",
+      "R14",
+      "R06",
+      "R12",
+      "R02",
+      "R04"
+    ]
+  },
+  "E01_m1_h1": {
+    "D_N_cosine": 0.9981890320777893,
+    "D_Q_cosine": 0.9982069730758667,
+    "D_X_cosine": 0.8810999393463135,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927985668182373,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R13",
+      "R17",
+      "R16",
+      "R08",
+      "R10",
+      "R15"
+    ]
+  },
+  "E02_m0_h0": {
+    "D_N_cosine": 0.9982215762138367,
+    "D_Q_cosine": 0.9981886148452759,
+    "D_X_cosine": 0.8705264329910278,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928269982337952,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R14",
+      "R15",
+      "R02",
+      "R06",
+      "R11",
+      "R01"
+    ]
+  },
+  "E02_m0_h1": {
+    "D_N_cosine": 0.9982033967971802,
+    "D_Q_cosine": 0.9981913566589355,
+    "D_X_cosine": 0.8705264329910278,
+    "D_norm": 0.9999999403953552,
+    "N_Q_cosine": 0.9927961230278015,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R16",
+      "R09",
+      "R07",
+      "R12",
+      "R10",
+      "R04"
+    ]
+  },
+  "E02_m1_h0": {
+    "D_N_cosine": 0.9982219934463501,
+    "D_Q_cosine": 0.9981874823570251,
+    "D_X_cosine": 0.870529294013977,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928253889083862,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R14",
+      "R15",
+      "R02",
+      "R06",
+      "R11",
+      "R01"
+    ]
+  },
+  "E02_m1_h1": {
+    "D_N_cosine": 0.9982000589370728,
+    "D_Q_cosine": 0.9981906414031982,
+    "D_X_cosine": 0.870529294013977,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927879571914673,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R16",
+      "R09",
+      "R07",
+      "R12",
+      "R10",
+      "R04"
+    ]
+  },
+  "E03_m0_h0": {
+    "D_N_cosine": 0.9981944561004639,
+    "D_Q_cosine": 0.9982033967971802,
+    "D_X_cosine": 0.9228596687316895,
+    "D_norm": 0.9999999403953552,
+    "N_Q_cosine": 0.9928022623062134,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R16",
+      "R05",
+      "R02",
+      "R07",
+      "R04",
+      "R11"
+    ]
+  },
+  "E03_m0_h1": {
+    "D_N_cosine": 0.9982057213783264,
+    "D_Q_cosine": 0.9981926083564758,
+    "D_X_cosine": 0.9228596687316895,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928034543991089,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R12",
+      "R18",
+      "R08",
+      "R01",
+      "R14",
+      "R09"
+    ]
+  },
+  "E03_m1_h0": {
+    "D_N_cosine": 0.9981932044029236,
+    "D_Q_cosine": 0.9982012510299683,
+    "D_X_cosine": 0.919357180595398,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927951097488403,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R16",
+      "R05",
+      "R02",
+      "R07",
+      "R04",
+      "R11"
+    ]
+  },
+  "E03_m1_h1": {
+    "D_N_cosine": 0.998205304145813,
+    "D_Q_cosine": 0.9981929063796997,
+    "D_X_cosine": 0.919357180595398,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928029775619507,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R12",
+      "R18",
+      "R08",
+      "R01",
+      "R14",
+      "R09"
+    ]
+  },
+  "E04_m0_h0": {
+    "D_N_cosine": 0.9981871843338013,
+    "D_Q_cosine": 0.9981976747512817,
+    "D_X_cosine": 0.9068974852561951,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927762746810913,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R08",
+      "R04",
+      "R17",
+      "R11",
+      "R02",
+      "R10"
+    ]
+  },
+  "E04_m0_h1": {
+    "D_N_cosine": 0.9981861114501953,
+    "D_Q_cosine": 0.9981774687767029,
+    "D_X_cosine": 0.9068974852561951,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927338361740112,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R01",
+      "R15",
+      "R14",
+      "R05",
+      "R16",
+      "R09"
+    ]
+  },
+  "E04_m1_h0": {
+    "D_N_cosine": 0.9981900453567505,
+    "D_Q_cosine": 0.9982024431228638,
+    "D_X_cosine": 0.9076259136199951,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927916526794434,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R08",
+      "R04",
+      "R17",
+      "R11",
+      "R02",
+      "R10"
+    ]
+  },
+  "E04_m1_h1": {
+    "D_N_cosine": 0.9981909394264221,
+    "D_Q_cosine": 0.9981803894042969,
+    "D_X_cosine": 0.9076259136199951,
+    "D_norm": 0.9999999403953552,
+    "N_Q_cosine": 0.9927494525909424,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R01",
+      "R15",
+      "R14",
+      "R05",
+      "R16",
+      "R09"
+    ]
+  },
+  "E05_m0_h0": {
+    "D_N_cosine": 0.9981955885887146,
+    "D_Q_cosine": 0.9981878995895386,
+    "D_X_cosine": 0.8186154365539551,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927736520767212,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R12",
+      "R08",
+      "R06",
+      "R17",
+      "R18",
+      "R11"
+    ]
+  },
+  "E05_m0_h1": {
+    "D_N_cosine": 0.99817955493927,
+    "D_Q_cosine": 0.9981961846351624,
+    "D_X_cosine": 0.8186154365539551,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927580952644348,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R15",
+      "R09",
+      "R05",
+      "R10",
+      "R14",
+      "R02"
+    ]
+  },
+  "E05_m1_h0": {
+    "D_N_cosine": 0.9981942176818848,
+    "D_Q_cosine": 0.9981847405433655,
+    "D_X_cosine": 0.8255234956741333,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.992764413356781,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R12",
+      "R08",
+      "R06",
+      "R17",
+      "R18",
+      "R11"
+    ]
+  },
+  "E05_m1_h1": {
+    "D_N_cosine": 0.9981759190559387,
+    "D_Q_cosine": 0.998192548751831,
+    "D_X_cosine": 0.8255234956741333,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927434921264648,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R15",
+      "R09",
+      "R05",
+      "R10",
+      "R14",
+      "R02"
+    ]
+  },
+  "E06_m0_h0": {
+    "D_N_cosine": 0.998204231262207,
+    "D_Q_cosine": 0.9981826543807983,
+    "D_X_cosine": 0.8516094088554382,
+    "D_norm": 0.9999999403953552,
+    "N_Q_cosine": 0.9927804470062256,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R10",
+      "R08",
+      "R11",
+      "R04",
+      "R06",
+      "R15"
+    ]
+  },
+  "E06_m0_h1": {
+    "D_N_cosine": 0.998184084892273,
+    "D_Q_cosine": 0.9982109069824219,
+    "D_X_cosine": 0.8516094088554382,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927966594696045,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R13",
+      "R03",
+      "R16",
+      "R14",
+      "R02",
+      "R07"
+    ]
+  },
+  "E06_m1_h0": {
+    "D_N_cosine": 0.9982016086578369,
+    "D_Q_cosine": 0.9981818199157715,
+    "D_X_cosine": 0.8622205257415771,
+    "D_norm": 0.9999999403953552,
+    "N_Q_cosine": 0.9927736520767212,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R10",
+      "R08",
+      "R11",
+      "R04",
+      "R06",
+      "R15"
+    ]
+  },
+  "E06_m1_h1": {
+    "D_N_cosine": 0.9981865286827087,
+    "D_Q_cosine": 0.9982104301452637,
+    "D_X_cosine": 0.8622205257415771,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.992800235748291,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R13",
+      "R03",
+      "R16",
+      "R14",
+      "R02",
+      "R07"
+    ]
+  },
+  "E07_m0_h0": {
+    "D_N_cosine": 0.9981880784034729,
+    "D_Q_cosine": 0.9982233047485352,
+    "D_X_cosine": 0.9280282258987427,
+    "D_norm": 0.9999999403953552,
+    "N_Q_cosine": 0.9928295612335205,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R05",
+      "R04",
+      "R18",
+      "R06",
+      "R14",
+      "R10"
+    ]
+  },
+  "E07_m0_h1": {
+    "D_N_cosine": 0.9981918334960938,
+    "D_Q_cosine": 0.9981896877288818,
+    "D_X_cosine": 0.9280282258987427,
+    "D_norm": 0.9999999403953552,
+    "N_Q_cosine": 0.9927698373794556,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R02",
+      "R13",
+      "R15",
+      "R17",
+      "R12",
+      "R11"
+    ]
+  },
+  "E07_m1_h0": {
+    "D_N_cosine": 0.9981922507286072,
+    "D_Q_cosine": 0.9982299208641052,
+    "D_X_cosine": 0.9275081157684326,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928511381149292,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R05",
+      "R04",
+      "R18",
+      "R06",
+      "R14",
+      "R10"
+    ]
+  },
+  "E07_m1_h1": {
+    "D_N_cosine": 0.998184084892273,
+    "D_Q_cosine": 0.998184859752655,
+    "D_X_cosine": 0.9275081157684326,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927443265914917,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R02",
+      "R13",
+      "R15",
+      "R17",
+      "R12",
+      "R11"
+    ]
+  },
+  "E08_m0_h0": {
+    "D_N_cosine": 0.998193085193634,
+    "D_Q_cosine": 0.9981973171234131,
+    "D_X_cosine": 0.8565550446510315,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927871823310852,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R03",
+      "R06",
+      "R16",
+      "R15",
+      "R07",
+      "R08"
+    ]
+  },
+  "E08_m0_h1": {
+    "D_N_cosine": 0.9981860518455505,
+    "D_Q_cosine": 0.9982170462608337,
+    "D_X_cosine": 0.8565550446510315,
+    "D_norm": 0.9999999403953552,
+    "N_Q_cosine": 0.9928128719329834,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R17",
+      "R02",
+      "R12",
+      "R13",
+      "R04",
+      "R10"
+    ]
+  },
+  "E08_m1_h0": {
+    "D_N_cosine": 0.9981918931007385,
+    "D_Q_cosine": 0.9981968402862549,
+    "D_X_cosine": 0.8644477725028992,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927839040756226,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R03",
+      "R06",
+      "R16",
+      "R15",
+      "R07",
+      "R08"
+    ]
+  },
+  "E08_m1_h1": {
+    "D_N_cosine": 0.9981856942176819,
+    "D_Q_cosine": 0.998214840888977,
+    "D_X_cosine": 0.8644477725028992,
+    "D_norm": 0.9999999403953552,
+    "N_Q_cosine": 0.9928078055381775,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R17",
+      "R02",
+      "R12",
+      "R13",
+      "R04",
+      "R10"
+    ]
+  },
+  "E09_m0_h0": {
+    "D_N_cosine": 0.998186469078064,
+    "D_Q_cosine": 0.9982001185417175,
+    "D_X_cosine": 0.9494832754135132,
+    "D_norm": 0.9999999403953552,
+    "N_Q_cosine": 0.9927798509597778,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R14",
+      "R05",
+      "R11",
+      "R16",
+      "R06",
+      "R10"
+    ]
+  },
+  "E09_m0_h1": {
+    "D_N_cosine": 0.9981931447982788,
+    "D_Q_cosine": 0.9981940388679504,
+    "D_X_cosine": 0.9494832754135132,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.992780864238739,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R08",
+      "R18",
+      "R02",
+      "R12",
+      "R15",
+      "R13"
+    ]
+  },
+  "E09_m1_h0": {
+    "D_N_cosine": 0.9981837272644043,
+    "D_Q_cosine": 0.9981968998908997,
+    "D_X_cosine": 0.9553953409194946,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927676916122437,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R14",
+      "R05",
+      "R11",
+      "R16",
+      "R06",
+      "R10"
+    ]
+  },
+  "E09_m1_h1": {
+    "D_N_cosine": 0.9981930255889893,
+    "D_Q_cosine": 0.998192548751831,
+    "D_X_cosine": 0.9553953409194946,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927777647972107,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R08",
+      "R18",
+      "R02",
+      "R12",
+      "R15",
+      "R13"
+    ]
+  },
+  "E10_m0_h0": {
+    "D_N_cosine": 0.9982162714004517,
+    "D_Q_cosine": 0.9981868267059326,
+    "D_X_cosine": 0.9061272144317627,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928125143051147,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R14",
+      "R13",
+      "R10",
+      "R03",
+      "R07",
+      "R16"
+    ]
+  },
+  "E10_m0_h1": {
+    "D_N_cosine": 0.9981917142868042,
+    "D_Q_cosine": 0.998211145401001,
+    "D_X_cosine": 0.9061272144317627,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928123950958252,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R11",
+      "R02",
+      "R09",
+      "R05",
+      "R17",
+      "R12"
+    ]
+  },
+  "E10_m1_h0": {
+    "D_N_cosine": 0.9982200860977173,
+    "D_Q_cosine": 0.9981884360313416,
+    "D_X_cosine": 0.9064537286758423,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928234815597534,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R14",
+      "R13",
+      "R10",
+      "R03",
+      "R07",
+      "R16"
+    ]
+  },
+  "E10_m1_h1": {
+    "D_N_cosine": 0.9981911182403564,
+    "D_Q_cosine": 0.998208224773407,
+    "D_X_cosine": 0.9064537286758423,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928053617477417,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R11",
+      "R02",
+      "R09",
+      "R05",
+      "R17",
+      "R12"
+    ]
+  },
+  "E11_m0_h0": {
+    "D_N_cosine": 0.9981991052627563,
+    "D_Q_cosine": 0.9981930255889893,
+    "D_X_cosine": 0.8689411878585815,
+    "D_norm": 0.9999999403953552,
+    "N_Q_cosine": 0.992790937423706,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R13",
+      "R04",
+      "R14",
+      "R10",
+      "R17",
+      "R06"
+    ]
+  },
+  "E11_m0_h1": {
+    "D_N_cosine": 0.9981907606124878,
+    "D_Q_cosine": 0.998205304145813,
+    "D_X_cosine": 0.8689411878585815,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927986860275269,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R07",
+      "R01",
+      "R11",
+      "R18",
+      "R15",
+      "R12"
+    ]
+  },
+  "E11_m1_h0": {
+    "D_N_cosine": 0.9981977939605713,
+    "D_Q_cosine": 0.9981911182403564,
+    "D_X_cosine": 0.876343846321106,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927841424942017,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R13",
+      "R04",
+      "R14",
+      "R10",
+      "R17",
+      "R06"
+    ]
+  },
+  "E11_m1_h1": {
+    "D_N_cosine": 0.9981873035430908,
+    "D_Q_cosine": 0.9982004165649414,
+    "D_X_cosine": 0.876343846321106,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927817583084106,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R07",
+      "R01",
+      "R11",
+      "R18",
+      "R15",
+      "R12"
+    ]
+  },
+  "E12_m0_h0": {
+    "D_N_cosine": 0.9982204437255859,
+    "D_Q_cosine": 0.9981909990310669,
+    "D_X_cosine": 0.908564567565918,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928291440010071,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R05",
+      "R15",
+      "R14",
+      "R12",
+      "R17",
+      "R04"
+    ]
+  },
+  "E12_m0_h1": {
+    "D_N_cosine": 0.9981860518455505,
+    "D_Q_cosine": 0.9982203841209412,
+    "D_X_cosine": 0.908564567565918,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928194284439087,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R08",
+      "R11",
+      "R01",
+      "R18",
+      "R06",
+      "R10"
+    ]
+  },
+  "E12_m1_h0": {
+    "D_N_cosine": 0.9982202649116516,
+    "D_Q_cosine": 0.9981918334960938,
+    "D_X_cosine": 0.9135782122612,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928305149078369,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R05",
+      "R15",
+      "R14",
+      "R12",
+      "R17",
+      "R04"
+    ]
+  },
+  "E12_m1_h1": {
+    "D_N_cosine": 0.9981836080551147,
+    "D_Q_cosine": 0.9982215166091919,
+    "D_X_cosine": 0.9135782122612,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928169250488281,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R08",
+      "R11",
+      "R01",
+      "R18",
+      "R06",
+      "R10"
+    ]
+  },
+  "E13_m0_h0": {
+    "D_N_cosine": 0.9981942176818848,
+    "D_Q_cosine": 0.9981809854507446,
+    "D_X_cosine": 0.9263637065887451,
+    "D_norm": 0.9999999403953552,
+    "N_Q_cosine": 0.9927571415901184,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R05",
+      "R03",
+      "R16",
+      "R13",
+      "R15",
+      "R17"
+    ]
+  },
+  "E13_m0_h1": {
+    "D_N_cosine": 0.9981998801231384,
+    "D_Q_cosine": 0.9981896877288818,
+    "D_X_cosine": 0.9263637065887451,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.992785632610321,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R02",
+      "R04",
+      "R09",
+      "R06",
+      "R12",
+      "R11"
+    ]
+  },
+  "E13_m1_h0": {
+    "D_N_cosine": 0.9981908798217773,
+    "D_Q_cosine": 0.9981776475906372,
+    "D_X_cosine": 0.9251906275749207,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927437901496887,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R05",
+      "R03",
+      "R16",
+      "R13",
+      "R15",
+      "R17"
+    ]
+  },
+  "E13_m1_h1": {
+    "D_N_cosine": 0.9981974959373474,
+    "D_Q_cosine": 0.9981867074966431,
+    "D_X_cosine": 0.9251906275749207,
+    "D_norm": 0.9999999403953552,
+    "N_Q_cosine": 0.9927752614021301,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R02",
+      "R04",
+      "R09",
+      "R06",
+      "R12",
+      "R11"
+    ]
+  },
+  "E14_m0_h0": {
+    "D_N_cosine": 0.9981836676597595,
+    "D_Q_cosine": 0.9982197284698486,
+    "D_X_cosine": 0.8736042380332947,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.992813229560852,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R14",
+      "R12",
+      "R18",
+      "R11",
+      "R05",
+      "R13"
+    ]
+  },
+  "E14_m0_h1": {
+    "D_N_cosine": 0.9981846809387207,
+    "D_Q_cosine": 0.9982282519340515,
+    "D_X_cosine": 0.8736042380332947,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.992832601070404,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R07",
+      "R09",
+      "R04",
+      "R01",
+      "R17",
+      "R15"
+    ]
+  },
+  "E14_m1_h0": {
+    "D_N_cosine": 0.9981840252876282,
+    "D_Q_cosine": 0.9982213973999023,
+    "D_X_cosine": 0.8694868683815002,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928175806999207,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R14",
+      "R12",
+      "R18",
+      "R11",
+      "R05",
+      "R13"
+    ]
+  },
+  "E14_m1_h1": {
+    "D_N_cosine": 0.9981871843338013,
+    "D_Q_cosine": 0.998231053352356,
+    "D_X_cosine": 0.8694868683815002,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.992842972278595,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R07",
+      "R09",
+      "R04",
+      "R01",
+      "R17",
+      "R15"
+    ]
+  },
+  "E15_m0_h0": {
+    "D_N_cosine": 0.998231053352356,
+    "D_Q_cosine": 0.9981871843338013,
+    "D_X_cosine": 0.9016536474227905,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.992842972278595,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R14",
+      "R11",
+      "R13",
+      "R17",
+      "R02",
+      "R03"
+    ]
+  },
+  "E15_m0_h1": {
+    "D_N_cosine": 0.9981763362884521,
+    "D_Q_cosine": 0.9982036352157593,
+    "D_X_cosine": 0.9016536474227905,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927665591239929,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R12",
+      "R18",
+      "R09",
+      "R01",
+      "R16",
+      "R06"
+    ]
+  },
+  "E15_m1_h0": {
+    "D_N_cosine": 0.9982273578643799,
+    "D_Q_cosine": 0.9981848001480103,
+    "D_X_cosine": 0.9059898853302002,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928309917449951,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R14",
+      "R11",
+      "R13",
+      "R17",
+      "R02",
+      "R03"
+    ]
+  },
+  "E15_m1_h1": {
+    "D_N_cosine": 0.9981815814971924,
+    "D_Q_cosine": 0.9982110857963562,
+    "D_X_cosine": 0.9059898853302002,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927918314933777,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R12",
+      "R18",
+      "R09",
+      "R01",
+      "R16",
+      "R06"
+    ]
+  },
+  "E16_m0_h0": {
+    "D_N_cosine": 0.9981892108917236,
+    "D_Q_cosine": 0.9982059597969055,
+    "D_X_cosine": 0.8798528909683228,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927968978881836,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R17",
+      "R06",
+      "R12",
+      "R13",
+      "R08",
+      "R02"
+    ]
+  },
+  "E16_m0_h1": {
+    "D_N_cosine": 0.9982093572616577,
+    "D_Q_cosine": 0.9981915950775146,
+    "D_X_cosine": 0.8798528909683228,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928082823753357,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R07",
+      "R09",
+      "R15",
+      "R05",
+      "R16",
+      "R01"
+    ]
+  },
+  "E16_m1_h0": {
+    "D_N_cosine": 0.9981896877288818,
+    "D_Q_cosine": 0.9982059001922607,
+    "D_X_cosine": 0.8772596120834351,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927979111671448,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R17",
+      "R06",
+      "R12",
+      "R13",
+      "R08",
+      "R02"
+    ]
+  },
+  "E16_m1_h1": {
+    "D_N_cosine": 0.998210608959198,
+    "D_Q_cosine": 0.9981931447982788,
+    "D_X_cosine": 0.8772596120834351,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928141236305237,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R07",
+      "R09",
+      "R15",
+      "R05",
+      "R16",
+      "R01"
+    ]
+  },
+  "E17_m0_h0": {
+    "D_N_cosine": 0.998193085193634,
+    "D_Q_cosine": 0.9981961250305176,
+    "D_X_cosine": 0.8875534534454346,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927849173545837,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R02",
+      "R07",
+      "R14",
+      "R09",
+      "R05",
+      "R11"
+    ]
+  },
+  "E17_m0_h1": {
+    "D_N_cosine": 0.9982033967971802,
+    "D_Q_cosine": 0.9981828331947327,
+    "D_X_cosine": 0.8875534534454346,
+    "D_norm": 0.9999999403953552,
+    "N_Q_cosine": 0.9927791357040405,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R17",
+      "R13",
+      "R16",
+      "R12",
+      "R01",
+      "R06"
+    ]
+  },
+  "E17_m1_h0": {
+    "D_N_cosine": 0.9981933832168579,
+    "D_Q_cosine": 0.9981955289840698,
+    "D_X_cosine": 0.8795683979988098,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927843809127808,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R02",
+      "R07",
+      "R14",
+      "R09",
+      "R05",
+      "R11"
+    ]
+  },
+  "E17_m1_h1": {
+    "D_N_cosine": 0.9982044100761414,
+    "D_Q_cosine": 0.9981825351715088,
+    "D_X_cosine": 0.8795683979988098,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927802085876465,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R17",
+      "R13",
+      "R16",
+      "R12",
+      "R01",
+      "R06"
+    ]
+  },
+  "E18_m0_h0": {
+    "D_N_cosine": 0.9981834888458252,
+    "D_Q_cosine": 0.9982157945632935,
+    "D_X_cosine": 0.8640491962432861,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928051233291626,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R17",
+      "R06",
+      "R15",
+      "R03",
+      "R14",
+      "R08"
+    ]
+  },
+  "E18_m0_h1": {
+    "D_N_cosine": 0.9982025027275085,
+    "D_Q_cosine": 0.9981862306594849,
+    "D_X_cosine": 0.8640491962432861,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927840232849121,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R02",
+      "R11",
+      "R10",
+      "R07",
+      "R09",
+      "R04"
+    ]
+  },
+  "E18_m1_h0": {
+    "D_N_cosine": 0.9981886744499207,
+    "D_Q_cosine": 0.9982218146324158,
+    "D_X_cosine": 0.860721230506897,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928275346755981,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R17",
+      "R06",
+      "R15",
+      "R03",
+      "R14",
+      "R08"
+    ]
+  },
+  "E18_m1_h1": {
+    "D_N_cosine": 0.998206377029419,
+    "D_Q_cosine": 0.9981867074966431,
+    "D_X_cosine": 0.860721230506897,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927928447723389,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R02",
+      "R11",
+      "R10",
+      "R07",
+      "R09",
+      "R04"
+    ]
+  },
+  "E19_m0_h0": {
+    "D_N_cosine": 0.9982084035873413,
+    "D_Q_cosine": 0.9981905221939087,
+    "D_X_cosine": 0.8677545189857483,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928045868873596,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R08",
+      "R13",
+      "R07",
+      "R15",
+      "R18",
+      "R14"
+    ]
+  },
+  "E19_m0_h1": {
+    "D_N_cosine": 0.9981878399848938,
+    "D_Q_cosine": 0.99822998046875,
+    "D_X_cosine": 0.8677545189857483,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928422570228577,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R09",
+      "R06",
+      "R04",
+      "R10",
+      "R16",
+      "R03"
+    ]
+  },
+  "E19_m1_h0": {
+    "D_N_cosine": 0.9982117414474487,
+    "D_Q_cosine": 0.9981909990310669,
+    "D_X_cosine": 0.8628033995628357,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928118586540222,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R08",
+      "R13",
+      "R07",
+      "R15",
+      "R18",
+      "R14"
+    ]
+  },
+  "E19_m1_h1": {
+    "D_N_cosine": 0.9981933832168579,
+    "D_Q_cosine": 0.9982357025146484,
+    "D_X_cosine": 0.8628033995628357,
+    "D_norm": 0.9999999403953552,
+    "N_Q_cosine": 0.9928648471832275,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R09",
+      "R06",
+      "R04",
+      "R10",
+      "R16",
+      "R03"
+    ]
+  },
+  "E20_m0_h0": {
+    "D_N_cosine": 0.9982141852378845,
+    "D_Q_cosine": 0.9981871247291565,
+    "D_X_cosine": 0.9126735925674438,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928092360496521,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R05",
+      "R13",
+      "R14",
+      "R18",
+      "R08",
+      "R04"
+    ]
+  },
+  "E20_m0_h1": {
+    "D_N_cosine": 0.9981924295425415,
+    "D_Q_cosine": 0.9981841444969177,
+    "D_X_cosine": 0.9126735925674438,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927597045898438,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R02",
+      "R16",
+      "R17",
+      "R12",
+      "R09",
+      "R10"
+    ]
+  },
+  "E20_m1_h0": {
+    "D_N_cosine": 0.9982144236564636,
+    "D_Q_cosine": 0.9981857538223267,
+    "D_X_cosine": 0.9117342829704285,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928067326545715,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R05",
+      "R13",
+      "R14",
+      "R18",
+      "R08",
+      "R04"
+    ]
+  },
+  "E20_m1_h1": {
+    "D_N_cosine": 0.9981970191001892,
+    "D_Q_cosine": 0.9981885552406311,
+    "D_X_cosine": 0.9117342829704285,
+    "D_norm": 0.9999999403953552,
+    "N_Q_cosine": 0.992777943611145,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R02",
+      "R16",
+      "R17",
+      "R12",
+      "R09",
+      "R10"
+    ]
+  },
+  "E21_m0_h0": {
+    "D_N_cosine": 0.9981984496116638,
+    "D_Q_cosine": 0.9981976747512817,
+    "D_X_cosine": 0.858098566532135,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927986860275269,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R04",
+      "R03",
+      "R06",
+      "R09",
+      "R05",
+      "R16"
+    ]
+  },
+  "E21_m0_h1": {
+    "D_N_cosine": 0.9981915950775146,
+    "D_Q_cosine": 0.9981944561004639,
+    "D_X_cosine": 0.858098566532135,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927785992622375,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R11",
+      "R14",
+      "R10",
+      "R12",
+      "R13",
+      "R17"
+    ]
+  },
+  "E21_m1_h0": {
+    "D_N_cosine": 0.9981992244720459,
+    "D_Q_cosine": 0.9981978535652161,
+    "D_X_cosine": 0.8590058088302612,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928004145622253,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R04",
+      "R03",
+      "R06",
+      "R09",
+      "R05",
+      "R16"
+    ]
+  },
+  "E21_m1_h1": {
+    "D_N_cosine": 0.9981943964958191,
+    "D_Q_cosine": 0.9981985688209534,
+    "D_X_cosine": 0.8590058088302612,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927922487258911,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R11",
+      "R14",
+      "R10",
+      "R12",
+      "R13",
+      "R17"
+    ]
+  },
+  "E22_m0_h0": {
+    "D_N_cosine": 0.9982246160507202,
+    "D_Q_cosine": 0.998187780380249,
+    "D_X_cosine": 0.9000555276870728,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928313493728638,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R05",
+      "R03",
+      "R12",
+      "R13",
+      "R07",
+      "R16"
+    ]
+  },
+  "E22_m0_h1": {
+    "D_N_cosine": 0.9982041120529175,
+    "D_Q_cosine": 0.9981948137283325,
+    "D_X_cosine": 0.9000555276870728,
+    "D_norm": 0.9999999403953552,
+    "N_Q_cosine": 0.9928044080734253,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R06",
+      "R10",
+      "R08",
+      "R01",
+      "R18",
+      "R02"
+    ]
+  },
+  "E22_m1_h0": {
+    "D_N_cosine": 0.9982225894927979,
+    "D_Q_cosine": 0.9981862306594849,
+    "D_X_cosine": 0.8970075845718384,
+    "D_norm": 0.9999999403953552,
+    "N_Q_cosine": 0.9928244948387146,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R05",
+      "R03",
+      "R12",
+      "R13",
+      "R07",
+      "R16"
+    ]
+  },
+  "E22_m1_h1": {
+    "D_N_cosine": 0.9982011318206787,
+    "D_Q_cosine": 0.9981924295425415,
+    "D_X_cosine": 0.8970075845718384,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9927935600280762,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R06",
+      "R10",
+      "R08",
+      "R01",
+      "R18",
+      "R02"
+    ]
+  },
+  "E23_m0_h0": {
+    "D_N_cosine": 0.9982163906097412,
+    "D_Q_cosine": 0.9981915950775146,
+    "D_X_cosine": 0.8886045217514038,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928222894668579,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R10",
+      "R04",
+      "R09",
+      "R18",
+      "R03",
+      "R13"
+    ]
+  },
+  "E23_m0_h1": {
+    "D_N_cosine": 0.9982032775878906,
+    "D_Q_cosine": 0.9981874227523804,
+    "D_X_cosine": 0.8886045217514038,
+    "D_norm": 0.9999999403953552,
+    "N_Q_cosine": 0.9927881956100464,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R17",
+      "R08",
+      "R12",
+      "R02",
+      "R07",
+      "R15"
+    ]
+  },
+  "E23_m1_h0": {
+    "D_N_cosine": 0.9982109665870667,
+    "D_Q_cosine": 0.9981890916824341,
+    "D_X_cosine": 0.8889240026473999,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928066730499268,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R10",
+      "R04",
+      "R09",
+      "R18",
+      "R03",
+      "R13"
+    ]
+  },
+  "E23_m1_h1": {
+    "D_N_cosine": 0.9982073307037354,
+    "D_Q_cosine": 0.9981919527053833,
+    "D_X_cosine": 0.8889240026473999,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928048849105835,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R17",
+      "R08",
+      "R12",
+      "R02",
+      "R07",
+      "R15"
+    ]
+  },
+  "E24_m0_h0": {
+    "D_N_cosine": 0.9982249140739441,
+    "D_Q_cosine": 0.9981889724731445,
+    "D_X_cosine": 0.8904905319213867,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.992834210395813,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R08",
+      "R01",
+      "R04",
+      "R07",
+      "R05",
+      "R10"
+    ]
+  },
+  "E24_m0_h1": {
+    "D_N_cosine": 0.9981886148452759,
+    "D_Q_cosine": 0.998202919960022,
+    "D_X_cosine": 0.8904905319213867,
+    "D_norm": 0.9999999403953552,
+    "N_Q_cosine": 0.9927894473075867,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R09",
+      "R02",
+      "R15",
+      "R14",
+      "R06",
+      "R03"
+    ]
+  },
+  "E24_m1_h0": {
+    "D_N_cosine": 0.9982253313064575,
+    "D_Q_cosine": 0.99819016456604,
+    "D_X_cosine": 0.8829380869865417,
+    "D_norm": 1.0,
+    "N_Q_cosine": 0.9928375482559204,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R08",
+      "R01",
+      "R04",
+      "R07",
+      "R05",
+      "R10"
+    ]
+  },
+  "E24_m1_h1": {
+    "D_N_cosine": 0.9981878399848938,
+    "D_Q_cosine": 0.9982036352157593,
+    "D_X_cosine": 0.8829380869865417,
+    "D_norm": 0.9999999403953552,
+    "N_Q_cosine": 0.992789626121521,
+    "actual_energy_l2_each_N_Q": 0.05999999865889549,
+    "event_count_each_N_Q": 1,
+    "history_ids": [
+      "R09",
+      "R02",
+      "R15",
+      "R14",
+      "R06",
+      "R03"
+    ]
+  }
+}

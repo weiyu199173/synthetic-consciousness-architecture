@@ -1,0 +1,7 @@
+{
+ "encoder": {"repo":"sentence-transformers/all-MiniLM-L6-v2","revision":"1110a243fdf4706b3f48f1d95db1a4f5529b4d41","model_sha256":"b941bf19f1f1283680f449fa6a7336bb5600bdcd5f84d10ddc5cd72218a0fd21","tokenizer_sha256":"be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037","threads":2},
+ "decision_model": {"repo":"Qwen/Qwen2.5-0.5B-Instruct-GGUF","revision":"9217f5db79a29953eb74d5343926648285ec7e67","file":"qwen2.5-0.5b-instruct-q4_k_m.gguf","bytes":491400032,"sha256":"74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db","public_lfs_sha_matches_local":true},
+ "runtime":{"source":"https://github.com/ggml-org/llama.cpp/releases/tag/b13880","archive":"llama-b13880-bin-ubuntu-x64.tar.gz","archive_sha256":"968a0f3ce8e134d4495c13cbe3eedbbbd3f41e5955024181b2bdbf8d9d5cb2f6","version":"1.3.0-dev (build 13880, commit 2836c22f3)","gpu_layers":0,"threads":2,"threads_batch":2,"ctx_size":1024,"parallel":1,"prompt_cache":false,"cache_reuse":0,"cache_idle_slots":false,"network":"local loopback only","command":"llama-server -m model/qwen2.5-0.5b-instruct-q4_k_m.gguf --host 127.0.0.1 --port 17814 -t 2 -tb 2 -c 1024 -ngl 0 -np 1 --no-cache-prompt --cache-reuse 0 --no-cache-idle-slots"},
+ "model_output":{"method":"actual independent llama-server /completion requests","seed":2027010114,"temperature":0,"n_predict":2,"grammar":"root ::= \"A\" | \"B\"","packet_cap_input_tokens":512,"cache_prompt":false},
+ "cost":"Free model and local CPU inference; no paid API. Model weights and executable not checked into repository."
+}
