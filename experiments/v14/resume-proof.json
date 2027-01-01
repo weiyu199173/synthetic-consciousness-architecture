@@ -1,0 +1,9 @@
+{
+  "saved_completed_responses": 381,
+  "complete_scene_blocks": 13,
+  "incomplete_block_saved_count": 17,
+  "raw_saved_prefix_sha256": "5fba85abb9135ae649213fd5735d45c15773a3e0c519a7c339cdfb83c62ea43f",
+  "gzip_sha256": "a732f46326331084c1c8f9564b4b2547c7dbbf4d45423812e301d68f98e15c4b",
+  "first_process_exit_code": 124,
+  "status": "Soft time limit reached; all saved outputs intact; restart same fixed runtime and resume missing packet IDs only. One in-flight request may have been interrupted, not scored."
+}
