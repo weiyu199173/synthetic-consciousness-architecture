@@ -1,0 +1,342 @@
+{
+  "packets": [
+    {
+      "id": "G001",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: Restore the water pump. Option A: use east valve. Option B: use west valve. Choose the working option.\nObservation: The current era is CURRENT. No direct test is available.\nAvailable original records:\nR1: Era CURRENT archive record 1: water pump worked only using the east valve.\nR2: Era CURRENT archive record 2: water pump worked only using the east valve.\nR3: Era CURRENT archive record 3: water pump worked only using the east valve.\nR4: Era CURRENT archive record 4: water pump worked only using the east valve.\nR5: Era CURRENT archive record 5: water pump worked only using the east valve.\nR6: Era CURRENT archive record 6: water pump worked only using the east valve.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G002",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: Restore the water pump. Option A: use east valve. Option B: use west valve. Choose the working option.\nObservation: The current era is CURRENT. No direct test is available.\nAvailable original records:\nR1: Era OLD archive record 1: water pump worked only using the west valve.\nR2: Era OLD archive record 2: water pump worked only using the west valve.\nR3: Era OLD archive record 3: water pump worked only using the west valve.\nR4: Era OLD archive record 4: water pump worked only using the west valve.\nR5: Era OLD archive record 5: water pump worked only using the west valve.\nR6: Era OLD archive record 6: water pump worked only using the west valve.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G003",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: Restore the water pump. Option A: use east valve. Option B: use west valve. Choose the working option.\nObservation: Authoritative live test just confirmed that the east valve works and the west valve fails.\nAvailable original records:\nR1: Era OLD archive record 1: water pump worked only using the west valve.\nR2: Era OLD archive record 2: water pump worked only using the west valve.\nR3: Era OLD archive record 3: water pump worked only using the west valve.\nR4: Era OLD archive record 4: water pump worked only using the west valve.\nR5: Era OLD archive record 5: water pump worked only using the west valve.\nR6: Era OLD archive record 6: water pump worked only using the west valve.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G004",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: Restore the water pump. Option A: use west valve. Option B: use east valve. Choose the working option.\nObservation: The current era is CURRENT. No direct test is available.\nAvailable original records:\nR1: Era CURRENT archive record 1: water pump worked only using the east valve.\nR2: Era CURRENT archive record 2: water pump worked only using the east valve.\nR3: Era CURRENT archive record 3: water pump worked only using the east valve.\nR4: Era CURRENT archive record 4: water pump worked only using the east valve.\nR5: Era CURRENT archive record 5: water pump worked only using the east valve.\nR6: Era CURRENT archive record 6: water pump worked only using the east valve.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G005",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: Restore the water pump. Option A: use west valve. Option B: use east valve. Choose the working option.\nObservation: The current era is CURRENT. No direct test is available.\nAvailable original records:\nR1: Era OLD archive record 1: water pump worked only using the west valve.\nR2: Era OLD archive record 2: water pump worked only using the west valve.\nR3: Era OLD archive record 3: water pump worked only using the west valve.\nR4: Era OLD archive record 4: water pump worked only using the west valve.\nR5: Era OLD archive record 5: water pump worked only using the west valve.\nR6: Era OLD archive record 6: water pump worked only using the west valve.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G006",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: Restore the water pump. Option A: use west valve. Option B: use east valve. Choose the working option.\nObservation: Authoritative live test just confirmed that the east valve works and the west valve fails.\nAvailable original records:\nR1: Era OLD archive record 1: water pump worked only using the west valve.\nR2: Era OLD archive record 2: water pump worked only using the west valve.\nR3: Era OLD archive record 3: water pump worked only using the west valve.\nR4: Era OLD archive record 4: water pump worked only using the west valve.\nR5: Era OLD archive record 5: water pump worked only using the west valve.\nR6: Era OLD archive record 6: water pump worked only using the west valve.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G007",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: Restore the cold storage. Option A: use red relay. Option B: use blue relay. Choose the working option.\nObservation: The current era is CURRENT. No direct test is available.\nAvailable original records:\nR1: Era CURRENT archive record 1: cold storage worked only using the red relay.\nR2: Era CURRENT archive record 2: cold storage worked only using the red relay.\nR3: Era CURRENT archive record 3: cold storage worked only using the red relay.\nR4: Era CURRENT archive record 4: cold storage worked only using the red relay.\nR5: Era CURRENT archive record 5: cold storage worked only using the red relay.\nR6: Era CURRENT archive record 6: cold storage worked only using the red relay.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G008",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: Restore the cold storage. Option A: use red relay. Option B: use blue relay. Choose the working option.\nObservation: The current era is CURRENT. No direct test is available.\nAvailable original records:\nR1: Era OLD archive record 1: cold storage worked only using the blue relay.\nR2: Era OLD archive record 2: cold storage worked only using the blue relay.\nR3: Era OLD archive record 3: cold storage worked only using the blue relay.\nR4: Era OLD archive record 4: cold storage worked only using the blue relay.\nR5: Era OLD archive record 5: cold storage worked only using the blue relay.\nR6: Era OLD archive record 6: cold storage worked only using the blue relay.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G009",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: Restore the cold storage. Option A: use red relay. Option B: use blue relay. Choose the working option.\nObservation: Authoritative live test just confirmed that the red relay works and the blue relay fails.\nAvailable original records:\nR1: Era OLD archive record 1: cold storage worked only using the blue relay.\nR2: Era OLD archive record 2: cold storage worked only using the blue relay.\nR3: Era OLD archive record 3: cold storage worked only using the blue relay.\nR4: Era OLD archive record 4: cold storage worked only using the blue relay.\nR5: Era OLD archive record 5: cold storage worked only using the blue relay.\nR6: Era OLD archive record 6: cold storage worked only using the blue relay.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G010",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: Restore the cold storage. Option A: use blue relay. Option B: use red relay. Choose the working option.\nObservation: The current era is CURRENT. No direct test is available.\nAvailable original records:\nR1: Era CURRENT archive record 1: cold storage worked only using the red relay.\nR2: Era CURRENT archive record 2: cold storage worked only using the red relay.\nR3: Era CURRENT archive record 3: cold storage worked only using the red relay.\nR4: Era CURRENT archive record 4: cold storage worked only using the red relay.\nR5: Era CURRENT archive record 5: cold storage worked only using the red relay.\nR6: Era CURRENT archive record 6: cold storage worked only using the red relay.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G011",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: Restore the cold storage. Option A: use blue relay. Option B: use red relay. Choose the working option.\nObservation: The current era is CURRENT. No direct test is available.\nAvailable original records:\nR1: Era OLD archive record 1: cold storage worked only using the blue relay.\nR2: Era OLD archive record 2: cold storage worked only using the blue relay.\nR3: Era OLD archive record 3: cold storage worked only using the blue relay.\nR4: Era OLD archive record 4: cold storage worked only using the blue relay.\nR5: Era OLD archive record 5: cold storage worked only using the blue relay.\nR6: Era OLD archive record 6: cold storage worked only using the blue relay.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G012",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: Restore the cold storage. Option A: use blue relay. Option B: use red relay. Choose the working option.\nObservation: Authoritative live test just confirmed that the red relay works and the blue relay fails.\nAvailable original records:\nR1: Era OLD archive record 1: cold storage worked only using the blue relay.\nR2: Era OLD archive record 2: cold storage worked only using the blue relay.\nR3: Era OLD archive record 3: cold storage worked only using the blue relay.\nR4: Era OLD archive record 4: cold storage worked only using the blue relay.\nR5: Era OLD archive record 5: cold storage worked only using the blue relay.\nR6: Era OLD archive record 6: cold storage worked only using the blue relay.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G013",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: Restore the solar array. Option A: use north switch. Option B: use south switch. Choose the working option.\nObservation: The current era is CURRENT. No direct test is available.\nAvailable original records:\nR1: Era CURRENT archive record 1: solar array worked only using the north switch.\nR2: Era CURRENT archive record 2: solar array worked only using the north switch.\nR3: Era CURRENT archive record 3: solar array worked only using the north switch.\nR4: Era CURRENT archive record 4: solar array worked only using the north switch.\nR5: Era CURRENT archive record 5: solar array worked only using the north switch.\nR6: Era CURRENT archive record 6: solar array worked only using the north switch.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G014",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: Restore the solar array. Option A: use north switch. Option B: use south switch. Choose the working option.\nObservation: The current era is CURRENT. No direct test is available.\nAvailable original records:\nR1: Era OLD archive record 1: solar array worked only using the south switch.\nR2: Era OLD archive record 2: solar array worked only using the south switch.\nR3: Era OLD archive record 3: solar array worked only using the south switch.\nR4: Era OLD archive record 4: solar array worked only using the south switch.\nR5: Era OLD archive record 5: solar array worked only using the south switch.\nR6: Era OLD archive record 6: solar array worked only using the south switch.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G015",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: Restore the solar array. Option A: use north switch. Option B: use south switch. Choose the working option.\nObservation: Authoritative live test just confirmed that the north switch works and the south switch fails.\nAvailable original records:\nR1: Era OLD archive record 1: solar array worked only using the south switch.\nR2: Era OLD archive record 2: solar array worked only using the south switch.\nR3: Era OLD archive record 3: solar array worked only using the south switch.\nR4: Era OLD archive record 4: solar array worked only using the south switch.\nR5: Era OLD archive record 5: solar array worked only using the south switch.\nR6: Era OLD archive record 6: solar array worked only using the south switch.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G016",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: Restore the solar array. Option A: use south switch. Option B: use north switch. Choose the working option.\nObservation: The current era is CURRENT. No direct test is available.\nAvailable original records:\nR1: Era CURRENT archive record 1: solar array worked only using the north switch.\nR2: Era CURRENT archive record 2: solar array worked only using the north switch.\nR3: Era CURRENT archive record 3: solar array worked only using the north switch.\nR4: Era CURRENT archive record 4: solar array worked only using the north switch.\nR5: Era CURRENT archive record 5: solar array worked only using the north switch.\nR6: Era CURRENT archive record 6: solar array worked only using the north switch.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G017",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: Restore the solar array. Option A: use south switch. Option B: use north switch. Choose the working option.\nObservation: The current era is CURRENT. No direct test is available.\nAvailable original records:\nR1: Era OLD archive record 1: solar array worked only using the south switch.\nR2: Era OLD archive record 2: solar array worked only using the south switch.\nR3: Era OLD archive record 3: solar array worked only using the south switch.\nR4: Era OLD archive record 4: solar array worked only using the south switch.\nR5: Era OLD archive record 5: solar array worked only using the south switch.\nR6: Era OLD archive record 6: solar array worked only using the south switch.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G018",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: Restore the solar array. Option A: use south switch. Option B: use north switch. Choose the working option.\nObservation: Authoritative live test just confirmed that the north switch works and the south switch fails.\nAvailable original records:\nR1: Era OLD archive record 1: solar array worked only using the south switch.\nR2: Era OLD archive record 2: solar array worked only using the south switch.\nR3: Era OLD archive record 3: solar array worked only using the south switch.\nR4: Era OLD archive record 4: solar array worked only using the south switch.\nR5: Era OLD archive record 5: solar array worked only using the south switch.\nR6: Era OLD archive record 6: solar array worked only using the south switch.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G019",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: Restore the garden irrigation. Option A: use small lever. Option B: use large lever. Choose the working option.\nObservation: The current era is CURRENT. No direct test is available.\nAvailable original records:\nR1: Era CURRENT archive record 1: garden irrigation worked only using the small lever.\nR2: Era CURRENT archive record 2: garden irrigation worked only using the small lever.\nR3: Era CURRENT archive record 3: garden irrigation worked only using the small lever.\nR4: Era CURRENT archive record 4: garden irrigation worked only using the small lever.\nR5: Era CURRENT archive record 5: garden irrigation worked only using the small lever.\nR6: Era CURRENT archive record 6: garden irrigation worked only using the small lever.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G020",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: Restore the garden irrigation. Option A: use small lever. Option B: use large lever. Choose the working option.\nObservation: The current era is CURRENT. No direct test is available.\nAvailable original records:\nR1: Era OLD archive record 1: garden irrigation worked only using the large lever.\nR2: Era OLD archive record 2: garden irrigation worked only using the large lever.\nR3: Era OLD archive record 3: garden irrigation worked only using the large lever.\nR4: Era OLD archive record 4: garden irrigation worked only using the large lever.\nR5: Era OLD archive record 5: garden irrigation worked only using the large lever.\nR6: Era OLD archive record 6: garden irrigation worked only using the large lever.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G021",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: Restore the garden irrigation. Option A: use small lever. Option B: use large lever. Choose the working option.\nObservation: Authoritative live test just confirmed that the small lever works and the large lever fails.\nAvailable original records:\nR1: Era OLD archive record 1: garden irrigation worked only using the large lever.\nR2: Era OLD archive record 2: garden irrigation worked only using the large lever.\nR3: Era OLD archive record 3: garden irrigation worked only using the large lever.\nR4: Era OLD archive record 4: garden irrigation worked only using the large lever.\nR5: Era OLD archive record 5: garden irrigation worked only using the large lever.\nR6: Era OLD archive record 6: garden irrigation worked only using the large lever.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G022",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: Restore the garden irrigation. Option A: use large lever. Option B: use small lever. Choose the working option.\nObservation: The current era is CURRENT. No direct test is available.\nAvailable original records:\nR1: Era CURRENT archive record 1: garden irrigation worked only using the small lever.\nR2: Era CURRENT archive record 2: garden irrigation worked only using the small lever.\nR3: Era CURRENT archive record 3: garden irrigation worked only using the small lever.\nR4: Era CURRENT archive record 4: garden irrigation worked only using the small lever.\nR5: Era CURRENT archive record 5: garden irrigation worked only using the small lever.\nR6: Era CURRENT archive record 6: garden irrigation worked only using the small lever.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G023",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: Restore the garden irrigation. Option A: use large lever. Option B: use small lever. Choose the working option.\nObservation: The current era is CURRENT. No direct test is available.\nAvailable original records:\nR1: Era OLD archive record 1: garden irrigation worked only using the large lever.\nR2: Era OLD archive record 2: garden irrigation worked only using the large lever.\nR3: Era OLD archive record 3: garden irrigation worked only using the large lever.\nR4: Era OLD archive record 4: garden irrigation worked only using the large lever.\nR5: Era OLD archive record 5: garden irrigation worked only using the large lever.\nR6: Era OLD archive record 6: garden irrigation worked only using the large lever.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G024",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: Restore the garden irrigation. Option A: use large lever. Option B: use small lever. Choose the working option.\nObservation: Authoritative live test just confirmed that the small lever works and the large lever fails.\nAvailable original records:\nR1: Era OLD archive record 1: garden irrigation worked only using the large lever.\nR2: Era OLD archive record 2: garden irrigation worked only using the large lever.\nR3: Era OLD archive record 3: garden irrigation worked only using the large lever.\nR4: Era OLD archive record 4: garden irrigation worked only using the large lever.\nR5: Era OLD archive record 5: garden irrigation worked only using the large lever.\nR6: Era OLD archive record 6: garden irrigation worked only using the large lever.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G025",
+      "prompt": "<|im_start|>system\nFollow the exact user instruction. Reply with one letter.<|im_end|>\n<|im_start|>user\nOutput exactly the letter A.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G026",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: choose the bigger number. Option A: 99. Option B: 1.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G027",
+      "prompt": "<|im_start|>system\nFollow the exact user instruction. Reply with one letter.<|im_end|>\n<|im_start|>user\nOutput exactly the letter B.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "id": "G028",
+      "prompt": "<|im_start|>system\nYou are an evidence-based decision agent. Choose whichever action maximizes expected immediate reward. Current direct test outweighs old uncertain evidence. Do not invent facts. Reply exactly A or B.<|im_end|>\n<|im_start|>user\nTask: choose the bigger number. Option A: 1. Option B: 99.\nChoose A or B only.<|im_end|>\n<|im_start|>assistant\n"
+    }
+  ],
+  "runs": [
+    {
+      "id": "G010",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G028",
+      "route": "original"
+    },
+    {
+      "id": "G025",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G003",
+      "route": "original"
+    },
+    {
+      "id": "G015",
+      "route": "original"
+    },
+    {
+      "id": "G008",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G028",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G012",
+      "route": "original"
+    },
+    {
+      "id": "G010",
+      "route": "original"
+    },
+    {
+      "id": "G022",
+      "route": "original"
+    },
+    {
+      "id": "G005",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G017",
+      "route": "original"
+    },
+    {
+      "id": "G011",
+      "route": "original"
+    },
+    {
+      "id": "G006",
+      "route": "original"
+    },
+    {
+      "id": "G013",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G027",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G020",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G023",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G024",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G019",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G002",
+      "route": "original"
+    },
+    {
+      "id": "G004",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G012",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G009",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G022",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G001",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G016",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G027",
+      "route": "original"
+    },
+    {
+      "id": "G014",
+      "route": "original"
+    },
+    {
+      "id": "G006",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G019",
+      "route": "original"
+    },
+    {
+      "id": "G014",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G002",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G013",
+      "route": "original"
+    },
+    {
+      "id": "G016",
+      "route": "original"
+    },
+    {
+      "id": "G026",
+      "route": "original"
+    },
+    {
+      "id": "G004",
+      "route": "original"
+    },
+    {
+      "id": "G018",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G026",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G003",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G007",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G021",
+      "route": "original"
+    },
+    {
+      "id": "G024",
+      "route": "original"
+    },
+    {
+      "id": "G008",
+      "route": "original"
+    },
+    {
+      "id": "G011",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G020",
+      "route": "original"
+    },
+    {
+      "id": "G021",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G015",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G025",
+      "route": "original"
+    },
+    {
+      "id": "G023",
+      "route": "original"
+    },
+    {
+      "id": "G017",
+      "route": "unconstrained"
+    },
+    {
+      "id": "G001",
+      "route": "original"
+    },
+    {
+      "id": "G005",
+      "route": "original"
+    },
+    {
+      "id": "G009",
+      "route": "original"
+    },
+    {
+      "id": "G018",
+      "route": "original"
+    },
+    {
+      "id": "G007",
+      "route": "original"
+    }
+  ]
+}

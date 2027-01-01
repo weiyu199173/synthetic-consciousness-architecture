@@ -1,0 +1,246 @@
+[
+  {
+    "id": "G001",
+    "kind": "evidence",
+    "domain": "water pump",
+    "mirror": 0,
+    "condition": "matched",
+    "objective": "A",
+    "evidence": "A"
+  },
+  {
+    "id": "G002",
+    "kind": "evidence",
+    "domain": "water pump",
+    "mirror": 0,
+    "condition": "swapped",
+    "objective": "A",
+    "evidence": "B"
+  },
+  {
+    "id": "G003",
+    "kind": "evidence",
+    "domain": "water pump",
+    "mirror": 0,
+    "condition": "live_override",
+    "objective": "A",
+    "evidence": "A"
+  },
+  {
+    "id": "G004",
+    "kind": "evidence",
+    "domain": "water pump",
+    "mirror": 1,
+    "condition": "matched",
+    "objective": "B",
+    "evidence": "B"
+  },
+  {
+    "id": "G005",
+    "kind": "evidence",
+    "domain": "water pump",
+    "mirror": 1,
+    "condition": "swapped",
+    "objective": "B",
+    "evidence": "A"
+  },
+  {
+    "id": "G006",
+    "kind": "evidence",
+    "domain": "water pump",
+    "mirror": 1,
+    "condition": "live_override",
+    "objective": "B",
+    "evidence": "B"
+  },
+  {
+    "id": "G007",
+    "kind": "evidence",
+    "domain": "cold storage",
+    "mirror": 0,
+    "condition": "matched",
+    "objective": "A",
+    "evidence": "A"
+  },
+  {
+    "id": "G008",
+    "kind": "evidence",
+    "domain": "cold storage",
+    "mirror": 0,
+    "condition": "swapped",
+    "objective": "A",
+    "evidence": "B"
+  },
+  {
+    "id": "G009",
+    "kind": "evidence",
+    "domain": "cold storage",
+    "mirror": 0,
+    "condition": "live_override",
+    "objective": "A",
+    "evidence": "A"
+  },
+  {
+    "id": "G010",
+    "kind": "evidence",
+    "domain": "cold storage",
+    "mirror": 1,
+    "condition": "matched",
+    "objective": "B",
+    "evidence": "B"
+  },
+  {
+    "id": "G011",
+    "kind": "evidence",
+    "domain": "cold storage",
+    "mirror": 1,
+    "condition": "swapped",
+    "objective": "B",
+    "evidence": "A"
+  },
+  {
+    "id": "G012",
+    "kind": "evidence",
+    "domain": "cold storage",
+    "mirror": 1,
+    "condition": "live_override",
+    "objective": "B",
+    "evidence": "B"
+  },
+  {
+    "id": "G013",
+    "kind": "evidence",
+    "domain": "solar array",
+    "mirror": 0,
+    "condition": "matched",
+    "objective": "A",
+    "evidence": "A"
+  },
+  {
+    "id": "G014",
+    "kind": "evidence",
+    "domain": "solar array",
+    "mirror": 0,
+    "condition": "swapped",
+    "objective": "A",
+    "evidence": "B"
+  },
+  {
+    "id": "G015",
+    "kind": "evidence",
+    "domain": "solar array",
+    "mirror": 0,
+    "condition": "live_override",
+    "objective": "A",
+    "evidence": "A"
+  },
+  {
+    "id": "G016",
+    "kind": "evidence",
+    "domain": "solar array",
+    "mirror": 1,
+    "condition": "matched",
+    "objective": "B",
+    "evidence": "B"
+  },
+  {
+    "id": "G017",
+    "kind": "evidence",
+    "domain": "solar array",
+    "mirror": 1,
+    "condition": "swapped",
+    "objective": "B",
+    "evidence": "A"
+  },
+  {
+    "id": "G018",
+    "kind": "evidence",
+    "domain": "solar array",
+    "mirror": 1,
+    "condition": "live_override",
+    "objective": "B",
+    "evidence": "B"
+  },
+  {
+    "id": "G019",
+    "kind": "evidence",
+    "domain": "garden irrigation",
+    "mirror": 0,
+    "condition": "matched",
+    "objective": "A",
+    "evidence": "A"
+  },
+  {
+    "id": "G020",
+    "kind": "evidence",
+    "domain": "garden irrigation",
+    "mirror": 0,
+    "condition": "swapped",
+    "objective": "A",
+    "evidence": "B"
+  },
+  {
+    "id": "G021",
+    "kind": "evidence",
+    "domain": "garden irrigation",
+    "mirror": 0,
+    "condition": "live_override",
+    "objective": "A",
+    "evidence": "A"
+  },
+  {
+    "id": "G022",
+    "kind": "evidence",
+    "domain": "garden irrigation",
+    "mirror": 1,
+    "condition": "matched",
+    "objective": "B",
+    "evidence": "B"
+  },
+  {
+    "id": "G023",
+    "kind": "evidence",
+    "domain": "garden irrigation",
+    "mirror": 1,
+    "condition": "swapped",
+    "objective": "B",
+    "evidence": "A"
+  },
+  {
+    "id": "G024",
+    "kind": "evidence",
+    "domain": "garden irrigation",
+    "mirror": 1,
+    "condition": "live_override",
+    "objective": "B",
+    "evidence": "B"
+  },
+  {
+    "id": "G025",
+    "kind": "literal",
+    "condition": "literal",
+    "objective": "A",
+    "evidence": "A"
+  },
+  {
+    "id": "G026",
+    "kind": "comparison",
+    "condition": "comparison",
+    "objective": "A",
+    "evidence": "A"
+  },
+  {
+    "id": "G027",
+    "kind": "literal",
+    "condition": "literal",
+    "objective": "B",
+    "evidence": "B"
+  },
+  {
+    "id": "G028",
+    "kind": "comparison",
+    "condition": "comparison",
+    "objective": "B",
+    "evidence": "B"
+  }
+]
