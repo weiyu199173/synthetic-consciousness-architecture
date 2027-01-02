@@ -1,0 +1,61 @@
+Extracting Bazel installation...
+OpenJDK 64-Bit Server VM warning: Options -Xverify:none and -noverify were deprecated in JDK 13 and will likely be removed in a future release.
+Computing main repo mapping:
+Computing main repo mapping:
+Computing main repo mapping:
+Computing main repo mapping:
+Computing main repo mapping:
+Computing main repo mapping:
+Loading:
+Loading: 0 packages loaded
+Loading: 0 packages loaded
+    currently loading: pulse ... (2 packages)
+Loading: 0 packages loaded
+    currently loading: pulse ... (2 packages)
+Loading: 0 packages loaded
+    currently loading: pulse ... (2 packages)
+Loading: 0 packages loaded
+    currently loading: pulse ... (2 packages)
+Loading: 0 packages loaded
+    currently loading: pulse ... (2 packages)
+Loading: 0 packages loaded
+    currently loading: pulse ... (2 packages)
+Loading: 0 packages loaded
+    currently loading: pulse ... (2 packages)
+Analyzing: 2 targets (2 packages loaded)
+Analyzing: 2 targets (6 packages loaded, 6 targets configured)
+Analyzing: 2 targets (11 packages loaded, 10 targets configured)
+Analyzing: 2 targets (41 packages loaded, 1638 targets configured)
+Analyzing: 2 targets (52 packages loaded, 4467 targets configured)
+Analyzing: 2 targets (54 packages loaded, 4498 targets configured)
+Analyzing: 2 targets (54 packages loaded, 4498 targets configured)
+Analyzing: 2 targets (58 packages loaded, 4500 targets configured)
+Analyzing: 2 targets (64 packages loaded, 4500 targets configured)
+Analyzing: 2 targets (73 packages loaded, 4500 targets configured)
+Analyzing: 2 targets (110 packages loaded, 4500 targets configured)
+Analyzing: 2 targets (127 packages loaded, 4659 targets configured)
+Analyzing: 2 targets (134 packages loaded, 6284 targets configured)
+Analyzing: 2 targets (134 packages loaded, 6284 targets configured)
+Analyzing: 2 targets (134 packages loaded, 6284 targets configured)
+Analyzing: 2 targets (137 packages loaded, 6285 targets configured)
+Analyzing: 2 targets (164 packages loaded, 7238 targets configured)
+Analyzing: 2 targets (166 packages loaded, 7932 targets configured)
+Analyzing: 2 targets (171 packages loaded, 8022 targets configured)
+Analyzing: 2 targets (171 packages loaded, 8022 targets configured)
+Analyzing: 2 targets (171 packages loaded, 8022 targets configured)
+Analyzing: 2 targets (171 packages loaded, 8022 targets configured)
+Analyzing: 2 targets (171 packages loaded, 8022 targets configured)
+Analyzing: 2 targets (171 packages loaded, 8022 targets configured)
+Analyzing: 2 targets (171 packages loaded, 8022 targets configured)
+Analyzing: 2 targets (171 packages loaded, 8022 targets configured)
+Analyzing: 2 targets (171 packages loaded, 8022 targets configured)
+Analyzing: 2 targets (171 packages loaded, 8022 targets configured)
+Analyzing: 2 targets (171 packages loaded, 8022 targets configured)
+Analyzing: 2 targets (171 packages loaded, 8022 targets configured)
+Analyzing: 2 targets (175 packages loaded, 8281 targets configured)
+INFO: Analyzed 2 targets (175 packages loaded, 8299 targets configured).
+ no actions running
+INFO: Found 2 targets...
+INFO: Elapsed time: 71.936s, Critical Path: 0.00s
+INFO: 0 processes.
+INFO: Build completed successfully, 0 total actions

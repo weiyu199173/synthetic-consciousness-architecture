@@ -1,0 +1,18 @@
+--- a/rattle/bootstrap/steps.sh
++++ b/rattle/bootstrap/steps.sh
+@@ -173,2 +173,8 @@
+     echo "  $(name "$crate")"
++    if [ "${JOBS:-}" = 1 ]; then
++      source_step "$1" "$2" "$crate" "${4:-object}"
++      source_step "$1" "$2" "$crate" interface
++      source_step "$1" "$2" "$crate" codegen-interface
++      continue
++    fi
+     source_step "$1" "$2" "$crate" "${4:-object}" &
+@@ -195,2 +201,6 @@
+   for crate in $(crates compiler/cli/rattle); do
++    if [ "${JOBS:-}" = 1 ]; then
++      optimize_crate "$1" "$2" "$crate" "${@:3}"
++      continue
++    fi
+     [ ${#jobs[@]} -lt "$(nproc)" ] || { wait "${jobs[0]}"; jobs=("${jobs[@]:1}"); }

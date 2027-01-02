@@ -1,0 +1,42 @@
+OpenJDK 64-Bit Server VM warning: Options -Xverify:none and -noverify were deprecated in JDK 13 and will likely be removed in a future release.
+Computing main repo mapping:
+Computing main repo mapping:
+Computing main repo mapping:
+Computing main repo mapping:
+Computing main repo mapping:
+Computing main repo mapping:
+Computing main repo mapping:
+Loading:
+Loading: 0 packages loaded
+Loading: 0 packages loaded
+    currently loading: edit ... (2 packages)
+Analyzing: 2 targets (2 packages loaded)
+Analyzing: 2 targets (6 packages loaded, 6 targets configured)
+Analyzing: 2 targets (6 packages loaded, 6 targets configured)
+
+Analyzing: 2 targets (17 packages loaded, 281 targets configured)
+
+Analyzing: 2 targets (47 packages loaded, 3172 targets configured)
+
+Analyzing: 2 targets (54 packages loaded, 4498 targets configured)
+
+Analyzing: 2 targets (64 packages loaded, 4500 targets configured)
+
+Analyzing: 2 targets (97 packages loaded, 4500 targets configured)
+
+Analyzing: 2 targets (132 packages loaded, 4925 targets configured)
+
+Analyzing: 2 targets (168 packages loaded, 7928 targets configured)
+
+Analyzing: 2 targets (175 packages loaded, 8189 targets configured)
+
+Analyzing: 2 targets (175 packages loaded, 8299 targets configured)
+[1 / 1] no actions running
+INFO: Analyzed 2 targets (175 packages loaded, 8299 targets configured).
+ERROR: /workspace/bazel-p1/7811969b78c83628f33dd601d44e3c0c/external/rattle+/BUILD.bazel:5:8: Executing genrule @@rattle+//:bootstrapped failed: missing input file '@@rattle+//:build/rattle'
+ERROR: /workspace/bazel-p1/7811969b78c83628f33dd601d44e3c0c/external/rattle+/BUILD.bazel:5:8: Executing genrule @@rattle+//:bootstrapped failed: 1 input file(s) do not exist
+Use --verbose_failures to see the command lines of failed build steps.
+ERROR: /workspace/bazel-p1/7811969b78c83628f33dd601d44e3c0c/external/rattle+/BUILD.bazel:5:8 Executing genrule @@rattle+//:bootstrapped failed: 1 input file(s) do not exist
+INFO: Elapsed time: 24.856s, Critical Path: 0.08s
+INFO: 7 processes: 7 internal.
+ERROR: Build did NOT complete successfully

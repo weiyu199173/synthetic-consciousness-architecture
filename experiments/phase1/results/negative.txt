@@ -1,0 +1,4 @@
+missing AssertionError: ('missing', (5, 2, 2, 1, 1, 7))
+duplicate AssertionError: (0, 0, 0, -1, -1, 0)
+unit_error AssertionError: ((5, 2, 2, 1, 1, 7), Fraction(1, 1))
+wrong_day ValueError: ({'case': 'partial', 't': '2', 'input': '改成上海', 'intent': '天气', 'city': '上海', 'day': '3', 'request': '2', 'output': '停止旧播报并重查'}, ['0', '2', '2', '1', '2', 'false'], ['0', '2', '2', '3', '2', 'false'])

@@ -1,0 +1,53 @@
+#![dialect(Rust)]
+
+// One tick may contain both a committed edit and a reply.
+// Zero means absent. City and date labels belong to the oracle only.
+struct Task {
+    city: u8,
+    day: u8,
+    request: u8,
+    answered: bool,
+}
+
+impl Task {
+    fn tick(&mut self, city: u8, day: u8, reply: u8) -> bool {
+        if city != 0 || day != 0 {
+            if city != 0 {
+                self.city = city;
+            }
+            if day != 0 {
+                self.day = day;
+            }
+            self.request += 1;
+            self.answered = false;
+        }
+        let accept = reply != 0 && reply == self.request && !self.answered;
+        self.answered = self.answered || accept;
+        accept
+    }
+}
+
+fn task() -> Task {
+    Task { city: 1, day: 3, request: 1, answered: false }
+}
+
+fn main() {
+    println!("edit_day,t,city,day,request,accept");
+    for date in [0, 1] {
+        let mut s = task();
+        for t in 0..5 {
+            let accept = match t {
+                2 => s.tick(2, date, 0),
+                3 => s.tick(0, 0, 1),
+                4 => s.tick(0, 0, 2),
+                _ => s.tick(0, 0, 0),
+            };
+            println!("{},{},{},{},{},{}", date, t, s.city, s.day, s.request, accept);
+        }
+        assert!(!s.tick(0, 0, 2));
+        let mut simultaneous = task();
+        assert!(!simultaneous.tick(2, date, 1));
+        assert!(simultaneous.tick(0, 0, 2));
+        assert!(!simultaneous.tick(0, 0, 1));
+    }
+}

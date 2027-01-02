@@ -1,0 +1,48 @@
+#![dialect(Rust)]
+
+const SCALE: i64 = 65536;
+
+// Free ends. All velocities use the same displacement snapshot.
+fn step(u: &mut [i64; 3], v: &mut [i64; 3], k4: i64, force: [i64; 3]) {
+    let left = u[0] - u[1];
+    let right = u[2] - u[1];
+    let lap = [left, -left - right, right];
+    for i in 0..3 {
+        let numerator = 2 * v[i] - k4 * lap[i];
+        assert!(numerator % 4 == 0);
+        v[i] = numerator / 4 + force[i] * SCALE;
+        u[i] += v[i];
+    }
+}
+
+fn replay(k4: i64, site: usize, delay: usize, a: i64, b: i64) {
+    let mut u = [0; 3];
+    let mut v = [0; 3];
+    for t in 0..8 {
+        let mut force = [0; 3];
+        if t == 0 {
+            force[0] += a;
+        }
+        if t == delay {
+            force[site] += b;
+        }
+        step(&mut u, &mut v, k4, force);
+        println!("{},{},{},{},{},{},{},{},{},{},{},{}",
+            k4, site, delay, a, b, t, u[0], u[1], u[2], v[0], v[1], v[2]);
+    }
+}
+
+fn main() {
+    println!("k4,site,delay,a,b,t,u0,u1,u2,v0,v1,v2");
+    for k4 in [0, 1, 5] {
+        for site in [0, 2] {
+            for delay in [0, 2] {
+                for a in -1..2 {
+                    for b in -1..2 {
+                        replay(k4, site, delay, a, b);
+                    }
+                }
+            }
+        }
+    }
+}
