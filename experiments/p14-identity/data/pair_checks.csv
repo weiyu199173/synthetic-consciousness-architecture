@@ -1,0 +1,17 @@
+gap,amp,mode,metric,count
+20,6,A/B,field_pair_difference,0
+20,6,A/B,field_pair_rows,8192
+20,6,4,feedback_equality_difference,0
+20,6,5,feedback_equality_difference,0
+20,8,A/B,field_pair_difference,0
+20,8,A/B,field_pair_rows,8192
+20,8,4,feedback_equality_difference,0
+20,8,5,feedback_equality_difference,0
+46,6,A/B,field_pair_difference,0
+46,6,A/B,field_pair_rows,8192
+46,6,4,feedback_equality_difference,0
+46,6,5,feedback_equality_difference,0
+46,8,A/B,field_pair_difference,0
+46,8,A/B,field_pair_rows,8192
+46,8,4,feedback_equality_difference,0
+46,8,5,feedback_equality_difference,0

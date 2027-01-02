@@ -1,0 +1,33 @@
+Both independently trained parameter vectors match, all 196608 rows × 42 fields match exactly. Noise-only noncue checks 98304; shared-mode input checks 163840.
+Exact field-gate/state/readout differences and feedback-vs-visible-equality checks: {(20, 6, 4, 'feedback_equality_difference'): 0, (20, 8, 4, 'feedback_equality_difference'): 0, (46, 6, 4, 'feedback_equality_difference'): 0, (46, 8, 4, 'feedback_equality_difference'): 0, (20, 6, 'field_pair_rows'): 8192, (20, 6, 'field_pair_difference'): 0, (20, 6, 5, 'feedback_equality_difference'): 0, (20, 8, 'field_pair_rows'): 8192, (20, 8, 'field_pair_difference'): 0, (20, 8, 5, 'feedback_equality_difference'): 0, (46, 6, 'field_pair_rows'): 8192, (46, 6, 'field_pair_difference'): 0, (46, 6, 5, 'feedback_equality_difference'): 0, (46, 8, 'field_pair_rows'): 8192, (46, 8, 'field_pair_difference'): 0, (46, 8, 5, 'feedback_equality_difference'): 0}
+Main pooled blocks, counts and rates:
+(2, 20, 6) fresh=1060/1060 (100.00%) stale=0/1107 (0.00%) identity=8192/8192 (100.00%) joint=8191/8192 (99.99%) revision=3216/3216 (100.00%) preserved=2108/2108 (100.00%) recover_identity_on_correct_gate=NA writes=4580
+(3, 20, 6) fresh=1060/1060 (100.00%) stale=0/1107 (0.00%) identity=8192/8192 (100.00%) joint=8191/8192 (99.99%) revision=3216/3216 (100.00%) preserved=2108/2108 (100.00%) recover_identity_on_correct_gate=NA writes=4580
+(4, 20, 6) fresh=407/1060 (38.40%) stale=179/1107 (16.17%) identity=3074/8192 (37.52%) joint=2103/8192 (25.67%) revision=2060/3216 (64.05%) preserved=1401/2108 (66.46%) recover_identity_on_correct_gate=0/1356 (0.00%) writes=4495
+(5, 20, 6) fresh=905/1060 (85.38%) stale=80/1107 (7.23%) identity=6947/8192 (84.80%) joint=4761/8192 (58.12%) revision=2060/3216 (64.05%) preserved=1401/2108 (66.46%) recover_identity_on_correct_gate=326/326 (100.00%) writes=4495
+(2, 20, 8) fresh=1060/1060 (100.00%) stale=0/1107 (0.00%) identity=8192/8192 (100.00%) joint=8191/8192 (99.99%) revision=3216/3216 (100.00%) preserved=2108/2108 (100.00%) recover_identity_on_correct_gate=NA writes=4580
+(3, 20, 8) fresh=1060/1060 (100.00%) stale=0/1107 (0.00%) identity=8192/8192 (100.00%) joint=8191/8192 (99.99%) revision=3216/3216 (100.00%) preserved=2108/2108 (100.00%) recover_identity_on_correct_gate=NA writes=4580
+(4, 20, 8) fresh=236/1060 (22.26%) stale=94/1107 (8.49%) identity=1714/8192 (20.92%) joint=975/8192 (11.90%) revision=1700/3216 (52.86%) preserved=1177/2108 (55.83%) recover_identity_on_correct_gate=0/1448 (0.00%) writes=4866
+(5, 20, 8) fresh=767/1060 (72.36%) stale=89/1107 (8.04%) identity=5795/8192 (70.74%) joint=3393/8192 (41.42%) revision=1700/3216 (52.86%) preserved=1177/2108 (55.83%) recover_identity_on_correct_gate=555/555 (100.00%) writes=4866
+(2, 46, 6) fresh=734/734 (100.00%) stale=0/742 (0.00%) identity=8192/8192 (100.00%) joint=8167/8192 (99.69%) revision=2148/2151 (99.86%) preserved=1405/1408 (99.79%) recover_identity_on_correct_gate=NA writes=3150
+(3, 46, 6) fresh=734/734 (100.00%) stale=0/742 (0.00%) identity=8192/8192 (100.00%) joint=8167/8192 (99.69%) revision=2148/2151 (99.86%) preserved=1405/1408 (99.79%) recover_identity_on_correct_gate=NA writes=3150
+(4, 46, 6) fresh=252/734 (34.33%) stale=111/742 (14.96%) identity=2716/8192 (33.15%) joint=1827/8192 (22.30%) revision=1342/2151 (62.39%) preserved=896/1408 (63.64%) recover_identity_on_correct_gate=0/954 (0.00%) writes=3241
+(5, 46, 6) fresh=604/734 (82.29%) stale=43/742 (5.80%) identity=6548/8192 (79.93%) joint=4370/8192 (53.34%) revision=1342/2151 (62.39%) preserved=896/1408 (63.64%) recover_identity_on_correct_gate=287/287 (100.00%) writes=3241
+(2, 46, 8) fresh=734/734 (100.00%) stale=0/742 (0.00%) identity=8192/8192 (100.00%) joint=8167/8192 (99.69%) revision=2148/2151 (99.86%) preserved=1405/1408 (99.79%) recover_identity_on_correct_gate=NA writes=3150
+(3, 46, 8) fresh=734/734 (100.00%) stale=0/742 (0.00%) identity=8192/8192 (100.00%) joint=8167/8192 (99.69%) revision=2148/2151 (99.86%) preserved=1405/1408 (99.79%) recover_identity_on_correct_gate=NA writes=3150
+(4, 46, 8) fresh=110/734 (14.99%) stale=36/742 (4.85%) identity=1269/8192 (15.49%) joint=764/8192 (9.33%) revision=1121/2151 (52.12%) preserved=751/1408 (53.34%) recover_identity_on_correct_gate=0/1043 (0.00%) writes=3818
+(5, 46, 8) fresh=464/734 (63.22%) stale=45/742 (6.06%) identity=5040/8192 (61.52%) joint=2941/8192 (35.90%) revision=1121/2151 (52.12%) preserved=751/1408 (53.34%) recover_identity_on_correct_gate=483/483 (100.00%) writes=3818
+All 24 oracle factor/block summary rows passed the positive-control threshold.
+Acceptance for each factor and block (block 0 pooled):
+(20, 6, 0) fresh_delta=46.98pp stale_B=7.23% revision_delta=0.00pp preserve_delta=0.00pp pass=True
+(20, 6, 5) fresh_delta=45.87pp stale_B=8.04% revision_delta=0.00pp preserve_delta=0.00pp pass=True
+(20, 6, 6) fresh_delta=48.05pp stale_B=6.36% revision_delta=0.00pp preserve_delta=0.00pp pass=True
+(20, 8, 0) fresh_delta=50.09pp stale_B=8.04% revision_delta=0.00pp preserve_delta=0.00pp pass=True
+(20, 8, 5) fresh_delta=47.22pp stale_B=7.87% revision_delta=0.00pp preserve_delta=0.00pp pass=True
+(20, 8, 6) fresh_delta=52.88pp stale_B=8.22% revision_delta=0.00pp preserve_delta=0.00pp pass=True
+(46, 6, 0) fresh_delta=47.96pp stale_B=5.80% revision_delta=0.00pp preserve_delta=0.00pp pass=True
+(46, 6, 5) fresh_delta=50.68pp stale_B=4.60% revision_delta=0.00pp preserve_delta=0.00pp pass=True
+(46, 6, 6) fresh_delta=45.21pp stale_B=7.12% revision_delta=0.00pp preserve_delta=0.00pp pass=True
+(46, 8, 0) fresh_delta=48.23pp stale_B=6.06% revision_delta=0.00pp preserve_delta=0.00pp pass=True
+(46, 8, 5) fresh_delta=48.51pp stale_B=4.86% revision_delta=0.00pp preserve_delta=0.00pp pass=True
+(46, 8, 6) fresh_delta=47.95pp stale_B=7.41% revision_delta=0.00pp preserve_delta=0.00pp pass=True
