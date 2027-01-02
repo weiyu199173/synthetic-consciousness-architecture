@@ -1,0 +1,2 @@
+rattle 0.1.0 (commit df87be9e853fe0140a8286f93207a58004025fd7, target x86_64-linux)
+cargo-rattle 0.1.0+df87be9e853f

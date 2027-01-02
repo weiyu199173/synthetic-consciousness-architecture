@@ -6,13 +6,15 @@
 
 [七阶段模型路线与 Rattle 专项研究 R1–R8](docs/rattle-roadmap.md) · [开发与实验记录要求](AGENTS.md)
 
+**云端编译器**　使用 [Rattle Foundation 0.1.0](https://github.com/rattle-foundation/rattle/releases/tag/v0.1.0) 社区预编译版，适用于 Linux x86-64 AVX2。[下载来源、源码版本、校验值与复现命令](experiments/phase1/foundation/README.md)
+
 **2027-01-02 · 第一阶段启动**　[研究纪要与候选方程](docs/continuous-multimodal-20270102.md) · [六方向调查](docs/phase1-survey.md) · [Rattle 源码与调度补丁](docs/phase1-rattle.md) · [云端构建记录](experiments/phase1/toolchain/RATTLE.md)
 
 我们想让同一个模型一边听、看和说，一边根据新信息调整正在进行的任务。用户在查询“三天后北京天气”时说“改成上海”，系统应保留三天后。若说“改查明天上海”，日期也要更新。两种情况下都应拒绝迟到的北京结果。[中文规格和两条目标轨迹](experiments/phase1/PROTOCOL.md)已用手写规则回放，尚未训练模型。
 
 **[双脉冲预检](experiments/phase1/)**　Rattle 方言源码通过 rustc 同源预检，864 条状态记录与有理数参考一致。两端反向注入可使中心读数持续为零，全态仍可区分来源。同址同时反向注入会与空输入完全重合。无耦合对照也能区分两端输入，尚未观察到传播对全态恢复的独立收益。已构建 AnTT 并通过[独立的状态碰撞命题检查](experiments/phase1/toolchain/RATTLE.md#碰撞契约)。社区版 Rattle 0.1.0 已原生编译并运行双脉冲，输出逐字节一致。Anthropic 原版自举和正式模型实验尚未完成。
 
-**下一步**　在满足资源要求的云端复核原生编译及逐步结果。加入量化和长间隔，评估来源编码、快慢衰减和反馈调节，再与等预算循环模型比较改口、保留、误采纳、延迟和开销。
+**下一步**　沿用已验证的社区版编译器，加入量化和长间隔，评估来源编码、快慢衰减和反馈调节，再与等预算循环模型比较改口、保留、误采纳、延迟和开销。
 
 ## 既有研究 · 合成意识架构 V1–V13
 

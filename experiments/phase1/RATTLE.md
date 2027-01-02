@@ -1,4 +1,4 @@
-P1/R1/R2/R8 · 2027-01-02 UTC · anthropics/rattle@3237c1496bb7566637d2bacf51c67d8c984d4e56 · 云端 Debian 13 x86-64 AVX2
+P1/R1/R2/R8 · 2027-01-02 UTC · 原生运行 [rattle-foundation/rattle@df87be9e853f](foundation/README.md) · 自举研究 anthropics/rattle@3237c1496bb7566637d2bacf51c67d8c984d4e56 · 云端 Debian 13 x86-64 AVX2
 
 ## 资源与执行范围
 
@@ -7,6 +7,8 @@ P1/R1/R2/R8 · 2027-01-02 UTC · anthropics/rattle@3237c1496bb7566637d2bacf51c67
 [工具链日志](toolchain/RATTLE.md) · [编译器限制和独立补丁](../../docs/phase1-rattle.md) · [预检结果](README.md)
 
 ## 复现
+
+复现社区版原生运行请用[固定版本和校验步骤](foundation/README.md)。以下为早期 rustc 参考路径和 Anthropic 原版构建尝试。
 
 从本目录执行。先按工具链记录安装固定 Rust 版本、Bazel 及上游。输出目录必须是新路径。Python 3.10 以上，无第三方包。
 
