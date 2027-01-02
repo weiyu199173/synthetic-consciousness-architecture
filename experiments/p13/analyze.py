@@ -9,11 +9,15 @@ import numpy as np
 if not __debug__:
     raise RuntimeError("enable assertions")
 out = Path(sys.argv[1])
-amp = int(sys.argv[2]) if len(sys.argv)>2 else 8
+holdout = sys.argv[2:] == ["holdout"]
+amp = 8 if holdout or len(sys.argv)==2 else int(sys.argv[2])
 assert amp in (7,8,9)
-grids, delays = ((1,16),(0,2,8,32)) if amp == 8 else ((16,), (32,))
+grids, delays = ((1,16),(0,2,8,32)) if amp == 8 and not holdout else ((16,), (32,))
 pairs = np.array(list(product(range(-2, 3), repeat=2)))
 seeds = [0, 11, 23, 47, 71, 97]
+if holdout:
+    from paths import paths
+    seeds = paths()
 u = np.eye(8)*256
 p, q, c, h = np.array([[1,1,-1,-1],[1,-1,-1,1],[1,1,1,1],[1,-1,1,-1]]) @ u[:4]/2
 codes = [(p,q),(u[0],u[0]),(c,h),(u[0],u[4]),(u[0],u[2]),(u[0],u[6])]
@@ -23,7 +27,7 @@ modes = [np.eye(8)*0.9375] + [
     np.block([[I-k*L, I*.75],[-k*L,I*.75]]) for k in (0,.25)
 ]
 # Binary fractions are exact in this range. Noise depends only on seed, t and coordinate.
-noise = np.zeros((6,49,8))
+noise = np.zeros((len(seeds),49,8))
 for j in range(1,len(seeds)):
     for i in range(49*8):
         seed = pow(48271,i+1,2147483647)*seeds[j] % 2147483647
@@ -36,7 +40,7 @@ def verify(rows, key):
     assert (rows[:,:,:,4] == np.array(seeds)[:,None,None]).all()
     assert (rows[:,:,:,5:7] == pairs[:,None,:]).all()
     assert (rows[:,:,:,7] == np.arange(n)).all()
-    x = np.zeros((6,25,8))
+    x = np.zeros((len(seeds),25,8))
     for t in range(n):
         x = x @ modes[mode].T
         for i,when in enumerate([0,delay]):
@@ -74,12 +78,12 @@ with (out/'scores.csv').open('w') as f, (out/'decisions.csv.gz').open('wb') as g
         totals = writer(f,header+" n both a_ok b_ok reject wrong collision unique_failure")
         details = writer(text,header+" a b pred_a pred_b candidates distance2")
         raw = np.loadtxt(out/'states.csv.gz', delimiter=',', skiprows=1, dtype=np.int64)
-        assert raw.shape == (594000 if amp == 8 else 132300,16)
+        assert raw.shape == (727650 if holdout else (594000 if amp == 8 else 132300),16)
         offset = 0
         for key in product(range(6),range(3),grids,delays):
             delay = key[3]
-            size = (delay+17)*150
-            rows = raw[offset:offset+size].reshape(6,25,delay+17,16)
+            size = (delay+17)*25*len(seeds)
+            rows = raw[offset:offset+size].reshape(len(seeds),25,delay+17,16)
             verify(rows,key)
             offset += size
             for wait in (0,4,16):

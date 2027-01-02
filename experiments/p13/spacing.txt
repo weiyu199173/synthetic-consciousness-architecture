@@ -1,0 +1,2 @@
+1 min spacing 256.0 median spacing 256.0 median drift 152.60952987583613 hits 660
+2 min spacing 32.0 median spacing 32.0 median drift 158.39191898578665 hits 166
