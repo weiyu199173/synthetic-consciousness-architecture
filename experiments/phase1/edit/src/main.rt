@@ -10,6 +10,29 @@ struct Task {
 }
 
 impl Task {
+    // Parse an entire tick before changing state. Reject duplicate fields.
+    fn apply(&mut self, words: &[&str]) -> Option<bool> {
+        let mut city = 0;
+        let mut day = 0;
+        let mut reply = 0;
+        for &word in words {
+            if word == "城市改为上海" && city == 0 {
+                city = 2;
+            } else if word == "日期改为明天" && day == 0 {
+                day = 1;
+            } else if word == "日期改为三天后" && day == 0 {
+                day = 3;
+            } else if word == "返回一" && reply == 0 {
+                reply = 1;
+            } else if word == "返回二" && reply == 0 {
+                reply = 2;
+            } else {
+                return None;
+            }
+        }
+        Some(self.tick(city, day, reply))
+    }
+
     fn tick(&mut self, city: u8, day: u8, reply: u8) -> bool {
         if city != 0 || day != 0 {
             if city != 0 {
@@ -36,12 +59,17 @@ fn main() {
     for date in [0, 1] {
         let mut s = task();
         for t in 0..5 {
-            let accept = match t {
-                2 => s.tick(2, date, 0),
-                3 => s.tick(0, 0, 1),
-                4 => s.tick(0, 0, 2),
-                _ => s.tick(0, 0, 0),
+            let decision = match t {
+                2 => if date == 0 {
+                    s.apply(&["城市改为上海"])
+                } else {
+                    s.apply(&["城市改为上海", "日期改为明天"])
+                },
+                3 => s.apply(&["返回一"]),
+                4 => s.apply(&["返回二"]),
+                _ => s.apply(&[]),
             };
+            let accept = decision.unwrap();
             println!("{},{},{},{},{},{}", date, t, s.city, s.day, s.request, accept);
         }
         assert!(!s.tick(0, 0, 2));
@@ -50,4 +78,12 @@ fn main() {
         assert!(simultaneous.tick(0, 0, 2));
         assert!(!simultaneous.tick(0, 0, 1));
     }
+    let mut test = task();
+    assert!(test.apply(&["城市改为上海", "算了"]).is_none());
+    assert!(test.apply(&["日期改为明天", "日期改为三天后"]).is_none());
+    assert!(test.apply(&["返回一", "返回二"]).is_none());
+    assert!(test.city == 1 && test.day == 3 && test.request == 1 && !test.answered);
+    assert!(!test.apply(&["返回一", "日期改为明天", "城市改为上海"]).unwrap());
+    assert!(test.city == 2 && test.day == 1 && test.request == 2);
+    assert!(test.apply(&["返回二"]).unwrap());
 }

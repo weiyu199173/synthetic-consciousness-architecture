@@ -26,3 +26,5 @@ bash native.sh /workspace /workspace/p1-native
 [Bazel 分析](results/bazel-analysis.log)识别两个目标，配置 8299 个目标，执行动作数为 0。该步骤不检查 .rt 内容。
 
 [原生构建](results/bazel-build.log)在上游 bootstrapped 规则处报告缺少 build/rattle，尚未进入源码编译。GitHub Releases 接口此次返回空列表。上游 [AnTT 参考编译路径](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/reference/stage0/README.md)单是解析 std 名称也标明需 17 GB，超过本机上限。未对本项目的程序完成形式证明。
+
+R8 追加五条受控短语后用同一 replay.sh 复跑。三份 CSV 与提交 f7e0edf 的直接字段版一致。无效短语、字段冲突和同刻返回的断言由 rustc 路径执行。Bazel 分析和构建失败日志来自追加短语前，未声明原生语言支持中文标识符。
