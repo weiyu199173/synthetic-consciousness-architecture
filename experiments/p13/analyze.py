@@ -9,6 +9,9 @@ import numpy as np
 if not __debug__:
     raise RuntimeError("enable assertions")
 out = Path(sys.argv[1])
+amp = int(sys.argv[2]) if len(sys.argv)>2 else 8
+assert amp in (7,8,9)
+grids, delays = ((1,16),(0,2,8,32)) if amp == 8 else ((16,), (32,))
 pairs = np.array(list(product(range(-2, 3), repeat=2)))
 seeds = [0, 11, 23, 47, 71, 97]
 u = np.eye(8)*256
@@ -21,10 +24,10 @@ modes = [np.eye(8)*0.9375] + [
 ]
 # Binary fractions are exact in this range. Noise depends only on seed, t and coordinate.
 noise = np.zeros((6,49,8))
-for j,seed in enumerate(seeds[1:],1):
+for j in range(1,len(seeds)):
     for i in range(49*8):
         seed = pow(48271,i+1,2147483647)*seeds[j] % 2147483647
-        noise[j,i//8,i%8] = 8 if seed*2 > 2147483647 else -8
+        noise[j,i//8,i%8] = amp if seed*2 > 2147483647 else -amp
 
 def verify(rows, key):
     code, mode, grid, delay = key
@@ -71,9 +74,9 @@ with (out/'scores.csv').open('w') as f, (out/'decisions.csv.gz').open('wb') as g
         totals = writer(f,header+" n both a_ok b_ok reject wrong collision unique_failure")
         details = writer(text,header+" a b pred_a pred_b candidates distance2")
         raw = np.loadtxt(out/'states.csv.gz', delimiter=',', skiprows=1, dtype=np.int64)
-        assert raw.shape == (594000,16)
+        assert raw.shape == (594000 if amp == 8 else 132300,16)
         offset = 0
-        for key in product(range(6),range(3),(1,16),(0,2,8,32)):
+        for key in product(range(6),range(3),grids,delays):
             delay = key[3]
             size = (delay+17)*150
             rows = raw[offset:offset+size].reshape(6,25,delay+17,16)

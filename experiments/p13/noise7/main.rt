@@ -1,0 +1,75 @@
+#![dialect(Rust)]
+
+// u0..u3 then v0..v3. One unit input has squared norm 65536.
+fn encode(code: i32, a: i32, b: i32) -> [i32; 8] {
+    let x = 128*a;
+    let y = 128*b;
+    match code {
+        0 => [x+y, x-y, -x-y, -x+y, 0,0,0,0],
+        1 => [2*(x+y), 0,0,0, 0,0,0,0],
+        2 => [x+y, x-y, x+y, x-y, 0,0,0,0],
+        3 => [2*x, 0,0,0, 2*y,0,0,0],
+        4 => [2*x, 0,2*y,0, 0,0,0,0],
+        _ => [2*x, 0,0,0, 0,0,2*y,0],
+    }
+}
+
+// Work in sixteenths until both the velocity and displacement are ready.
+fn step(state: &mut [i32; 8], mode: i32, input: [i32; 8], q: i32, rng: &mut i64) {
+    let mut next = [0; 8];
+    if mode == 0 {
+        for i in 0..8 {
+            next[i] = 15 * state[i];
+        }
+    } else {
+        for i in 0..4 {
+            let mut speed = 12 * state[i+4];
+            if mode == 2 {
+                speed -= 4 * (2*state[i] - state[(i+3)%4] - state[(i+1)%4]);
+            }
+            next[i+4] = speed;
+            next[i] = 16*state[i] + speed;
+        }
+    }
+    for i in 0..8 {
+        let z = next[i] + 16*input[i];
+        let offset = if z < 0 { -8*q } else { 8*q };
+        state[i] = (z + offset) / (16*q) * q;
+        if *rng != 0 {
+            *rng = (*rng * 48271) % 2147483647;
+            state[i] += if *rng > 1073741823 { 7 } else { -7 };
+        }
+    }
+}
+
+fn replay(code: i32, mode: i32, q: i32, delay: i32, seed: i64, a: i32, b: i32) {
+    let mut s = [0; 8];
+    let mut rng = seed;
+    for t in 0..(delay+17) {
+        let x = if t == 0 { a } else { 0 };
+        let y = if t == delay { b } else { 0 };
+        step(&mut s, mode, encode(code, x, y), q, &mut rng);
+        println!("{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}",
+            code, mode, q, delay, seed, a, b, t,
+            s[0],s[1],s[2],s[3],s[4],s[5],s[6],s[7]);
+    }
+}
+
+fn main() {
+    println!("code,mode,q,delay,seed,a,b,t,u0,u1,u2,u3,v0,v1,v2,v3");
+    for code in 0..6 {
+        for mode in 0..3 {
+            for q in [16] {
+                for delay in [32] {
+                    for seed in [0,11,23,47,71,97] {
+                        for a in -2..3 {
+                            for b in -2..3 {
+                                replay(code,mode,q,delay,seed,a,b);
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

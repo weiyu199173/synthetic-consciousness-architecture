@@ -1,0 +1,12 @@
+rattle: OK
+cargo-rattle: OK
+cargo_rattle.py: OK
+rattle 0.1.0 (commit df87be9e853fe0140a8286f93207a58004025fd7, target x86_64-linux)
+     Created binary (application) `encoding` package
+   Compiling encoding v0.1.0 (/work/p13.HRI6eyZQ/encoding)
+    Finished `dev` profile target(s) in 0.03s
+note: nothing was proved, so the program comes with no guarantee.
+note: of 4 functions: 0 proved by `cargo-rattle prove`, 0 with a contract that no proof covers, 4 with no contract, 0 foreign
+note: assumed and not proved: no foreign function found in the source, and the compiler, the proof checker and the standard library's contracts (https://github.com/rattle-foundation/rattle/blob/main/rattle/docs/THREAT_MODEL.md)
+note: `cargo-rattle status` lists every function; `--json` gives the same for tools
+/work/p13.HRI6eyZQ/encoding/target/debug/encoding
