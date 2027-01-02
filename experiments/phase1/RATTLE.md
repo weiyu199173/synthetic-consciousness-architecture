@@ -28,3 +28,11 @@ bash native.sh /workspace /workspace/p1-native
 [原生构建](results/bazel-build.log)在上游 bootstrapped 规则处报告缺少 build/rattle，尚未进入源码编译。GitHub Releases 接口此次返回空列表。上游 [AnTT 参考编译路径](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/reference/stage0/README.md)单是解析 std 名称也标明需 17 GB，超过本机上限。未对本项目的程序完成形式证明。
 
 R8 追加五条受控短语后用同一 replay.sh 复跑。三份 CSV 与提交 f7e0edf 的直接字段版一致。无效短语、字段冲突和同刻返回的断言由 rustc 路径执行。Bazel 分析和构建失败日志来自追加短语前，未声明原生语言支持中文标识符。
+
+## P1 社区版原生复核 · 2027-01-02 UTC
+
+[Rattle Foundation 0.1.0](https://github.com/rattle-foundation/rattle/releases/tag/v0.1.0) 是独立社区分支。云端使用 cargo-rattle 0.1.0+df87be9e853f。Linux x86-64 AVX2，Python 3.12.14。下载文件与 GitHub 资产 SHA-256 一致，这不验证构建来源或安全性。因磁盘不足，解包时排除 prove 目录，工具占约 236 MiB。用 bubblewrap 隔离网络和项目，SDK 只读。示例输出 Hello, Rattle! Twice 21 is 42.
+
+[编译日志](foundation/native.log)对应原样输入 pulse/src/main.rt。运行输出与 results/raw.csv 逐字节一致，独立有理数校验后读出与 results/readout.csv 逐字节一致，因此复用两份原始文件，见[校验值](foundation/checksums.txt)。无程序证明，未运行中文实验。Anthropic 原版自举仍未完成。
+
+从本目录用 Bash、curl、xz、GNU tar、bubblewrap 和 Python 3.11+ 执行 `bash foundation/check.sh /workspace/rt-new`，参数须指向新目录。脚本整理自实测步骤，首次运行使用默认 new 模板，复现脚本关闭辅助说明文件生成。
