@@ -1,0 +1,158 @@
+#![dialect(Rust)]
+fn next(r:&mut i64,n:i32)->i32 {
+    *r=*r*48271%2147483647;
+    (*r%(n as i64)) as i32
+}
+fn nearest(z:i32,q:i32)->i32 {
+    let lo=z/q; let rem=z%q;
+    if lo%2==0 && (rem==q/2 || rem== -q/2) {return lo*q;}
+    (z+if z<0 {-q/2} else {q/2})/q*q
+}
+fn labels(k:i32)->[i32;3] {
+    [if k==1 || k==2 || k==4 {1}else{0},if k==1 || k==3 || k==4 {1}else{0},if k==6 {1}else{0}]
+}
+fn event(r:&mut i64,t:i32,gap:i32,amp:i32,seed:i32,rev:i32,id:i32,older:i32)->[i32;18] {
+    let roll=next(r,100);
+    let candidate=2+next(r,6);
+    let k=if t==0 {1} else if roll<gap {0} else {candidate};
+    let y=labels(k);
+    let mut e=[0;18];
+    e[0]=k;
+    e[1]=if y[0]==1 {4}else{-4};
+    e[2]=if y[1]==1 {4}else{-4};
+    e[3]=if y[0]+y[1]>0 {5}else{-5};
+    e[4]=if k==6 || k==7 {5}else{-5};
+    for j in 1..5 {e[j]+=next(r,1300)*(2*amp+1)/1300-amp;}
+    for j in 5..7 {e[j]=next(r,5)-2;}
+    e[7]=if k==6 {rev}else if k==7 {rev-1}else{-999};
+    e[8]=if k==6 {id}else if k==7 {older}else{-999};
+    e[9]=if k==0 {0}else{1};
+    for j in 10..14 {e[j]=if next(r,2)==0 {-8}else{8};}
+    e[14]=rev;e[15]=id;
+    e[16]=(((seed as i64)*65537 + (t as i64)*4099)%1000003) as i32 + 1;
+    e[17]=older;
+    e
+}
+// Candidate features contain no event type, truth, or oracle revision.
+fn features(c0:i32,c1:i32,source:i32,feedback:i32,nonce:i32,own:i32)->[i32;6] {
+    [1,c0,c1,source,feedback,if nonce==own {8}else{-8}]
+}
+// The cue-only models receive exactly the same four observations and deterministic interaction.
+fn cue_features(c0:i32,c1:i32,source:i32,feedback:i32)->[i32;6] {
+    [1,c0,c1,source,feedback,c0*c1/8]
+}
+fn independent(w:&[i32;12],f:&[i32;6])->[i32;2] {
+    let mut g=[0;2];
+    for h in 0..2 {
+        let mut z=0;for j in 0..6 {z+=w[h*6+j]*f[j];}
+        g[h]=if z>0 {1}else{0};
+    }
+    g
+}
+fn joint(w:&[i32;12],f:&[i32;6])->[i32;2] {
+    let mut a=0;let mut b=0;
+    for j in 0..5 {a+=w[j]*f[j];b+=w[5+j]*f[j];}
+    let coupling=w[10]+w[11]*f[5];
+    let scores=[0,a,b,a+b+coupling];
+    let mut best=0;
+    for k in 1..4 {if scores[k]>scores[best] {best=k;}}
+    [(best%2) as i32,(best/2) as i32]
+}
+fn fb_predict(w:&[i32;6],f:&[i32;6])->i32 {
+    let mut z=0;for j in 0..6 {z+=w[j]*f[j];}if z>0 {1}else{0}
+}
+fn train_fields(mode:i32)->[i32;12] {
+    let mut w=[0;12];
+    for epoch in 0..8 {
+        for seed in 70001..70033 {
+            let mut r=seed as i64;let mut rev=0;let mut id=0;let mut older=0;
+            for t in 0..24 {
+                let e=event(&mut r,t,20,6,seed,rev,id,older);
+                let y=labels(e[0]);
+                let f=if mode==2 {features(e[1],e[2],e[3],e[4],e[8],id)}else{cue_features(e[1],e[2],e[3],e[4])};
+                let p=if mode==4 {joint(&w,&f)}else{independent(&w,&f)};
+                if mode==4 {
+                    for h in 0..2 {for j in 0..5 {w[h*5+j]+=(y[h]-p[h])*f[j];}}
+                    let diff=y[0]*y[1]-p[0]*p[1];w[10]+=diff;w[11]+=diff*f[5];
+                } else {for h in 0..2 {for j in 0..6 {w[h*6+j]+=(y[h]-p[h])*f[j];}}}
+                if y[0]+y[1]>0 {rev+=1;older=id;id=e[16];}
+            }
+        }
+    }
+    w
+}
+fn train_fb()->[i32;6] {
+    let mut w=[0;6];
+    for epoch in 0..8 {
+        for seed in 70001..70033 {
+            let mut r=seed as i64;let mut rev=0;let mut id=0;let mut older=0;
+            for t in 0..24 {
+                let e=event(&mut r,t,20,6,seed,rev,id,older);
+                let y=labels(e[0]);let f=features(e[1],e[2],e[3],e[4],e[8],id);
+                let diff=y[2]-fb_predict(&w,&f);for j in 0..6 {w[j]+=diff*f[j];}
+                if y[0]+y[1]>0 {rev+=1;older=id;id=e[16];}
+            }
+        }
+    }
+    w
+}
+// Known-distribution diagnostic only: exact integer likelihood under specified iid idealization.
+fn frequency(c:i32,mu:i32,amp:i32)->i64 {
+    let j=c-mu+amp;let n=2*amp+1;
+    if j<0 || j>=n {return 0;}
+    (((j+1)*1300+n-1)/n-(j*1300+n-1)/n) as i64
+}
+fn likelihood(c:&[i32;4],mu:[i32;4],amp:i32)->i64 {
+    let mut z=1i64;for j in 0..4 {z*=frequency(c[j],mu[j],amp);}z
+}
+fn bayes(c:&[i32;4],gap:i32,amp:i32)->[i32;2] {
+    let regular=(63*(100-gap)) as i64;
+    let none=(63*gap*6) as i64+regular;
+    let scores=[none*likelihood(c,[-4,-4,-5,-5],amp)+2*regular*likelihood(c,[-4,-4,-5,5],amp),
+       regular*likelihood(c,[4,-4,5,-5],amp),regular*likelihood(c,[-4,4,5,-5],amp),
+       (regular+600)*likelihood(c,[4,4,5,-5],amp)];
+    let mut best=0;for k in 1..4 {if scores[k]>scores[best] {best=k;}}
+    [(best%2) as i32,(best/2) as i32]
+}
+fn read(a:i32,b:i32)->i32 {
+    let v=nearest((a+b)/2,128)/128;
+    if v< -2 {-2}else if v>2 {2}else{v}
+}
+fn replay(w:&[i32;12],fw:&[i32;6],mode:i32,gap:i32,amp:i32,seed:i32) {
+    let mut r=seed as i64;let mut s=[0;10];s[9]=-999;
+    let mut truth=[0;4];let mut older=0;
+    for t in 0..64 {
+        let e=event(&mut r,t,gap,amp,seed,truth[2],truth[3],older);
+        let gold=labels(e[0]);
+        let f=features(e[1],e[2],e[3],e[4],e[8],s[8]);
+        let c=cue_features(e[1],e[2],e[3],e[4]);
+        let field=if mode==0 {[e[9],e[9]]}else if mode==1 {[gold[0],gold[1]]}else if mode==2 {independent(w,&f)}
+          else if mode==3 {independent(w,&c)}else if mode==4 {joint(w,&c)}else {bayes(&[e[1],e[2],e[3],e[4]],gap,amp)};
+        let feedback=if mode==0 {if e[8]>=0 {1}else{0}}else if mode==1 {gold[2]}else{fb_predict(fw,&f)};
+        let gates=[field[0],field[1],feedback];
+        if gold[0]+gold[1]>0 {truth[2]+=1;older=truth[3];truth[3]=e[16];}
+        if gates[0]+gates[1]>0 {s[8]=e[16];}
+        if gates[2]==1 {s[9]=e[8];}
+        for h in 0..2 {
+            let j=h*4;
+            if gold[h]==1 {truth[h]=e[5+h];}
+            if gates[h]==1 {s[j]=nearest(128*e[5+h],16);s[j+1]=s[j];s[j+2]=0;s[j+3]=0;}
+            s[j]+=e[10+2*h];s[j+1]+=e[11+2*h];
+        }
+        println!("{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}",mode,gap,amp,seed,t,e[0],e[1],e[2],e[3],e[4],e[5],e[6],e[7],e[8],e[9],e[10],e[11],e[12],e[13],e[14],e[15],e[16],e[17],gates[0],gates[1],gates[2],truth[0],truth[1],truth[2],truth[3],s[0],s[1],s[2],s[3],s[4],s[5],s[6],s[7],s[8],s[9],read(s[0],s[1]),read(s[4],s[5]));
+    }
+}
+fn main() {
+    let w2=train_fields(2);let w3=train_fields(3);let w4=train_fields(4);let fw=train_fb();
+    for j in 0..12 {eprintln!("weight,2,{},{}",j,w2[j]);eprintln!("weight,3,{},{}",j,w3[j]);eprintln!("weight,4,{},{}",j,w4[j]);}
+    for j in 0..6 {eprintln!("feedback,0,{},{}",j,fw[j]);}
+    println!("mode,gap,amp,seed,t,kind,c0,c1,source,fb,p0,p1,nonce_count,nonce_id,present,n0,n1,n2,n3,prev_count,prev_id,event_id,older_id,g0,g1,g2,true0,true1,true_count,true_id,u0,u1,v0,v1,u2,u3,v2,v3,identity,accepted,r0,r1");
+    for mode in 0..6 {
+        for gap in [20,46] {
+            for amp in [6,8] {
+                for seed in 80001..80065 {replay(if mode==4 {&w4}else if mode==3 {&w3}else{&w2},&fw,mode,gap,amp,seed);}
+                for seed in 90001..90065 {replay(if mode==4 {&w4}else if mode==3 {&w3}else{&w2},&fw,mode,gap,amp,seed);}
+            }
+        }
+    }
+}

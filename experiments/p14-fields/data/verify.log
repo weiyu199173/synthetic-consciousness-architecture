@@ -1,0 +1,34 @@
+Independent weights & all 196608 rows × 42 fields match. Noise-only noncue checks 98304; shared-mode checks 163840.
+(1, 20, 6) mask=8192/8192 (100.00%) fresh=1069/1069 (100.00%) stale=0/1057 (0.00%) identity=8192/8192 (100.00%) joint=8192/8192 (100.00%) revision=3239/3239 (100.00%) preserved=2106/2106 (100.00%) miss_field=0/4628 (0.00%) false_field=0/11756 (0.00%)
+(2, 20, 6) mask=6706/8192 (81.86%) fresh=897/1069 (83.91%) stale=28/1057 (2.65%) identity=6922/8192 (84.50%) joint=4742/8192 (57.89%) revision=2163/3239 (66.78%) preserved=1377/2106 (65.38%) miss_field=602/4628 (13.01%) false_field=993/11756 (8.45%)
+(3, 20, 6) mask=6797/8192 (82.97%) fresh=910/1069 (85.13%) stale=37/1057 (3.50%) identity=7054/8192 (86.11%) joint=4836/8192 (59.03%) revision=2104/3239 (64.96%) preserved=1410/2106 (66.95%) miss_field=708/4628 (15.30%) false_field=801/11756 (6.81%)
+(4, 20, 6) mask=6790/8192 (82.89%) fresh=925/1069 (86.53%) stale=28/1057 (2.65%) identity=7137/8192 (87.12%) joint=4867/8192 (59.41%) revision=2096/3239 (64.71%) preserved=1346/2106 (63.91%) miss_field=615/4628 (13.29%) false_field=884/11756 (7.52%)
+(5, 20, 6) mask=7234/8192 (88.31%) fresh=997/1069 (93.26%) stale=56/1057 (5.30%) identity=7656/8192 (93.46%) joint=5837/8192 (71.25%) revision=2324/3239 (71.75%) preserved=1355/2106 (64.34%) miss_field=281/4628 (6.07%) false_field=723/11756 (6.15%)
+(1, 20, 8) mask=8192/8192 (100.00%) fresh=1069/1069 (100.00%) stale=0/1057 (0.00%) identity=8192/8192 (100.00%) joint=8192/8192 (100.00%) revision=3239/3239 (100.00%) preserved=2106/2106 (100.00%) miss_field=0/4628 (0.00%) false_field=0/11756 (0.00%)
+(2, 20, 8) mask=5771/8192 (70.45%) fresh=755/1069 (70.63%) stale=37/1057 (3.50%) identity=5788/8192 (70.65%) joint=3369/8192 (41.13%) revision=1737/3239 (53.63%) preserved=1134/2106 (53.85%) miss_field=922/4628 (19.92%) false_field=1747/11756 (14.86%)
+(3, 20, 8) mask=5877/8192 (71.74%) fresh=781/1069 (73.06%) stale=49/1057 (4.64%) identity=5914/8192 (72.19%) joint=3394/8192 (41.43%) revision=1702/3239 (52.55%) preserved=1169/2106 (55.51%) miss_field=1032/4628 (22.30%) false_field=1517/11756 (12.90%)
+(4, 20, 8) mask=6005/8192 (73.30%) fresh=781/1069 (73.06%) stale=46/1057 (4.35%) identity=6087/8192 (74.30%) joint=3558/8192 (43.43%) revision=1749/3239 (54.00%) preserved=1138/2106 (54.04%) miss_field=933/4628 (20.16%) false_field=1461/11756 (12.43%)
+(5, 20, 8) mask=6703/8192 (81.82%) fresh=874/1069 (81.76%) stale=165/1057 (15.61%) identity=6669/8192 (81.41%) joint=4549/8192 (55.53%) revision=1857/3239 (57.33%) preserved=1155/2106 (54.84%) miss_field=808/4628 (17.46%) false_field=847/11756 (7.20%)
+(1, 46, 6) mask=8192/8192 (100.00%) fresh=737/737 (100.00%) stale=0/727 (0.00%) identity=8192/8192 (100.00%) joint=8189/8192 (99.96%) revision=2226/2226 (100.00%) preserved=1462/1462 (100.00%) miss_field=0/3246 (0.00%) false_field=0/13138 (0.00%)
+(2, 46, 6) mask=6831/8192 (83.39%) fresh=545/737 (73.95%) stale=13/727 (1.79%) identity=6102/8192 (74.49%) joint=3987/8192 (48.67%) revision=1430/2226 (64.24%) preserved=899/1462 (61.49%) miss_field=410/3246 (12.63%) false_field=1048/13138 (7.98%)
+(3, 46, 6) mask=7039/8192 (85.93%) fresh=578/737 (78.43%) stale=22/727 (3.03%) identity=6531/8192 (79.72%) joint=4348/8192 (53.08%) revision=1420/2226 (63.79%) preserved=948/1462 (64.84%) miss_field=480/3246 (14.79%) false_field=759/13138 (5.78%)
+(4, 46, 6) mask=7063/8192 (86.22%) fresh=598/737 (81.14%) stale=19/727 (2.61%) identity=6704/8192 (81.84%) joint=4435/8192 (54.14%) revision=1420/2226 (63.79%) preserved=901/1462 (61.63%) miss_field=417/3246 (12.85%) false_field=786/13138 (5.98%)
+(5, 46, 6) mask=7521/8192 (91.81%) fresh=692/737 (93.89%) stale=38/727 (5.23%) identity=7663/8192 (93.54%) joint=5861/8192 (71.55%) revision=1610/2226 (72.33%) preserved=950/1462 (64.98%) miss_field=185/3246 (5.70%) false_field=519/13138 (3.95%)
+(1, 46, 8) mask=8192/8192 (100.00%) fresh=737/737 (100.00%) stale=0/727 (0.00%) identity=8192/8192 (100.00%) joint=8189/8192 (99.96%) revision=2226/2226 (100.00%) preserved=1462/1462 (100.00%) miss_field=0/3246 (0.00%) false_field=0/13138 (0.00%)
+(2, 46, 8) mask=5832/8192 (71.19%) fresh=419/737 (56.85%) stale=22/727 (3.03%) identity=4749/8192 (57.97%) joint=2622/8192 (32.01%) revision=1149/2226 (51.62%) preserved=725/1462 (49.59%) miss_field=629/3246 (19.38%) false_field=1962/13138 (14.93%)
+(3, 46, 8) mask=6096/8192 (74.41%) fresh=459/737 (62.28%) stale=20/727 (2.75%) identity=5064/8192 (61.82%) joint=2758/8192 (33.67%) revision=1131/2226 (50.81%) preserved=742/1462 (50.75%) miss_field=697/3246 (21.47%) false_field=1591/13138 (12.11%)
+(4, 46, 8) mask=6282/8192 (76.68%) fresh=471/737 (63.91%) stale=20/727 (2.75%) identity=5362/8192 (65.45%) joint=3060/8192 (37.35%) revision=1161/2226 (52.16%) preserved=741/1462 (50.68%) miss_field=630/3246 (19.41%) false_field=1447/13138 (11.01%)
+(5, 46, 8) mask=7165/8192 (87.46%) fresh=624/737 (84.67%) stale=96/727 (13.20%) identity=6786/8192 (82.84%) joint=4730/8192 (57.74%) revision=1304/2226 (58.58%) preserved=813/1462 (55.61%) miss_field=524/3246 (16.14%) false_field=613/13138 (4.67%)
+All 12 oracle factor/block rows pass.
+(20, 6, 0) preserve_B=63.91% delta=-3.04pp revision_B=64.71% delta=-0.25pp fresh_B=86.53% delta=1.40pp stale_B=2.65% pass=False
+(20, 6, 8) preserve_B=66.34% delta=-1.65pp revision_B=66.58% delta=1.12pp fresh_B=87.66% delta=3.09pp stale_B=2.58% pass=False
+(20, 6, 9) preserve_B=61.60% delta=-4.36pp revision_B=62.88% delta=-1.59pp fresh_B=85.33% delta=-0.39pp stale_B=2.71% pass=False
+(20, 8, 0) preserve_B=54.04% delta=-1.47pp revision_B=54.00% delta=1.45pp fresh_B=73.06% delta=0.00pp stale_B=4.35% pass=False
+(20, 8, 8) preserve_B=56.71% delta=-0.68pp revision_B=55.28% delta=1.62pp fresh_B=73.68% delta=0.00pp stale_B=4.76% pass=False
+(20, 8, 9) preserve_B=51.48% delta=-2.23pp revision_B=52.75% delta=1.28pp fresh_B=72.39% delta=0.00pp stale_B=3.98% pass=False
+(46, 6, 0) preserve_B=61.63% delta=-3.21pp revision_B=63.79% delta=0.00pp fresh_B=81.14% delta=2.71pp stale_B=2.61% pass=False
+(46, 6, 8) preserve_B=63.70% delta=-1.95pp revision_B=65.09% delta=1.61pp fresh_B=82.03% delta=3.91pp stale_B=1.96% pass=False
+(46, 6, 9) preserve_B=59.62% delta=-4.44pp revision_B=62.49% delta=-1.62pp fresh_B=80.17% delta=1.42pp stale_B=3.25% pass=False
+(46, 8, 0) preserve_B=50.68% delta=-0.07pp revision_B=52.16% delta=1.35pp fresh_B=63.91% delta=1.63pp stale_B=2.75% pass=False
+(46, 8, 8) preserve_B=52.16% delta=0.83pp revision_B=52.64% delta=1.16pp fresh_B=67.19% delta=2.86pp stale_B=2.51% pass=False
+(46, 8, 9) preserve_B=49.26% delta=-0.94pp revision_B=51.67% delta=1.53pp fresh_B=60.34% delta=0.28pp stale_B=2.98% pass=False
