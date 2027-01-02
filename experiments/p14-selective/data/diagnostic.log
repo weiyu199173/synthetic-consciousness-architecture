@@ -1,0 +1,21 @@
+heldout1_closed
+head 0 TN FP FN TP 1195 272 21 560
+head 1 TN FP FN TP 1152 315 13 568
+head 2 TN FP FN TP 1772 12 192 72
+heldout1_teacher_posthoc
+head 0 TN FP FN TP 1217 250 21 560
+head 1 TN FP FN TP 1154 313 13 568
+head 2 TN FP FN TP 1784 0 0 264
+heldout2_closed
+head 0 TN FP FN TP 2576 757 70 693
+head 1 TN FP FN TP 2546 784 43 723
+head 2 TN FP FN TP 3726 7 330 33
+heldout2_teacher_posthoc
+head 0 TN FP FN TP 2638 695 70 693
+head 1 TN FP FN TP 2563 767 43 723
+head 2 TN FP FN TP 3733 0 0 363
+train_teacher
+head 0 TN FP FN TP 441 85 7 235
+head 1 TN FP FN TP 426 120 3 219
+head 2 TN FP FN TP 669 0 0 99
+wave [((1, 'gate_diff'), 0), ((1, 'output_diff'), 1), ((1, 'rows'), 2048), ((1, 'state_diff'), 1349), ((2, 'gate_diff'), 0), ((2, 'output_diff'), 0), ((2, 'rows'), 4096), ((2, 'state_diff'), 3037)]

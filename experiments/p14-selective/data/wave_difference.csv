@@ -1,0 +1,9 @@
+split,metric,count
+1,gate_diff,0
+1,output_diff,1
+1,rows,2048
+1,state_diff,1349
+2,gate_diff,0
+2,output_diff,0
+2,rows,4096
+2,state_diff,3037

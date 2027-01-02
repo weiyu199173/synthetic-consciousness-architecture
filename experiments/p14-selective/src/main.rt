@@ -1,0 +1,128 @@
+#![dialect(Rust)]
+
+fn next(r: &mut i64, n: i32) -> i32 {
+    *r = *r * 48271 % 2147483647;
+    (*r % (n as i64)) as i32
+}
+fn nearest(z: i32, q: i32, even: bool) -> i32 {
+    let lo = z/q;
+    let r = z%q;
+    if q==1 { return z; }
+    if even && lo%2==0 && (r==q/2 || r== -q/2) { return lo*q; }
+    (z + if z<0 {-q/2} else {q/2})/q*q
+}
+fn labels(kind:i32) -> [i32;3] {
+    [if kind==1 || kind==2 || kind==4 {1} else {0},
+     if kind==1 || kind==3 || kind==4 {1} else {0},
+     if kind==6 {1} else {0}]
+}
+// Only the simulator uses the kind, labels and true previous revision.
+fn event(r:&mut i64,t:i32,split:i32,prev:i32) -> [i32;14] {
+    let roll=next(r,100);
+    let shifted=split==2;
+    let kind=if t==0 {1} else if roll < (if shifted {46} else {20}) {0}
+       else {2+next(r,6)};
+    let g=labels(kind);
+    let noise=if shifted {8} else {6};
+    let user=if g[0]+g[1]>0 {5} else {-5};
+    let fb=if kind==6 || kind==7 {5} else {-5};
+    let mut e=[0;14];
+    e[0]=kind;
+    e[1]=if g[0]==1 {4} else {-4};
+    e[2]=if g[1]==1 {4} else {-4};
+    e[3]=user;
+    e[4]=fb;
+    for j in 1..5 { e[j] += next(r,2*noise+1)-noise; }
+    for j in 5..7 { e[j]=next(r,5)-2; }
+    e[7]=if kind==6 {prev} else if kind==7 {prev-1} else {-999};
+    e[8]=if kind!=0 {1} else {0};
+    for j in 9..13 { e[j]=if next(r,2)==0 {-8} else {8}; }
+    e[13]=prev;
+    e
+}
+fn features(c0:i32,c1:i32,source:i32,feedback:i32,nonce:i32,current:i32) -> [i32;6] {
+    [1,c0,c1,source,feedback,if nonce==current {8} else {-8}]
+}
+fn classify(w:&[i32;18],f:&[i32;6],head:usize) -> i32 {
+    let mut score=0;
+    for j in 0..6 { score += w[head*6+j]*f[j]; }
+    if score>0 {1} else {0}
+}
+fn train() -> [i32;18] {
+    let mut w=[0;18];
+    for epoch in 0..8 {
+        for seed in 10001..10033 {
+            let mut r=seed as i64;
+            let mut rev=0;
+            for t in 0..24 {
+                let e=event(&mut r,t,0,rev);
+                let g=labels(e[0]);
+                let f=features(e[1],e[2],e[3],e[4],e[7],rev);
+                for head in 0..3 {
+                    let diff=g[head]-classify(&w,&f,head);
+                    for j in 0..6 { w[head*6+j] += diff*f[j]; }
+                }
+                if g[0]+g[1]>0 {rev+=1;}
+            }
+        }
+    }
+    w
+}
+fn read(a:i32,b:i32) -> i32 {
+    let v=nearest((a+b)/2,128,true)/128;
+    if v < -2 {-2} else if v>2 {2} else {v}
+}
+fn replay(w:&[i32;18],mode:i32,q:i32,even:bool,split:i32,seed:i32) {
+    let mut r=seed as i64;
+    let mut s=[0;10];
+    s[9]=-999;
+    let mut truth=[0;3];
+    let length=if split==2 {64} else {32};
+    for t in 0..length {
+        let e=event(&mut r,t,split,truth[2]);
+        let gold=labels(e[0]);
+        let f=features(e[1],e[2],e[3],e[4],e[7],s[8]);
+        let mut gates=[0;3];
+        for h in 0..3 {
+            gates[h]=if mode==1 || mode==4 {gold[h]} else if mode==0 {
+                if h<2 {e[8]} else if e[7]>=0 {1} else {0}
+            } else {classify(w,&f,h)};
+        }
+        if gold[0]+gold[1]>0 {truth[2]+=1;}
+        if gates[0]+gates[1]>0 {s[8]+=1;}
+        if gates[2]==1 {s[9]=e[7];}
+        for h in 0..2 {
+            let j=h*4;
+            if gold[h]==1 {truth[h]=e[5+h];}
+            if gates[h]==1 {
+                s[j]=nearest(128*e[5+h],q,even);
+                s[j+1]=s[j]; s[j+2]=0; s[j+3]=0;
+            } else if mode==0 || mode==5 {
+                s[j]=nearest(s[j],q,even); s[j+1]=nearest(s[j+1],q,even);
+            }
+            if mode==3 || mode==4 {
+                let gap=s[j+1]-s[j];
+                s[j+2]=3*s[j+2]/4+gap/8;
+                s[j+3]=3*s[j+3]/4-gap/8;
+                s[j]=nearest(s[j]+s[j+2],q,even);
+                s[j+1]=nearest(s[j+1]+s[j+3],q,even);
+            }
+            s[j]+=e[9+2*h]; s[j+1]+=e[10+2*h];
+        }
+        println!("{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}",
+          mode,q,if even {1}else{0},split,seed,t,e[0],e[1],e[2],e[3],e[4],e[5],e[6],e[7],e[8],e[9],e[10],e[11],e[12],e[13],gates[0],gates[1],gates[2],truth[0],truth[1],truth[2],s[0],s[1],s[2],s[3],s[4],s[5],s[6],s[7],s[8],s[9],read(s[0],s[1]),read(s[4],s[5]));
+    }
+}
+fn main() {
+    let w=train();
+    println!("mode,q,even,split,seed,t,kind,c0,c1,source,fb,p0,p1,nonce,present,n0,n1,n2,n3,prev,g0,g1,g2,true0,true1,true_rev,u0,u1,v0,v1,u2,u3,v2,v3,rev,accepted,r0,r1");
+    for mode in 0..6 {
+        for q in [1,16] {
+            for even in [false,true] {
+                for seed in 20001..20065 {replay(&w,mode,q,even,1,seed);}
+                for seed in 30001..30065 {replay(&w,mode,q,even,2,seed);}
+            }
+        }
+    }
+    for j in 0..18 { eprintln!("weight,{},{}",j,w[j]); }
+}
