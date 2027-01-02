@@ -1,0 +1,1 @@
+All sixteen deterministic artifacts byte identical on fresh native build and independent replay.

@@ -1,0 +1,85 @@
+#![dialect(Rust)]
+fn next(r:&mut i64,n:i32)->i32 {*r=*r*48271%2147483647;(*r%(n as i64)) as i32}
+fn nearest(z:i32,q:i32)->i32 {
+    let lo=z/q;let rem=z%q;
+    if lo%2==0 && (rem==q/2 || rem== -q/2) {return lo*q;}
+    (z+if z<0 {-q/2} else {q/2})/q*q
+}
+fn labels(k:i32)->[i32;3] {
+    [if k==1 || k==2 || k==4 {1}else{0},if k==1 || k==3 || k==4 {1}else{0},if k==6 {1}else{0}]
+}
+// Simulator only. Every event consumes exactly the same draw schedule, irrespective of K or correlation.
+fn event(r:&mut i64,t:i32,amp:i32,seed:i32,prev:i32,older:i32)->[i32;40] {
+    let roll=next(r,100);let candidate=2+next(r,6);
+    let k=if t==0 {1}else if roll<20 {0}else{candidate};let y=labels(k);
+    let mut e=[0;40];e[0]=k;e[1]=next(r,5)-2;e[2]=next(r,5)-2;
+    e[3]=if k==6 {prev}else if k==7 {older}else{-999};e[4]=if k==0 {0}else{1};e[5]=prev;e[6]=older;
+    e[7]=(((seed as i64)*65537+(t as i64)*4099)%1000003) as i32+1;
+    for frag in 0..4 {
+        let j=8+frag*8;
+        e[j]=if y[0]==1 {4}else{-4};e[j+1]=if y[1]==1 {4}else{-4};
+        e[j+2]=if y[0]+y[1]>0 {5}else{-5};e[j+3]=if k==6 || k==7 {5}else{-5};
+        for h in 0..4 {e[j+h]+=next(r,1300)*(2*amp+1)/1300-amp;}
+        for h in 4..8 {e[j+h]=if next(r,2)==0 {-8}else{8};}
+    }
+    e
+}
+fn field_features(c:[i32;4])->[i32;6] {[1,c[0],c[1],c[2],c[3],c[0]*c[1]/8]}
+fn feedback_features(c:[i32;4],nonce:i32,own:i32)->[i32;6] {[1,c[0],c[1],c[2],c[3],if nonce==own {8}else{-8}]}
+fn score(w:&[i32;18],f:&[i32;6],head:usize)->i32 {let mut z=0;for j in 0..6 {z+=w[head*6+j]*f[j];}z}
+fn train()->[i32;18] {
+    let mut w=[0;18];
+    for epoch in 0..8 {for seed in 100001..100033 {
+        let mut r=seed as i64;let mut prev=0;let mut older=0;
+        for t in 0..24 {
+            let e=event(&mut r,t,6,seed,prev,older);let gold=labels(e[0]);let c=[e[8],e[9],e[10],e[11]];
+            let f=field_features(c);let fb=feedback_features(c,e[3],prev);
+            for h in 0..3 {
+                let ff=if h<2 {&f}else{&fb};let p=if score(&w,ff,h)>0 {1}else{0};let diff=gold[h]-p;
+                for j in 0..6 {w[h*6+j]+=diff*ff[j];}
+            }
+            if gold[0]+gold[1]>0 {older=prev;prev=e[7];}
+        }
+    }}
+    w
+}
+fn read(a:i32,b:i32)->i32 {let v=nearest((a+b)/2,128)/128;if v< -2 {-2}else if v>2 {2}else{v}}
+fn replay(w:&[i32;18],mode:i32,corr:i32,amp:i32,k:i32,seed:i32) {
+    let mut r=seed as i64;let mut s=[0;10];let mut truth=[0;3];let mut older=0;
+    for t in 0..32 {
+        let e=event(&mut r,t,amp,seed,truth[2],older);let gold=labels(e[0]);
+        if gold[0]+gold[1]>0 {older=truth[2];truth[2]=e[7];}
+        for h in 0..2 {if gold[h]==1 {truth[h]=e[1+h];}}
+        for frag in 0..k {
+            let j=(8+frag*8) as usize;let q=if corr==1 {8}else{j};
+            let c=[e[q],e[q+1],e[q+2],e[q+3]];
+            if s[9]!=e[7] {s[4]=0;s[5]=0;s[6]=e[1];s[7]=e[2];s[9]=e[7];}
+            let f=field_features(c);let fb=feedback_features(c,e[3],s[8]);
+            let scores=[score(w,&f,0),score(w,&f,1),score(w,&fb,2)];
+            let mut gates=[0;3];
+            for h in 0..2 {
+                if mode>=4 {s[4+h]+=scores[h];}else{s[4+h]=scores[h];}
+                gates[h]=if mode==0 {if frag==0 {gold[h]}else{0}}
+                  else if mode==1 {if frag==k-1 {gold[h]}else{0}}
+                  else if mode==2 {if scores[h]>0 {1}else{0}}
+                  else if frag!=k-1 {0}
+                  else if s[4+h]>if mode==5 {32*k}else{0} {1}else{0};
+            }
+            gates[2]=if mode==0 {if frag==0 {gold[2]}else{0}}else if mode==1 {if frag==k-1 {gold[2]}else{0}}else if scores[2]>0 {1}else{0};
+            if gates[0]+gates[1]>0 {s[8]=s[9];}
+            for h in 0..2 {
+                let pos=h*2;if gates[h]==1 {s[pos]=nearest(128*s[6+h],16);s[pos+1]=s[pos];}
+                s[pos]+=e[j+4+2*h];s[pos+1]+=e[j+5+2*h];
+            }
+            println!("{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}",mode,corr,amp,k,seed,t,frag,e[0],e[1],e[2],e[3],e[4],e[5],e[6],e[7],c[0],c[1],c[2],c[3],e[j+4],e[j+5],e[j+6],e[j+7],scores[0],scores[1],scores[2],gates[0],gates[1],gates[2],truth[0],truth[1],truth[2],s[0],s[1],s[2],s[3],s[4],s[5],s[6],s[7],s[8],s[9],read(s[0],s[1]),read(s[2],s[3]));
+        }
+    }
+}
+fn main() {
+    let w=train();for j in 0..18 {eprintln!("weight,{},{}",j,w[j]);}
+    println!("mode,corr,amp,k,seed,event,frag,kind,p0,p1,nonce,present,prev_id,older_id,event_id,c0,c1,source,fb,n0,n1,n2,n3,s0_logit,s1_logit,fb_logit,g0,g1,g2,true0,true1,true_id,u0,u1,u2,u3,acc0,acc1,pending0,pending1,identity,pending_id,r0,r1");
+    for mode in 0..6 {for corr in 0..2 {for amp in [6,8] {for k in [1,2,4] {
+        for seed in 110001..110033 {replay(&w,mode,corr,amp,k,seed);}
+        for seed in 120001..120033 {replay(&w,mode,corr,amp,k,seed);}
+    }}}}
+}
