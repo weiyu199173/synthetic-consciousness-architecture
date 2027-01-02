@@ -1,5 +1,7 @@
 # Synthetic Consciousness Architecture · 合成意识架构
 
+**新研究方向 · 2027-01-02**　[持续性全双工多模态模型：叠加与干涉假设、续谈问题及实验计划](docs/continuous-multimodal-20270102.md)（尚未实验）
+
 > Exploring computational architectures that may support the emergence of consciousness, without claiming that the architecture is conscious.
 
 **研究状态：探索性计算实验 · Stage 01 / V1–V8（2026-12-31）已归档 · Stage 02 / V9–V10（2027-01-01）已完成 · Stage 03 / V11 用途验证已完成 · Stage 04 / V12-lite 真实模型接口试验已完成 · Stage 05 / V13 闭环验证已完成**
