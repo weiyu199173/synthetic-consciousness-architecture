@@ -1,0 +1,11 @@
+case	t	input	intent	city	day	request	output
+partial	0	查三天后北京天气	天气	北京	3	1	查询
+partial	1	屏幕显示北京	天气	北京	3	1	播报北京
+partial	2	改成上海	天气	上海	3	2	停止旧播报并重查
+partial	3	返回1	天气	上海	3	2	忽略
+partial	4	返回2	天气	上海	3	2	播报上海三天后
+full	0	查三天后北京天气	天气	北京	3	1	查询
+full	1	屏幕显示北京	天气	北京	3	1	播报北京
+full	2	改查明天上海	天气	上海	1	2	停止旧播报并重查
+full	3	返回1	天气	上海	1	2	忽略
+full	4	返回2	天气	上海	1	2	播报上海明天
