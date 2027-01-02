@@ -1,0 +1,56 @@
+#![dialect(Rust)]
+
+// State alone persists between inputs. The noise generator belongs to the test fixture.
+fn update(s: &mut [i32; 8], mode: i32, grid: i32, a: i32, b: i32, rng: &mut i64) {
+    let event = [128*a,128*a,128*b,-128*b];
+    for i in 0..8 {
+        let scaled = match mode {
+            0 => s[i] * 64,
+            1 => s[i] * 60,
+            2 => s[i] * 63,
+            _ => if i < 4 { s[i]*60 } else { s[i]*63 },
+        };
+        let raw = scaled + event[i%4]*64;
+        let half = if raw < 0 { -32*grid } else { 32*grid };
+        s[i] = (raw + half) / (64*grid) * grid;
+        if *rng != 0 {
+            *rng = *rng * 48271 % 2147483647;
+            s[i] += if *rng > 1073741823 { 8 } else { -8 };
+        }
+    }
+}
+
+fn replay(shared: i32, mode: i32, grid: i32, d: i32, seed: i64, a: i32, b: i32) {
+    let mut s = [0;8];
+    let mut rng = seed;
+    for t in 0..(d+17) {
+        let x = if t == 0 { a } else { 0 };
+        let y = if t == d { b } else { 0 };
+        if shared == 1 {
+            update(&mut s, mode, grid, x+y, 0, &mut rng);
+        } else {
+            update(&mut s, mode, grid, x, y, &mut rng);
+        }
+        println!("{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}",
+            shared,mode,grid,d,seed,a,b,t,s[0],s[1],s[2],s[3],s[4],s[5],s[6],s[7]);
+    }
+}
+
+fn main() {
+    println!("shared,mode,q,delay,seed,a,b,t,x0,x1,x2,x3,x4,x5,x6,x7");
+    for shared in 0..2 {
+        for mode in 0..4 {
+            for grid in [1,16] {
+                for d in [0,8,32,96] {
+                    for seed in [0,1045413696,1282903962,1857303650,980016869,1316572476,1588287024,1632810906,2030282157,1166654482,1880210088,884061332,1353005489,1941116903,74982022,533825844,1022271320,1005701995,1691692546,1365133390,1266205703,71212313,1263202766,140108526,1697115074,326560440,1292910016,1266684840,1169485767,1634308632,1820678956,1954142242,1096751225,269994364,1477740474,544907854,1561186192,735928042,1497745028,216990459,1873082473,1405588906,1602106597,511415562,924902100,2017462527,1017354959,1458249551,1828941412,424054477,1609404580,2020982253,982598186,1517298078,1591417672,1353678824,601513008,1152177889,1665925763,372532908,1002998463,1134284229,1801662943,429570574,642577143] {
+                        for a in -2..3 {
+                            for b in -2..3 {
+                                replay(shared,mode,grid,d,seed,a,b);
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
