@@ -1,0 +1,1 @@
+Initial launcher used hyphenated binary path storage-replay; Rattle cargo produced storage_replay. The failed invocation generated no trace, corrected launcher with pipefail produced the first actual replay. No experimental values or protocol changed.

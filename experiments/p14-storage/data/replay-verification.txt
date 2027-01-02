@@ -1,0 +1,1 @@
+All nineteen deterministic data artifacts byte identical on fresh native build, historical replay-gate and independent holdout replay.

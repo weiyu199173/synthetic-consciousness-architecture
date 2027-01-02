@@ -1,0 +1,5 @@
+check,matched_count
+same_gates_anchor_identity,286720
+same_observable_event,290816
+same_physical_noise,245760
+zero_oracle_rows,768

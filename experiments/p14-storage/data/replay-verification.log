@@ -1,0 +1,1 @@
+Replay-only native run: all 640×40 overlapping fields exactly equal prior native traces, all six named failures reproduced; weights identical. All six storage variants retained (3840 rows). New holdout not yet required by this check.
