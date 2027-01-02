@@ -1,0 +1,8 @@
+-- A shared observation cannot yield distinguishable decoded outputs.
+-- States may include velocity, memory or an entire observable history.
+abbrev pub Same : {T : Type 0} → T → T → Type 0
+Same {T = T} a b = (i : 𝕀) → T [ i = 0 ↦ a | i = 1 ↦ b ]
+
+pub collision : {S Y : Type 0} (readout : S → Y) (a b : S) →
+  Same a b → Same (readout a) (readout b)
+collision readout a b path = λ i. readout (path i)

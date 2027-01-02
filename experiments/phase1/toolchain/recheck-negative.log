@@ -1,0 +1,14 @@
+-- A shared observation cannot yield distinguishable decoded outputs.
+-- States may include velocity, memory or an entire observable history.
+abbrev pub Same : {T : Type 0} → T → T → Type 0
+Same {T = T} a b = (i : 𝕀) → T [ i = 0 ↦ a | i = 1 ↦ b ]
+
+pub collision : {S Y : Type 0} (readout : S → Y) (a b : S) →
+  Same a b → Same (readout a) (readout b)
+collision readout a b path = λ _. readout a
+src/Lib.antt:8:35: BoundaryMismatch: in `collision`: on the face `x = 1` this λ's body is `readout a`, but the extension (path) type requires `readout b` there
+  `x` is not in scope here, so what is shown does not paste back as it stands: the text binds it as `_`, at 8:32; write a name there first
+src/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes
+antt-project.json: library `pulse`: 1 module(s) (1 with errors), 1 declaration(s) admitted, 1 not
+antt-project.json: 1 library checked together: 1 module(s), 1 with errors, 1 declaration(s) admitted, 1 not, in 0.62 s
+negative check exit=1

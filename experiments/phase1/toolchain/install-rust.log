@@ -1,0 +1,69 @@
+./rustup-init: OK
+info: profile set to minimal
+info: default host tuple is x86_64-unknown-linux-gnu
+info: syncing channel updates for nightly-2026-08-15-x86_64-unknown-linux-gnu
+info: latest update on 2026-08-15 for version 1.99.0-nightly (d453bdd8f 2026-08-14)
+info: downloading 3 components
+info: default toolchain set to nightly-2026-08-15-x86_64-unknown-linux-gnu
+
+  nightly-2026-08-15-x86_64-unknown-linux-gnu installed - rustc 1.99.0-nightly (d453bdd8f 2026-08-14)
+
+
+Rust is installed now. Great!
+
+To get started you need Cargo's bin directory (/workspace/rt-cargo/bin) in your
+PATH
+environment variable. This has not been done automatically.
+
+To configure your current shell, you need to source
+the corresponding env file under /workspace/rt-cargo.
+
+Consider running the right command for your shell (note the leading DOT):
+. "/workspace/rt-cargo/env" # For sh/ash/dash/pdksh/bash/zsh
+cargo:rerun-if-env-changed=CC_x86_64-unknown-linux-gnu
+CC_x86_64-unknown-linux-gnu = None
+cargo:rerun-if-env-changed=CC_x86_64_unknown_linux_gnu
+CC_x86_64_unknown_linux_gnu = None
+cargo:rerun-if-env-changed=HOST_CC
+HOST_CC = None
+cargo:rerun-if-env-changed=CC
+CC = None
+cargo:rerun-if-env-changed=CC_ENABLE_DEBUG_OUTPUT
+cargo:rerun-if-env-changed=CPATH
+cargo:rerun-if-env-changed=C_INCLUDE_PATH
+cargo:rerun-if-env-changed=CPLUS_INCLUDE_PATH
+cargo:rerun-if-env-changed=OBJC_INCLUDE_PATH
+cargo:rerun-if-env-changed=OBJCPLUS_INCLUDE_PATH
+cargo:rerun-if-env-changed=COMPILER_PATH
+cargo:rerun-if-env-changed=SOURCE_DATE_EPOCH
+cargo:rerun-if-env-changed=GCC_EXEC_PREFIX
+cargo:rerun-if-env-changed=CRATE_CC_NO_DEFAULTS
+CRATE_CC_NO_DEFAULTS = None
+cargo:rerun-if-env-changed=CPPFLAGS
+CPPFLAGS = None
+cargo:rerun-if-env-changed=HOST_CPPFLAGS
+HOST_CPPFLAGS = None
+cargo:rerun-if-env-changed=CPPFLAGS_x86_64_unknown_linux_gnu
+CPPFLAGS_x86_64_unknown_linux_gnu = None
+cargo:rerun-if-env-changed=CPPFLAGS_x86_64-unknown-linux-gnu
+CPPFLAGS_x86_64-unknown-linux-gnu = None
+cargo:rerun-if-env-changed=CFLAGS
+CFLAGS = None
+cargo:rerun-if-env-changed=HOST_CFLAGS
+HOST_CFLAGS = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64_unknown_linux_gnu
+CFLAGS_x86_64_unknown_linux_gnu = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64-unknown-linux-gnu
+CFLAGS_x86_64-unknown-linux-gnu = None
+rustc 1.99.0-nightly (d453bdd8f 2026-08-14)
+binary: rustc
+commit-hash: d453bdd8f092d099bc336f0bda4163f809ad18e0
+commit-date: 2026-08-14
+host: x86_64-unknown-linux-gnu
+release: 1.99.0-nightly
+LLVM version: 23.1.0
+info: downloading component rust-std
+info: syncing channel updates for nightly-2026-08-15-x86_64-unknown-linux-gnu
+info: latest update on 2026-08-15 for version 1.99.0-nightly (d453bdd8f 2026-08-14)
+info: downloading 2 components
+cargo 1.99.0-nightly (eb98b54bc 2026-08-11)

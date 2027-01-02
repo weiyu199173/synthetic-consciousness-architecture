@@ -1,0 +1,5 @@
+info: syncing channel updates for nightly-2026-08-15-x86_64-unknown-linux-gnu
+info: latest update on 2026-08-15 for version 1.99.0-nightly (d453bdd8f 2026-08-14)
+info: downloading 2 components
+info: rolling back changes
+error: failed to install component: 'clippy-preview-x86_64-unknown-linux-gnu', detected conflict: 'bin/cargo-clippy'

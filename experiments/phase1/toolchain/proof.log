@@ -1,0 +1,14 @@
+385e41ab251bef6a079d28ef2b78adb7b745d2de32508e6e511da3b0c1060f2e  src/Lib.antt
+e799bf89d1ee7ff2892f644c35f58c4a0fca585f4661fb1c3ac42ab906c309c6  /workspace/rattle/rattle/build/cargo/release/antt
+src/Lib.antt: 2 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `pulse`: 1 module(s), 2 declaration(s) admitted, 0 not
+antt-project.json: 1 library checked together: 1 module(s), 2 declaration(s) admitted, 0 not, in 0.62 s
+"pulse.Same" : (T : Type 0) → T → T → Type 0
+"pulse.Same" = λ T a b. Path T a b
+
+symbol "pulse.@{collision}" ≤ ⊤
+
+"pulse.collision.@unfolding" : (S : Type 0) → (Y : Type 0) → (readout : S → Y) → (a : S) → (b : S) → "pulse.Same" S a b → "pulse.Same" Y (readout a) (readout b)
+"pulse.collision.@unfolding" = λ S Y readout a b path. ⟨i⟩ readout (path @ i)
+
+sealed "pulse.collision" : Sub ((S : Type 0) → (Y : Type 0) → (readout : S → Y) → (a : S) → (b : S) → "pulse.Same" S a b → "pulse.Same" Y (readout a) (readout b)) [Υ "pulse.@{collision}" ↦ "pulse.collision.@unfolding"]
