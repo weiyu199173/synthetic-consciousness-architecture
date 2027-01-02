@@ -1,0 +1,53 @@
+#![dialect(Rust)]
+
+fn nearest(z: i32, even: bool) -> i32 {
+    let lo = z / 16;
+    let r = z % 16;
+    if even && lo % 2 == 0 && (r == 8 || r == -8) {
+        return lo * 16;
+    }
+    let offset = if z < 0 { -8 } else { 8 };
+    (z + offset) / 16 * 16
+}
+
+fn replay(mode: i32, amp: i32, d: i32, seed: i64, a: i32, b: i32) {
+    let mut s = [0;8];
+    let mut rng = seed;
+    for t in 0..(d+17) {
+        let x = if t == 0 { 128*a } else { 0 };
+        let y = if t == d { 128*b } else { 0 };
+        let event = [x,x,y,-y];
+        let write = t == 0 || t == d || mode == 0 || mode == 3 || (mode == 2 && t%4 == 0);
+        for i in 0..8 {
+            let mut noise = 0;
+            if rng != 0 {
+                rng = rng * 48271 % 2147483647;
+                noise = if rng > 1073741823 { amp } else { -amp };
+            }
+            if write {
+                s[i] = nearest(s[i]+event[i%4], mode == 3) + noise;
+            } else if mode == 4 {
+                s[i] += noise;
+            }
+        }
+        println!("{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}",
+            mode,amp,d,seed,a,b,t,s[0],s[1],s[2],s[3],s[4],s[5],s[6],s[7]);
+    }
+}
+
+fn main() {
+    println!("mode,amp,delay,seed,a,b,t,x0,x1,x2,x3,x4,x5,x6,x7");
+    for mode in 0..5 {
+        for amp in [7,8,9] {
+            for d in [32,96] {
+                for seed in [0,1259689490,1500780095,1610159051,1508345071,554386717,1005333769,1446360157,1805386351,1482065210,1443527081,1982055065,1974840411,1547610084,402996692,1962516185,2081700243,1741742406,1694344804,650049420,1324735029,103205641,1970244743,475352101,1630537674,1412544497,1567082169,1942682499,822937645,496899358,1335779721,1567517688,745941478] {
+                    for a in -2..3 {
+                        for b in -2..3 {
+                            replay(mode,amp,d,seed,a,b);
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
